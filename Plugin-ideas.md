@@ -6,7 +6,7 @@ This page documents ideas people had for good pretalx plugins – feel free to t
 - [Integrate with pretix](https://github.com/pretalx/pretalx/issues/361)
 - GPG support
 - Blog plugin for an event blog
-- Static pages plugin for additional event pages
+- [Static pages plugin for additional event pages](https://github.com/pretalx/pretalx/issues/369)
 
 ## Social media
 
