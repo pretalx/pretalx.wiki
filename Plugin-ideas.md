@@ -1,0 +1,1 @@
+This page documents ideas people had for good pretalx plugins – feel free to take ideas up for plugin development or add new ideas of your own!
