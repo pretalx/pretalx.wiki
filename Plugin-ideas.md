@@ -7,6 +7,7 @@ This page documents ideas people had for good pretalx plugins – feel free to t
 - GPG support
 - Blog plugin for an event blog
 - [Static pages plugin for additional event pages](https://github.com/pretalx/pretalx/issues/369)
+- [Query builder to send emails to a very specific circle of people](https://github.com/pretalx/pretalx/issues/669)
 
 ## Social media
 
