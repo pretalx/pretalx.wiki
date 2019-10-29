@@ -1,0 +1,91 @@
+This is a list of events using pretalx. If you use pretalx, why not add yourself to the list?
+The lists are sorted by year first, and then alphabetically.
+
+# 2020
+
+- [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
+- [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
+
+# 2019
+
+- 36C3 decentralised stages: [Chaos West](https://fahrplan.chaos-west.de/36c3/), [OIO](https://talks.oio.social/36c3-oio/cfp)
+- [All Systems Go](https://cfp.all-systems-go.io/ASG2019/schedule/)
+- [ATNOG](https://pretalx.denog.de/atnog201901/schedule/)
+- [BSides Vienna](https://cfp.bsidesvienna.at/bsv19/cfp)
+- [Camp++](https://pretalx.hsbp.org/camppp7e3/schedule/)
+- [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2019/schedule/)
+- [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-2019/schedule/)
+- [Cloud Native Rejekts NA](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-na-2019/schedule/)
+- [Degrowth Summer School](https://summerschool.degrowth.info/sc2019/schedule/)
+- [DENOG Meetup](https://pretalx.denog.de/ber/schedule/)
+- [DENOG](https://pretalx.denog.de/denog11/schedule)
+- [deRSE – Conference for Research Software Engineers in Germany](https://derse19.uni-jena.de/derse19/schedule/)
+- [DjangoCon Europe](https://members.2019.djangocon.eu/conference/schedule/)
+- [draw.io & Linchpin Infosession](https://talks.seibert-media.net/summit19/schedule/)
+- [EasterHegg](https://conference.c3w.at/eh19/schedule/)
+- [ERPNext German Chapter](https://talks.seibert-media.net/erpnext2019/schedule/)
+- [EuroSciPy](https://pretalx.com/euroscipy-2019/schedule/)
+- [Fichtenfunk Community Conference](https://pretalx.freifunktag.de/fccv4/schedule/)
+- [FOSS4G State of the Map Oceania](https://submit-talks.foss4g-oceania.org/fso2019/schedule/)
+- [FOSSGIS](https://pretalx.com/fossgis2019/schedule/)
+- [Freifunktag Hochstift](https://pretalx.ffho.net/fftag2019/schedule/)
+- [gCON](https://p.gcon.one/2019/schedule/)
+- [GeoPython](https://submit.geopython.net/geopython2019/schedule/)
+- [GoDays](https://talks.godays.io/godays19/cfp)
+- [GPN](https://pretalx.entropia.de/gpn19/schedule)
+- [Grazer Linuxtage](https://pretalx.linuxtage.at/glt19/schedule/)
+- [hack.lu](https://cfp.hack.lu/hacklu19/schedule)
+- [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2019/schedule/) – a good example for the French localisation
+- [JuliaCon](https://pretalx.com/juliacon2019/schedule/)
+- [Linux Developer Conference Brazil](https://cfp.linuxdev-br.net/2019/schedule/)
+- [MISP Threat sharing summit](https://cfp.hack.lu/tsc19/)
+- [Mobility Symposium](https://pretalx.technologiestiftung-berlin.de/ms219/)
+- [MRMCD](https://talks.mrmcd.net/2019/schedule)
+- [NoNameCon](https://cfp.nonamecon.org/nnc2019/schedule/)
+- [NorthSec](https://cfp.nsec.io/2019/schedule/)
+- [OffensiveCon](https://cfp.offensivecon.org/offensivecon20/schedule/)
+- [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2019/schedule/)
+- [OWASP Ukraine](https://cfp.owaspukraine.org/) with 8 events, including meetups
+- [OwnCloud Conference](https://cfp.owncloud.com/occon2019/cfp)
+- [Podstock](https://fahrplan.podstock.de/podstock2019/schedule/)
+- [PrivacyWeek](https://cfp.privacyweek.at/pw19/schedule/)
+- [PyCon AU](https://pretalx.com/pyconau2019/cfp)
+- [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2019/cfp)
+- [PyCon UK](https://pretalx.com/pyconuk-2019/schedule/)
+- [ReCon Montreal](https://cfp.recon.cx/reconmtl2019/schedule/)
+- [State of the Map](https://pretalx.com/sotm2019/schedule/)
+- [Studentischer Soziologiekongress](https://pretalx.com/ssk2019/schedule/)
+- [SUBSCRIBE](https://fahrplan.das-sendezentrum.de/subscribe10/schedule/)
+- [Tag der offenen Toolbox](https://pretalx.ffbsee.de/tdott19/schedule/)
+- [Technik Camp](https://pretalx.ffbsee.de/camp19/schedule/)
+- [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2019/schedule/)
+- [ToorCon TwentyOne](https://talks.toorcon.net/toorcon21/schedule/)
+- [ToxCon](https://pretalx.tox.zoff.cc/toxcon2019/schedule/)
+- [TROOPERS](https://cfp.ernw-insight.de/tr19/cfp)
+- [Wikidata Weekend](https://cfp.verschwoerhaus.de/wdwe19/schedule/)
+- Chaos Communication Camp: [Lightning Talks](https://c3lt.de/camp2019/schedule/), [Three Headed Monkey stage](https://talx.thm.cloud/thms/schedule/)
+
+# 2018
+
+- 35C3 decentralised stages: [Chaos West](https://fahrplan.chaos-west.de/35c3chaoswest/schedule/), [Wikipaka WG](https://cfp.verschwoerhaus.de/35c3/schedule/), [OIO](https://pretalx.35c3oio.freifunk.space/35c3oio/schedule/), [Lightning Talks](https://c3lt.de/35c3/schedule/)
+- [All Systems Go](https://cfp.all-systems-go.io/ASG2018/schedule/)
+- [DENOG](https://cfp.hackathon.de/denog9/)
+- [DjangoCon Europe](https://2018.djangocontent.eu/hd/schedule/)
+- [EasterHegg](https://pretalx.eh18.easterhegg.eu/eh18/schedule/)
+- [EuroSciPy](https://pretalx.com/euroscipy18/cfp)
+- [FossComm](https://fosscomm2018.gr/fs2018/schedule/) with a custom Greek localisation
+- [Freifunk Bodensee Camp](https://pretalx.ffbsee.de/ffbseecamp18/schedule/)
+- [Freifunktag Aachen](https://pretalx.freifunktag.de/freifunktag2018/schedule/)
+- [GPN](https://pretalx.entropia.de/gpn18/schedule)
+- [hack.lu](https://cfp.hack.lu/hacklu18/)
+- [MRMCD](https://talks.mrmcd.net/2018/schedule)
+- [OsmoCon](https://pretalx.sysmocom.de/osmocon2018/schedule/)
+- [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2018/schedule/)
+- [OwnCloud Conference](https://cfp.owncloud.com/occon18/schedule/)
+- [PrivacyWeek](https://2018.privacyweek.at/pw18/schedule/)
+- [TROOPERS](https://cfp.ernw-insight.de/tr18/cfp)
+
+# 2017
+
+- [All Systems Go](https://cfp.all-systems-go.io/ASG2017/schedule/)
+- [MRMCD](https://talks.mrmcd.net/2017/schedule)
