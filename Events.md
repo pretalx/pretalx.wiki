@@ -64,6 +64,7 @@ The lists are sorted by year first, and then alphabetically.
 - [ToxCon](https://pretalx.tox.zoff.cc/toxcon2019/schedule/)
 - [TROOPERS](https://cfp.ernw-insight.de/tr19/cfp)
 - [Wikidata Weekend](https://cfp.verschwoerhaus.de/wdwe19/schedule/)
+- [ZeroNights](https://01x.cfp.zeronights.ru/zn2019/)
 - Chaos Communication Camp: [Lightning Talks](https://c3lt.de/camp2019/schedule/), [Three Headed Monkey stage](https://talx.thm.cloud/thms/schedule/)
 
 # 2018
