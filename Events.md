@@ -41,6 +41,7 @@ The lists are sorted by year first, and then alphabetically.
 - [MISP Threat sharing summit](https://cfp.hack.lu/tsc19/)
 - [Mobility Symposium](https://pretalx.technologiestiftung-berlin.de/ms219/)
 - [MRMCD](https://talks.mrmcd.net/2019/schedule)
+- [NixCon](https://cfp.nixcon.org/nixcon2019/schedule/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2019/schedule/)
 - [NorthSec](https://cfp.nsec.io/2019/schedule/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon20/schedule/)
