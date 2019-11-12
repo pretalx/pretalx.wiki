@@ -5,6 +5,7 @@ The lists are sorted by year first, and then alphabetically.
 
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
+- [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [LabMan](https://present.labman.io/2020/)
 
