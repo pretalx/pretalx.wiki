@@ -65,6 +65,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2019/schedule/)
 - [ToorCon TwentyOne](https://talks.toorcon.net/toorcon21/schedule/)
 - [ToxCon](https://pretalx.tox.zoff.cc/toxcon2019/schedule/)
+- [Unix Friends and Users Campus Kamp](https://talks.unfuck.eu/unfuck19/schedule/)
 - [TROOPERS](https://cfp.ernw-insight.de/tr19/cfp)
 - [Wikidata Weekend](https://cfp.verschwoerhaus.de/wdwe19/schedule/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2019/)
