@@ -27,3 +27,7 @@ Draft of settings:
 - [ ] Offer submitters to tweet "I have just submitted a talk to": **true**/false
 - [ ] Tweet other special events (CfP countdown on days 7, 1, 0.5, 0; CfP open, Event end). It might be best to provide editable templates for this, aswell.
 - [ ] Tweet schedule changes
+
+## Recording plugins
+
+- Youtube plugin in the same vein of the media-ccc-de plugin. [Learn from EMF](https://github.com/emfcamp/Website/blob/master/apps/base/tasks_videos.py) how to use the Youtube API
