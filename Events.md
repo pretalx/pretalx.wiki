@@ -8,6 +8,7 @@ The lists are sorted by year first, and then alphabetically.
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
 - [LabMan](https://present.labman.io/2020/)
+- [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
 
 # 2019
 
