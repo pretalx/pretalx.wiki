@@ -57,6 +57,7 @@ The lists are sorted by year first, and then alphabetically.
 - [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2019/cfp)
 - [PyCon UK](https://pretalx.com/pyconuk-2019/schedule/)
 - [ReCon Montreal](https://cfp.recon.cx/reconmtl2019/schedule/)
+- [ScotiaCon](https://schedule.scotiacon.org.uk/sc19/schedule/)
 - [State of the Map](https://pretalx.com/sotm2019/schedule/)
 - [Studentischer Soziologiekongress](https://pretalx.com/ssk2019/schedule/)
 - [SUBSCRIBE](https://fahrplan.das-sendezentrum.de/subscribe10/schedule/)
