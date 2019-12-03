@@ -7,6 +7,7 @@ The lists are sorted by year first, and then alphabetically.
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
+- [JuliaCon](https://pretalx.com/JuliaCon2020/)
 - [LabMan](https://present.labman.io/2020/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
 
