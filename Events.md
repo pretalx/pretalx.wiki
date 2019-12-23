@@ -19,6 +19,7 @@ The lists are sorted by year first, and then alphabetically.
     - [Art & Play](https://stage.artesmobiles.art/36c3/schedule/)
     - [Chaos West](https://fahrplan.chaos-west.de/36c3/)
     - [ChaosZone](https://cfp.chaoszone.cz/36c3/schedule/)
+    - [Komona](https://talks.komona.org/36c3/schedule/)
     - [Lightning Talks](https://c3lt.de/36c3/schedule/)
     - [OIO](https://talks.oio.social/36c3-oio/cfp)
     - [Sendezentrum](https://fahrplan.das-sendezentrum.de/36c3/)
