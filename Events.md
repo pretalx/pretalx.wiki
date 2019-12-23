@@ -15,7 +15,17 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2019
 
-- 36C3 decentralised stages: [Art & Play](https://stage.artesmobiles.art/36c3/schedule/), [Chaos West](https://fahrplan.chaos-west.de/36c3/), [ChaosZone](https://cfp.chaoszone.cz/36c3/schedule/), [Lightning Talks](https://c3lt.de/36c3/schedule/), [OIO](https://talks.oio.social/36c3-oio/cfp), [Sendezentrum](https://fahrplan.das-sendezentrum.de/36c3/), [WikiPaka WK](https://cfp.verschwoerhaus.de/36c3/schedule/)
+- 36C3 decentralised stages
+    - [Art & Play](https://stage.artesmobiles.art/36c3/schedule/)
+    - [Chaos West](https://fahrplan.chaos-west.de/36c3/)
+    - [ChaosZone](https://cfp.chaoszone.cz/36c3/schedule/)
+    - [Lightning Talks](https://c3lt.de/36c3/schedule/)
+    - [OIO](https://talks.oio.social/36c3-oio/cfp)
+    - [Sendezentrum](https://fahrplan.das-sendezentrum.de/36c3/)
+    - [WikiPaka WK](https://cfp.verschwoerhaus.de/36c3/schedule/)
+- Chaos Communication Camp
+    - [Lightning Talks](https://c3lt.de/camp2019/schedule/)
+    - [Three Headed Monkey stage](https://talx.thm.cloud/thms/schedule/)
 - [All Systems Go](https://cfp.all-systems-go.io/ASG2019/schedule/)
 - [ATNOG](https://pretalx.denog.de/atnog201901/schedule/)
 - [BSides Vienna](https://cfp.bsidesvienna.at/bsv19/cfp)
@@ -74,11 +84,14 @@ The lists are sorted by year first, and then alphabetically.
 - [TROOPERS](https://cfp.ernw-insight.de/tr19/cfp)
 - [Wikidata Weekend](https://cfp.verschwoerhaus.de/wdwe19/schedule/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2019/)
-- Chaos Communication Camp: [Lightning Talks](https://c3lt.de/camp2019/schedule/), [Three Headed Monkey stage](https://talx.thm.cloud/thms/schedule/)
 
 # 2018
 
-- 35C3 decentralised stages: [Chaos West](https://fahrplan.chaos-west.de/35c3chaoswest/schedule/), [Wikipaka WG](https://cfp.verschwoerhaus.de/35c3/schedule/), [OIO](https://pretalx.35c3oio.freifunk.space/35c3oio/schedule/), [Lightning Talks](https://c3lt.de/35c3/schedule/)
+- 35C3 decentralised stages
+    - [Chaos West](https://fahrplan.chaos-west.de/35c3chaoswest/schedule/)
+    - [Lightning Talks](https://c3lt.de/35c3/schedule/)
+    - [OIO](https://pretalx.35c3oio.freifunk.space/35c3oio/schedule/)
+    - [Wikipaka WG](https://cfp.verschwoerhaus.de/35c3/schedule/)
 - [All Systems Go](https://cfp.all-systems-go.io/ASG2018/schedule/)
 - [DENOG](https://cfp.hackathon.de/denog9/)
 - [DjangoCon Europe](https://2018.djangocontent.eu/hd/schedule/)
