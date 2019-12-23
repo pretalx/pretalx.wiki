@@ -15,7 +15,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2019
 
-- 36C3 decentralised stages: [Chaos West](https://fahrplan.chaos-west.de/36c3/), [OIO](https://talks.oio.social/36c3-oio/cfp), [Sendezentrum](https://fahrplan.das-sendezentrum.de/36c3/)
+- 36C3 decentralised stages: [Art & Play](https://stage.artesmobiles.art/36c3/schedule/), [Chaos West](https://fahrplan.chaos-west.de/36c3/), [OIO](https://talks.oio.social/36c3-oio/cfp), [Sendezentrum](https://fahrplan.das-sendezentrum.de/36c3/)
 - [All Systems Go](https://cfp.all-systems-go.io/ASG2019/schedule/)
 - [ATNOG](https://pretalx.denog.de/atnog201901/schedule/)
 - [BSides Vienna](https://cfp.bsidesvienna.at/bsv19/cfp)
