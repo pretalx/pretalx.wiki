@@ -53,6 +53,7 @@ The lists are sorted by year first, and then alphabetically.
 - [GoDays](https://talks.godays.io/godays19/cfp)
 - [GPN](https://pretalx.entropia.de/gpn19/schedule)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt19/schedule/)
+- [Hack im Pott](https://pretalx.chaospott.de/hip3/schedule/)
 - [hack.lu](https://cfp.hack.lu/hacklu19/schedule)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2019/schedule/) – a good example for the French localisation
 - [JuliaCon](https://pretalx.com/juliacon2019/schedule/)
