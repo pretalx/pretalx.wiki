@@ -13,6 +13,7 @@ The lists are sorted by year first, and then alphabetically.
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
 - [LabMan](https://present.labman.io/2020/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
+- [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
 
 # 2019
 
