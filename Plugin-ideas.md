@@ -31,3 +31,7 @@ Draft of settings:
 ## Recording plugins
 
 - Youtube plugin in the same vein of the media-ccc-de plugin. [Learn from EMF](https://github.com/emfcamp/Website/blob/master/apps/base/tasks_videos.py) how to use the Youtube API
+
+## Other ideas
+
+- [A relive timeline](https://github.com/pretalx/pretalx/issues/810)
