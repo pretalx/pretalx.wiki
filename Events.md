@@ -5,6 +5,7 @@ The lists are sorted by year first, and then alphabetically.
 
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
+- [DefensiveCon](https://www.defensivecon.org/dcon2020/schedule/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [FOSS4G Europe](https://pretalx.com/foss4ge2020)
