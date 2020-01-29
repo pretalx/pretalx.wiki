@@ -7,6 +7,7 @@ The lists are sorted by year first, and then alphabetically.
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [DefensiveCon](https://www.defensivecon.org/dcon2020/schedule/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
+- [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [FOSS4G Europe](https://pretalx.com/foss4ge2020)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt20/cfp)
