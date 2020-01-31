@@ -14,6 +14,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt20/cfp)
 - [Hack im Pott](https://pretalx.chaospott.de/hip4/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2020/)
+- [International Conference on Energy and Cities](https://submissions.energyandcities.org/icec2020/cfp)
 - [Internet Freedom Festival](https://cfp.internetfreedomfestival.org/2020/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
