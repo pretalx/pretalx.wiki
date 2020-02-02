@@ -3,6 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
+- [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
@@ -14,7 +15,9 @@ The lists are sorted by year first, and then alphabetically.
 - [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
 - [ERPNext Germany](https://talks.seibert-media.net/erpnext2020/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
+- [FOSS4G Calgary](https://pretalx.com/foss4g-calgary-2020/)
 - [FOSS4G Europe](https://pretalx.com/foss4ge2020)
+- [Frühjahrsfachgespräch](https://cfp.guug.de/ffg2020/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt20/cfp)
 - [Hack im Pott](https://pretalx.chaospott.de/hip4/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2020/)
@@ -23,9 +26,14 @@ The lists are sorted by year first, and then alphabetically.
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
 - [LabMan](https://present.labman.io/2020/)
+- [lernOS All Stars Camp](https://pretalx.com/loscamp20/)
+- [OffensiveCon](https://cfp.offensivecon.org/offensivecon20/)
 - [OpenCamp](https://pretalx.opencamp.sk/o219/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
+- [PyCon LT](https://pretalx.com/pyconlt2020/)
+- [State of the Map](https://pretalx.com/sotm2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
+- [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
 
 # 2019
