@@ -3,6 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
+- [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-2020/)
@@ -10,6 +11,7 @@ The lists are sorted by year first, and then alphabetically.
 - [DevOpsDays Amsterdam](https://cfp.devopsdays.amsterdam/2020/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
+- [ERPNext Germany](https://talks.seibert-media.net/erpnext2020/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [FOSS4G Europe](https://pretalx.com/foss4ge2020)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt20/cfp)
@@ -22,6 +24,7 @@ The lists are sorted by year first, and then alphabetically.
 - [LabMan](https://present.labman.io/2020/)
 - [OpenCamp](https://pretalx.opencamp.sk/o219/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
+- [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
 
 # 2019
