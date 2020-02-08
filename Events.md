@@ -3,6 +3,8 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
+43 events so far.
+
 - [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
@@ -48,6 +50,8 @@ The lists are sorted by year first, and then alphabetically.
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
 
 # 2019
+
+80 events.
 
 - 36C3 decentralised stages
     - [Art & Play](https://stage.artesmobiles.art/36c3/schedule/)
@@ -127,6 +131,8 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2018
 
+21 events.
+
 - 35C3 decentralised stages
     - [Chaos West](https://fahrplan.chaos-west.de/35c3chaoswest/schedule/)
     - [ChaosZone](https://cfp.chaoszone.cz/35c3/)
@@ -151,6 +157,8 @@ The lists are sorted by year first, and then alphabetically.
 - [TROOPERS](https://cfp.ernw-insight.de/tr18/cfp)
 
 # 2017
+
+2 events total – pretalx was barely usable back then. It was written juuust in time for MRMCD 2017, with all features being added as needed.
 
 - [All Systems Go](https://cfp.all-systems-go.io/ASG2017/schedule/)
 - [MRMCD](https://talks.mrmcd.net/2017/schedule)
