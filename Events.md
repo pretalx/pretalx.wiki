@@ -6,6 +6,7 @@ The lists are sorted by year first, and then alphabetically.
 - [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
+- [BSidesBoulder](https://pretalx.bsidesboulder.org/bsidesboulder2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-2020/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.be/2020/schedule/)
