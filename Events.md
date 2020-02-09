@@ -49,6 +49,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
+- [Mini Maker Faire Heilbronn](https://talks.makerfaire-heilbronn.de/mini-maker-faire-heilbronn-2020/)
 
 # 2019
 
