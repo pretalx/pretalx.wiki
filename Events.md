@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-44 events so far.
+45 events so far.
 
 - [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
@@ -41,6 +41,7 @@ The lists are sorted by year first, and then alphabetically.
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
 - [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2020/)
 - [OWASP Kyiv](https://cfp.owaspukraine.org/owaspkyivwinter2020/)
+- [PyCon IL](https://cfp.pycon.org.il/conference2020/cfp)
 - [PyCon LT](https://pretalx.com/pyconlt2020/)
 - [Python Machine Learning Conference](https://submit.geopython.net/ml2020/)
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
@@ -53,7 +54,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2019
 
-80 events.
+81 events.
 
 - 36C3 decentralised stages
     - [Art & Play](https://stage.artesmobiles.art/36c3/schedule/)
@@ -114,6 +115,7 @@ The lists are sorted by year first, and then alphabetically.
 - [PrivacyWeek](https://cfp.privacyweek.at/pw19/schedule/)
 - [PyCon AU](https://pretalx.com/pyconau2019/cfp)
 - [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2019/cfp)
+- [PyCon IL](https://pycon.org.il/2019/schedule/)
 - [PyCon UK](https://pretalx.com/pyconuk-2019/schedule/)
 - [ReCon Montreal](https://cfp.recon.cx/reconmtl2019/schedule/)
 - [ScotiaCon](https://schedule.scotiacon.org.uk/sc19/schedule/)
