@@ -3,8 +3,9 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-45 events so far.
+46 events so far.
 
+- [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
