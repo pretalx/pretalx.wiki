@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-48 events so far.
+49 events so far.
 
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
@@ -28,6 +28,7 @@ The lists are sorted by year first, and then alphabetically.
 - [GeoPython](https://submit.geopython.net/gp2020/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt20/cfp)
 - [Hack im Pott](https://pretalx.chaospott.de/hip4/)
+- [Haxogreen](https://pretalx.com/haxogreen-2020/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2020/)
 - [International Conference on Energy and Cities](https://submissions.energyandcities.org/icec2020/cfp)
 - [International Symposium on Occupant Behavior](https://submissions.energyandcities.org/ob20/)
