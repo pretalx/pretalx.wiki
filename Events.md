@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-49 events so far.
+50 events so far.
 
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
@@ -33,6 +33,7 @@ The lists are sorted by year first, and then alphabetically.
 - [International Conference on Energy and Cities](https://submissions.energyandcities.org/icec2020/cfp)
 - [International Symposium on Occupant Behavior](https://submissions.energyandcities.org/ob20/)
 - [Internet Freedom Festival](https://cfp.internetfreedomfestival.org/2020/)
+- [IT meets Industry](https://pretalx.com/imi2020/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
 - [LabMan](https://present.labman.io/2020/)
