@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-50 events so far.
+51 events so far.
 
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
@@ -20,6 +20,7 @@ The lists are sorted by year first, and then alphabetically.
 - [DevOpsDays Amsterdam](https://cfp.devopsdays.amsterdam/2020/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
+- [Enthusiasticon](https://pretalx.enthusiasticon.de/enthusiasticon-2020)
 - [ERPNext Germany](https://talks.seibert-media.net/erpnext2020/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [FOSS4G Calgary](https://pretalx.com/foss4g-calgary-2020/)
