@@ -37,3 +37,4 @@ Draft of settings:
 
 - [A relive timeline](https://github.com/pretalx/pretalx/issues/810)
 - Plugins for integration with trouble ticketing systems, ideally it should be possible to assign each event and/or speaker their own ticket-id's so it is easier to route communication and keep track of outstanding issues.
+- Open Streetmap support: for open-air events where there will be performances outdoors that are not necessarily tied to a specific room/stage it would be helpful to be able to point to the physical location of that performance.
