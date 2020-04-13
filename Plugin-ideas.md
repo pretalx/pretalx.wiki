@@ -31,7 +31,9 @@ Draft of settings:
 ## Recording plugins
 
 - Youtube plugin in the same vein of the media-ccc-de plugin. [Learn from EMF](https://github.com/emfcamp/Website/blob/master/apps/base/tasks_videos.py) how to use the Youtube API
+- PeerTube plugin in the same vein.
 
 ## Other ideas
 
 - [A relive timeline](https://github.com/pretalx/pretalx/issues/810)
+- Plugins for integration with trouble ticketing systems, ideally it should be possible to assign each event and/or speaker their own ticket-id's so it is easier to route communication and keep track of outstanding issues.
