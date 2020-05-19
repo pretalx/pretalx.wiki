@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-51 events so far.
+52 events so far.
 
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
@@ -50,6 +50,7 @@ The lists are sorted by year first, and then alphabetically.
 - [PyCon IL](https://cfp.pycon.org.il/conference2020/cfp)
 - [PyCon LT](https://pretalx.com/pyconlt2020/)
 - [Python Machine Learning Conference](https://submit.geopython.net/ml2020/)
+- [R2Con](https://con.rada.re/r2con-2020/)
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
 - [Red Hat Summit 2020 Community Central Cloud Theate](https://pretalx.com/rhsumcc2020/)
 - [State of the Map](https://pretalx.com/sotm2020/)
