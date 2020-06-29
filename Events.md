@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2020
 
-52 events so far.
+53 events so far.
 
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
@@ -39,6 +39,7 @@ The lists are sorted by year first, and then alphabetically.
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
 - [LabMan](https://present.labman.io/2020/)
 - [lernOS All Stars Camp](https://pretalx.com/loscamp20/)
+- [Linux Days](https://pretalx.linuxdays.cz/2020/)
 - [Linux Developer Conference](https://program.linuxdev-br.net/2020/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2020/)
 - [NorthSec](https://cfp.nsec.io/2020/)
