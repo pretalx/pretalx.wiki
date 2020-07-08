@@ -1,9 +1,16 @@
 This is a list of events using pretalx. If you use pretalx, why not add yourself to the list?
 The lists are sorted by year first, and then alphabetically.
 
+# 2021
+
+2 events so far.
+
+- [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
+- [ToorCon](https://talks.toorcon.net/toorcon21/)
+
 # 2020
 
-53 events so far.
+56 events so far.
 
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
@@ -20,8 +27,10 @@ The lists are sorted by year first, and then alphabetically.
 - [DevOpsDays Amsterdam](https://cfp.devopsdays.amsterdam/2020/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
-- [Enthusiasticon](https://pretalx.enthusiasticon.de/enthusiasticon-2020)
+- [EnthusiastiCon](https://pretalx.enthusiasticon.de/enthusiasticon-2020)
 - [ERPNext Germany](https://talks.seibert-media.net/erpnext2020/)
+- [FBP](https://fbp2020.de/contributions/)
+- [Fichtenfunk Community Conference](https://pretalx.freifunktag.de/fccv5/)
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [FOSS4G Calgary](https://pretalx.com/foss4g-calgary-2020/)
 - [FOSS4G Europe](https://pretalx.com/foss4ge2020)
@@ -31,7 +40,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Hack im Pott](https://pretalx.chaospott.de/hip4/)
 - [Haxogreen](https://pretalx.com/haxogreen-2020/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2020/)
-- [International Conference on Energy and Cities](https://submissions.energyandcities.org/icec2020/cfp)
+- [International Conference on Energy and Cities](https://submissions.energyandcities.org/icec2020/)
 - [International Symposium on Occupant Behavior](https://submissions.energyandcities.org/ob20/)
 - [Internet Freedom Festival](https://cfp.internetfreedomfestival.org/2020/)
 - [IT meets Industry](https://pretalx.com/imi2020/)
@@ -43,6 +52,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Linux Developer Conference](https://program.linuxdev-br.net/2020/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2020/)
 - [NorthSec](https://cfp.nsec.io/2020/)
+- [Notfunk-Symposium](https://talks.notfunk.radio/notfunk-symposium-2020/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon20/)
 - [OpenCamp](https://pretalx.opencamp.sk/o219/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
@@ -62,7 +72,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2019
 
-81 events.
+82 events.
 
 - 36C3 decentralised stages
     - [Art & Play](https://stage.artesmobiles.art/36c3/schedule/)
@@ -127,6 +137,7 @@ The lists are sorted by year first, and then alphabetically.
 - [PyCon UK](https://pretalx.com/pyconuk-2019/schedule/)
 - [ReCon Montreal](https://cfp.recon.cx/reconmtl2019/schedule/)
 - [ScotiaCon](https://schedule.scotiacon.org.uk/sc19/schedule/)
+- [ShellCon](https://cfp.shellcon.io/2019/)
 - [State of the Map](https://pretalx.com/sotm2019/schedule/)
 - [Studentischer Soziologiekongress](https://pretalx.com/ssk2019/schedule/)
 - [SUBSCRIBE](https://fahrplan.das-sendezentrum.de/subscribe10/schedule/)
