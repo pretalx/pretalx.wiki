@@ -66,6 +66,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
 - [Red Hat Summit 2020 Community Central Cloud Theate](https://pretalx.com/rhsumcc2020/)
 - [State of the Map](https://pretalx.com/sotm2020/)
+- [ShellCon](https://cfp.shellcon.io/2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
