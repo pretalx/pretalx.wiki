@@ -3,8 +3,9 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2021
 
-2 events so far.
+3 events so far.
 
+- [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 
