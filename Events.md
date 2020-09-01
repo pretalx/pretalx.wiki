@@ -3,15 +3,21 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2021
 
-3 events so far.
+<details>
+
+<summary>3 events so far.</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 
+</details>
+
 # 2020
 
-58 events so far.
+<details>
+
+<summary>58 events so far. A global pandemic is not a good time to run conferences, who knew.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -74,9 +80,15 @@ The lists are sorted by year first, and then alphabetically.
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
 - [Mini Maker Faire Heilbronn](https://talks.makerfaire-heilbronn.de/mini-maker-faire-heilbronn-2020/)
 
+</details>
+
 # 2019
 
+<details>
+
+<summary>
 82 events.
+</summary>
 
 - 36C3 decentralised stages
     - [Art & Play](https://stage.artesmobiles.art/36c3/schedule/)
@@ -156,9 +168,15 @@ The lists are sorted by year first, and then alphabetically.
 - [Wikidata Weekend](https://cfp.verschwoerhaus.de/wdwe19/schedule/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2019/)
 
+</details>
+
 # 2018
 
+<details>
+
+<summary>
 21 events.
+</summary>
 
 - 35C3 decentralised stages
     - [Chaos West](https://fahrplan.chaos-west.de/35c3chaoswest/schedule/)
@@ -182,6 +200,8 @@ The lists are sorted by year first, and then alphabetically.
 - [OwnCloud Conference](https://cfp.owncloud.com/occon18/schedule/)
 - [PrivacyWeek](https://2018.privacyweek.at/pw18/schedule/)
 - [TROOPERS](https://cfp.ernw-insight.de/tr18/cfp)
+
+</details>
 
 # 2017
 
