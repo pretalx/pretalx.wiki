@@ -17,10 +17,11 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>58 events so far. A global pandemic is not a good time to run conferences, who knew.</summary>
+<summary>75 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
+- [ArchConf](https://pretalx.com/arch-conf-online-2020/)
 - [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
@@ -28,11 +29,16 @@ The lists are sorted by year first, and then alphabetically.
 - [BSides TLV](https://cfp.bsidestlv.com/20/)
 - [Chaosflux](https://programm.chaosflux.de/2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
+- [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2020/schedule/)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-2020/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.be/2020/schedule/)
+- [COSCUP](https://pretalx.com/coscup2020/)
 - [CryptoRave](https://hola.cryptorave.org/2020/)
 - [DefensiveCon](https://www.defensivecon.org/dcon2020/schedule/)
+- [DENOG](https://pretalx.denog.de/denog12/)
 - [DevOpsDays Amsterdam](https://cfp.devopsdays.amsterdam/2020/)
+- [DiVOC](https://cfp.eh20.easterhegg.eu/eh20/)
+- [DiVOC – Push To Talk](https://talks.mrmcd.net/ptt/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
 - [EnthusiastiCon](https://pretalx.enthusiasticon.de/enthusiasticon-2020)
@@ -59,16 +65,23 @@ The lists are sorted by year first, and then alphabetically.
 - [lernOS All Stars Camp](https://pretalx.com/loscamp20/)
 - [Linux Days](https://pretalx.linuxdays.cz/2020/)
 - [Linux Developer Conference](https://program.linuxdev-br.net/2020/)
+- [Mini Maker Faire Heilbronn](https://talks.makerfaire-heilbronn.de/mini-maker-faire-heilbronn-2020/)
+- [NixCon](https://cfp.nixcon.org/nixcon2020/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2020/)
 - [NorthSec](https://cfp.nsec.io/2020/)
 - [Notfunk-Symposium](https://talks.notfunk.radio/notfunk-symposium-2020/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon20/)
 - [OpenCamp](https://pretalx.opencamp.sk/o219/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
+- [Open Science Fellows Program](https://pretalx.com/fellowsfreieswissen/)
+- [Open Source Firmware Conference](https://cfp.osfc.io/osfc2020/)
 - [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2020/)
 - [OWASP Kyiv](https://cfp.owaspukraine.org/owaspkyivwinter2020/)
+- [OW2 Online](https://pretalx.com/ow2online-20-2020/schedule/)
 - [PyCon IL](https://cfp.pycon.org.il/conference2020/cfp)
 - [PyCon LT](https://pretalx.com/pyconlt2020/)
+- [PyConline AU](https://pretalx.com/pycon-au-2020/schedule/)
+- [PyOhio](https://pretalx.com/pyohio-2020/)
 - [Python Machine Learning Conference](https://submit.geopython.net/ml2020/)
 - [R2Con](https://con.rada.re/r2con-2020/)
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
@@ -76,9 +89,11 @@ The lists are sorted by year first, and then alphabetically.
 - [State of the Map](https://pretalx.com/sotm2020/)
 - [ShellCon](https://cfp.shellcon.io/2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
+- [WriteTheDocs Australia and India](https://pretalx.com/write-the-docs-australia-2020/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
+- [WriteTheDocs Prague](https://pretalx.com/wtd-prague-2020/)
+- [Zukunft für alle](https://pretalx.com/zukunftfueralle/schedule/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
-- [Mini Maker Faire Heilbronn](https://talks.makerfaire-heilbronn.de/mini-maker-faire-heilbronn-2020/)
 
 </details>
 
