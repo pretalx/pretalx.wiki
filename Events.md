@@ -17,7 +17,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>75 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>76 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -27,6 +27,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
 - [BSidesBoulder](https://pretalx.bsidesboulder.org/bsidesboulder2020/)
 - [BSides TLV](https://cfp.bsidestlv.com/20/)
+- [BSides Toronto](https://pretalx.com/bsides-toronto-2020/schedule/)
 - [Chaosflux](https://programm.chaosflux.de/2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2020/schedule/)
