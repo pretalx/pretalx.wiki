@@ -5,9 +5,10 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>3 events so far.</summary>
+<summary>4 events so far.</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
+- [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 
@@ -17,7 +18,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>77 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>76 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -87,7 +88,6 @@ The lists are sorted by year first, and then alphabetically.
 - [R2Con](https://con.rada.re/r2con-2020/)
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
 - [Red Hat Summit 2020 Community Central Cloud Theate](https://pretalx.com/rhsumcc2020/)
-- [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [State of the Map](https://pretalx.com/sotm2020/)
 - [ShellCon](https://cfp.shellcon.io/2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
