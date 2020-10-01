@@ -18,7 +18,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>76 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>77 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -94,6 +94,7 @@ The lists are sorted by year first, and then alphabetically.
 - [WriteTheDocs Australia and India](https://pretalx.com/write-the-docs-australia-2020/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
 - [WriteTheDocs Prague](https://pretalx.com/wtd-prague-2020/)
+- [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2020/schedule/)
 - [Zukunft für alle](https://pretalx.com/zukunftfueralle/schedule/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt/cfp)
 
