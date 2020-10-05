@@ -5,9 +5,10 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>4 events so far.</summary>
+<summary>5 events so far.</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
+- [PyCascades](https://pretalx.com/pycascades-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
