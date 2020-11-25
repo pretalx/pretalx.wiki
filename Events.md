@@ -20,7 +20,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>79 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>81 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -61,6 +61,7 @@ The lists are sorted by year first, and then alphabetically.
 - [HOPE](https://scheduler.hope.net/hope2020/schedule/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2020/)
 - [International Conference on Energy and Cities](https://submissions.energyandcities.org/icec2020/)
+- [International Security Forum Bonn](https://pretalx.com/isfb20/schedule/)
 - [International Symposium on Occupant Behavior](https://submissions.energyandcities.org/ob20/)
 - [Internet Freedom Festival](https://cfp.internetfreedomfestival.org/2020/)
 - [IT meets Industry](https://pretalx.com/imi2020/)
@@ -71,6 +72,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Linux Days](https://pretalx.linuxdays.cz/2020/)
 - [Linux Developer Conference](https://program.linuxdev-br.net/2020/)
 - [Mini Maker Faire Heilbronn](https://talks.makerfaire-heilbronn.de/mini-maker-faire-heilbronn-2020/)
+- [MoodleMoot Greece](https://pretalx.ellak.gr/moodlemoot2020/schedule/)
 - [NixCon](https://cfp.nixcon.org/nixcon2020/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2020/)
 - [NorthSec](https://cfp.nsec.io/2020/)
