@@ -5,9 +5,10 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>7 events so far.</summary>
+<summary>8 events so far.</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
+- [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
