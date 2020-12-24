@@ -5,8 +5,9 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>11 events so far.</summary>
+<summary>12 events so far.</summary>
 
+- [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
