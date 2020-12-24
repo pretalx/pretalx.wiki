@@ -24,7 +24,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>85 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>86 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -98,6 +98,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Python Machine Learning Conference](https://submit.geopython.net/ml2020/)
 - [R2Con](https://con.rada.re/r2con-2020/)
 - rc3
+    - [RC3 ChaosZone](https://cfp.chaoszone.cz/csr20/schedule/)
     - [RC3 Studio Talks](https://pretalx.rc3.studio/rc3-channels-2020/schedule/)
     - [RC3 Wikipaka](https://cfp.verschwoerhaus.de/rc3-2020/schedule/#2020-12-27)
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
