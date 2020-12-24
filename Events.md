@@ -5,9 +5,10 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>10 events so far.</summary>
+<summary>11 events so far.</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
+- [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
