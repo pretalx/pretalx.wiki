@@ -5,11 +5,12 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>9 events so far.</summary>
+<summary>10 events so far.</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
+- [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
@@ -23,7 +24,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>84 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>85 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -70,6 +71,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Internet Freedom Festival](https://cfp.internetfreedomfestival.org/2020/)
 - [IT meets Industry](https://pretalx.com/imi2020/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
+- [Jufo Mentoring](https://talks.jufo-alumni.de/6-jufo-mentoring/schedule/)
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
 - [LabMan](https://present.labman.io/2020/)
 - [lernOS All Stars Camp](https://pretalx.com/loscamp20/)
