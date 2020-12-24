@@ -5,20 +5,26 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>12 events so far.</summary>
+<summary>18 events so far.</summary>
 
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
+- [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
+- [GeoPython](https://submit.geopython.net/gp2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
+- [MozFest](https://pretalx.com/mozfest-2021/)
+- [NorthSec](https://cfp.nsec.io/northsec-2021/)
+- [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
+- [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
 
 </details>
 
@@ -26,7 +32,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>86 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>101 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -35,10 +41,14 @@ The lists are sorted by year first, and then alphabetically.
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
 - [Barcamp Soziale Arbeit](https://pretalx.com/sozialcamp2020/schedule/)
+- [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn20-digital/schedule/)
+- [BIPoC Climate Justice Conference](https://event.klimacamp-leipzigerland.de/bipoc-cj-conf2020/schedule/)
 - [Bonner Netzwerkabend](https://pretalx.com/netzwerkabend/schedule/)
 - [BSidesBoulder](https://pretalx.bsidesboulder.org/bsidesboulder2020/)
 - [BSides TLV](https://cfp.bsidestlv.com/20/)
 - [BSides Toronto](https://pretalx.com/bsides-toronto-2020/schedule/)
+- [CampGNDd](https://event.campgnd.com/campgndd/schedule/)
+- [Camp ++](https://pretalx.hsbp.org/camppp7e4/schedule/)
 - [Chaosflux](https://programm.chaosflux.de/2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2020/schedule/)
@@ -57,12 +67,15 @@ The lists are sorted by year first, and then alphabetically.
 - [ERPNext Germany](https://talks.seibert-media.net/erpnext2020/)
 - [FBP](https://fbp2020.de/contributions/)
 - [Fichtenfunk Community Conference](https://pretalx.freifunktag.de/fccv5/)
+- [FOSSCOM](https://pretalx.2020.fosscomm.gr/fosscomm-2020/schedule/) with a custom Greek localisation
 - [FOSSGIS](https://pretalx.com/fossgis2020/cfp)
 - [FOSS4G Calgary](https://pretalx.com/foss4g-calgary-2020/)
 - [FOSS4G Europe](https://pretalx.com/foss4ge2020)
 - [Frühjahrsfachgespräch](https://cfp.guug.de/ffg2020/)
+- [gCON](https://p.gcon.one/2020/)
 - [GeoPython](https://submit.geopython.net/gp2020/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt20/cfp)
+- [hack.lu](https://cfp.hack.lu/hack-lu-2020/)
 - [Hack im Pott](https://pretalx.chaospott.de/hip4/)
 - [Haxogreen](https://pretalx.com/haxogreen-2020/)
 - [HOPE](https://scheduler.hope.net/hope2020/schedule/)
@@ -81,18 +94,23 @@ The lists are sorted by year first, and then alphabetically.
 - [Linux Developer Conference](https://program.linuxdev-br.net/2020/)
 - [Mini Maker Faire Heilbronn](https://talks.makerfaire-heilbronn.de/mini-maker-faire-heilbronn-2020/)
 - [MoodleMoot Greece](https://pretalx.ellak.gr/moodlemoot2020/schedule/)
+- [Nachhaltigkeitscamp Bonn](https://pretalx.com/ncbn/schedule/)
 - [NixCon](https://cfp.nixcon.org/nixcon2020/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2020/)
 - [NorthSec](https://cfp.nsec.io/2020/)
 - [Notfunk-Symposium](https://talks.notfunk.radio/notfunk-symposium-2020/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon20/)
+- [OpenBike](https://cfp.verschwoerhaus.de/openbike2020/schedule/)
 - [OpenCamp](https://pretalx.opencamp.sk/o219/)
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
 - [Open Science Fellows Program](https://pretalx.com/fellowsfreieswissen/)
 - [Open Source Firmware Conference](https://cfp.osfc.io/osfc2020/)
 - [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2020/)
 - [OWASP Kyiv](https://cfp.owaspukraine.org/owaspkyivwinter2020/)
+- [OWASP Ukraine](https://cfp.owaspukraine.org/owaspukraine2020/schedule/)
 - [OW2 Online](https://pretalx.com/ow2online-20-2020/schedule/)
+- [PIKSEL](https://pretalx.com/piksel20/schedule/)
+- [PrivacyWeek](https://cfp.privacyweek.at/pw20/schedule/)
 - [PyCon IL](https://cfp.pycon.org.il/conference2020/cfp)
 - [PyCon LT](https://pretalx.com/pyconlt2020/)
 - [PyConline AU](https://pretalx.com/pycon-au-2020/schedule/)
@@ -101,6 +119,8 @@ The lists are sorted by year first, and then alphabetically.
 - [R2Con](https://con.rada.re/r2con-2020/)
 - rc3
     - [RC3 ChaosZone](https://cfp.chaoszone.cz/csr20/schedule/)
+    - [RC3 Open Infrastructure Orbit](https://talks.rc3.oio.social/r3c-oio/schedule/)
+    - [RC3 Sendezentrum](https://fahrplan.das-sendezentrum.de/rc3/schedule/)
     - [RC3 Studio Talks](https://pretalx.rc3.studio/rc3-channels-2020/schedule/)
     - [RC3 Wikipaka](https://cfp.verschwoerhaus.de/rc3-2020/schedule/#2020-12-27)
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
@@ -109,6 +129,7 @@ The lists are sorted by year first, and then alphabetically.
 - [State of the Map](https://pretalx.com/sotm2020/)
 - [ShellCon](https://cfp.shellcon.io/2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
+- [WIR Belegungsplan](https://wir.stadtkulturbund-wuelfrath.de/wir-2020/)
 - [WriteTheDocs Australia and India](https://pretalx.com/write-the-docs-australia-2020/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
 - [WriteTheDocs Prague](https://pretalx.com/wtd-prague-2020/)
@@ -123,7 +144,7 @@ The lists are sorted by year first, and then alphabetically.
 <details>
 
 <summary>
-82 events.
+84 events.
 </summary>
 
 - 36C3 decentralised stages
@@ -141,6 +162,7 @@ The lists are sorted by year first, and then alphabetically.
 - [All Systems Go](https://cfp.all-systems-go.io/ASG2019/schedule/)
 - [ATNOG 1](https://pretalx.denog.de/atnog201901/schedule/)
 - [ATNOG 2](https://pretalx.denog.de/atnog201902/schedule/)
+- [BSides TLV](https://cfp19.bsidestlv.com/19/)
 - [BSides Vienna](https://cfp.bsidesvienna.at/bsv19/cfp)
 - [Camp++](https://pretalx.hsbp.org/camppp7e3/schedule/)
 - [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2019/schedule/)
@@ -170,6 +192,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2019/schedule/) – a good example for the French localisation
 - [Jugend Hackt Halle](https://cfp.chaoszone.cz/jhh2019/)
 - [JuliaCon](https://pretalx.com/juliacon2019/schedule/)
+- [Linux Days](https://pretalx.linuxdays.cz/2019/schedule/)
 - [Linux Developer Conference Brazil](https://cfp.linuxdev-br.net/2019/schedule/)
 - [MISP Threat sharing summit](https://cfp.hack.lu/tsc19/)
 - [Mobility Symposium](https://pretalx.technologiestiftung-berlin.de/ms219/)
