@@ -32,7 +32,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>101 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>102 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -54,6 +54,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2020/schedule/)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-2020/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.be/2020/schedule/)
+- [CozyConf](https://pretalx.com/cozyconf-2020/schedule/)
 - [COSCUP](https://pretalx.com/coscup2020/)
 - [CryptoRave](https://hola.cryptorave.org/2020/)
 - [DefensiveCon](https://www.defensivecon.org/dcon2020/schedule/)
