@@ -5,7 +5,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>18 events so far.</summary>
+<summary>19 events so far.</summary>
 
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
@@ -13,6 +13,7 @@ The lists are sorted by year first, and then alphabetically.
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
+- [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
