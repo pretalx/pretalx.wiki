@@ -5,7 +5,7 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>19 events so far.</summary>
+<summary>21 events so far.</summary>
 
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
@@ -19,8 +19,10 @@ The lists are sorted by year first, and then alphabetically.
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
+- [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
+- [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
