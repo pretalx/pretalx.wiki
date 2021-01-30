@@ -5,13 +5,14 @@ The lists are sorted by year first, and then alphabetically.
 
 <details>
 
-<summary>21 events so far.</summary>
+<summary>22 events so far.</summary>
 
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
+- [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
