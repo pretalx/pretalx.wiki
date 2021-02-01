@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2021
 
-23 events so far:
+24 events so far:
 
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
@@ -15,6 +15,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
+- [JuliaCon](https://pretalx.com/juliacon2021/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
