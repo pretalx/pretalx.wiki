@@ -3,9 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2021
 
-<details>
-
-<summary>22 events so far.</summary>
+23 events so far:
 
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
@@ -22,6 +20,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
+- [PADSEC](https://cfp.padsec.com/padsec-2020/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
@@ -30,13 +29,12 @@ The lists are sorted by year first, and then alphabetically.
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
 
-</details>
 
 # 2020
 
 <details>
 
-<summary>103 events so far. Some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>103 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
