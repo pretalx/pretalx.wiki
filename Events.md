@@ -3,16 +3,19 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2021
 
-24 events so far:
+28 events so far:
 
+- [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
+- [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
+- [Installfest](https://pretalx.installfest.cz/installfest-2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
 - [JuliaCon](https://pretalx.com/juliacon2021/)
@@ -21,6 +24,7 @@ The lists are sorted by year first, and then alphabetically.
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
+- [OWASP Kyev Winter](https://cfp.owaspukraine.org/okw2021/)
 - [PADSEC](https://cfp.padsec.com/padsec-2020/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
