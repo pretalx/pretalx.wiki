@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 # 2021
 
-28 events so far:
+29 events so far:
 
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
@@ -15,6 +15,7 @@ The lists are sorted by year first, and then alphabetically.
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
+- [INFORMATIK](https://pretalx.com/informatik2021/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
