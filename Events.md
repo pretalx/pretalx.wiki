@@ -1,12 +1,17 @@
 This is a list of events using pretalx. If you use pretalx, why not add yourself to the list?
 The lists are sorted by year first, and then alphabetically.
 
+You'll notice that some of the older events aren't available online anymore.
+Those are usually self-hosted pretalx instances.
+Let me use the chance to point menaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and it's website is broken now, could you please fix it".
+
 # 2021
 
-29 events so far:
+30 events so far:
 
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
+- [CEPOL Conference](https://conference.cepol.europa.eu/cepol-online-conference-2021/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
