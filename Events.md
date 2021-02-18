@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-30 events so far:
+31 events so far:
 
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
@@ -25,6 +25,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
 - [JuliaCon](https://pretalx.com/juliacon2021/)
+- [kindGERECHT](https://pretalx.com/kindgerecht/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
