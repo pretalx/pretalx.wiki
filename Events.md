@@ -7,8 +7,9 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-32 events so far:
+33 events so far:
 
+- [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [CEPOL Conference](https://conference.cepol.europa.eu/cepol-online-conference-2021/)
