@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-33 events so far:
+34 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
@@ -38,6 +38,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
+- [State of the Map](https://pretalx.com/sotm2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
