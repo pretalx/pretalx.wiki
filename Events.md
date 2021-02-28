@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-35 events so far:
+36 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
@@ -38,6 +38,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [QT Desktop Days](https://www.qtdesktopdays.com/qtdesktopdays21/)
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
+- [Red Team Summit](https://cfp.redteamsummit.com/rts-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [State of the Map](https://pretalx.com/sotm2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
@@ -50,7 +51,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 <details>
 
-<summary>103 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>104 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -131,6 +132,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [OW2 Online](https://pretalx.com/ow2online-20-2020/schedule/)
 - [PIKSEL](https://pretalx.com/piksel20/schedule/)
 - [PrivacyWeek](https://cfp.privacyweek.at/pw20/schedule/)
+- [PwnedCR](https://cfp.pwnedcr.rocks/pwnedcr/)
 - [PyCon IL](https://cfp.pycon.org.il/conference2020/cfp)
 - [PyCon LT](https://pretalx.com/pyconlt2020/)
 - [PyConline AU](https://pretalx.com/pycon-au-2020/schedule/)
