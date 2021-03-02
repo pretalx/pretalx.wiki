@@ -7,10 +7,11 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-36 events so far:
+39 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
+- [CampGNDd](https://event.campgnd.com/campgndd2021/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [CEPOL Conference](https://conference.cepol.europa.eu/cepol-online-conference-2021/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
@@ -19,6 +20,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
+- [DjangoCon Europe](https://cfp.2021.djangocon.eu/2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [Haxogreen](https://pretalx.com/haxogreen-2021/)
@@ -45,13 +47,14 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
+- [ZeroNights](https://01x.cfp.zeronights.ru/zn2021/)
 
 
 # 2020
 
 <details>
 
-<summary>104 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>105 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -82,6 +85,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [DevOpsDays Amsterdam](https://cfp.devopsdays.amsterdam/2020/)
 - [DiVOC](https://cfp.eh20.easterhegg.eu/eh20/)
 - [DiVOC – Push To Talk](https://talks.mrmcd.net/ptt/)
+- [DjangoCon Europe](https://cfp.2021.djangocon.eu/porto/)
 - [draw.io & Linchpin Infosession](https://talks.seibert-media.net/infosession20/)
 - [EasterHegg](https://cfp.eh20.easterhegg.eu/eh20/)
 - [EnthusiastiCon](https://pretalx.enthusiasticon.de/enthusiasticon-2020)
