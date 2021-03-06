@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-39 events so far:
+40 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
@@ -22,6 +22,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [DjangoCon Europe](https://cfp.2021.djangocon.eu/2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
+- [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [Haxogreen](https://pretalx.com/haxogreen-2021/)
 - [INFORMATIK](https://pretalx.com/informatik2021/)
