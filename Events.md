@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-42 events so far:
+43 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
@@ -19,6 +19,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
+- [DENOG Meetup 2021-02](https://pretalx.com/denog-meetup-2021-02/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [DjangoCon Europe](https://cfp.2021.djangocon.eu/2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
