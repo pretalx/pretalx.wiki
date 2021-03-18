@@ -7,11 +7,12 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-44 events so far:
+45 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CampGNDd](https://event.campgnd.com/campgndd2021/)
+- [Camp++](https://pretalx.hsbp.org/camppp7e5/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [CEPOL Conference](https://conference.cepol.europa.eu/cepol-online-conference-2021/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
@@ -75,7 +76,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [BSides TLV](https://cfp.bsidestlv.com/20/)
 - [BSides Toronto](https://pretalx.com/bsides-toronto-2020/schedule/)
 - [CampGNDd](https://event.campgnd.com/campgndd/schedule/)
-- [Camp ++](https://pretalx.hsbp.org/camppp7e4/schedule/)
+- [Camp++](https://pretalx.hsbp.org/camppp7e4/schedule/)
 - [Chaosflux](https://programm.chaosflux.de/2020/)
 - [charmed!](https://pretalx.charmedhypno.org/charmed2020/cfp)
 - [Climate Camp Leipzig](https://event.klimacamp-leipzigerland.de/2020/schedule/)
