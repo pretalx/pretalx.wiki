@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-45 events so far:
+46 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
@@ -38,6 +38,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
+- [OWASP Kyev Spring](https://cfp.owaspukraine.org/okspring2021/)
 - [OWASP Kyev Winter](https://cfp.owaspukraine.org/okw2021/)
 - [PADSEC](https://cfp.padsec.com/padsec-2020/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
