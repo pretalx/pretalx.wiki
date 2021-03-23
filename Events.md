@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-48 events so far:
+49 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
@@ -35,6 +35,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
 - [JuliaCon](https://pretalx.com/juliacon2021/)
 - [kindGERECHT](https://pretalx.com/kindgerecht/)
+- [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
