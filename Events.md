@@ -7,10 +7,11 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-49 events so far:
+54 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
+- [BSides Montreal](https://pretalx.com/bsides-montreal-2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CampGNDd](https://event.campgnd.com/campgndd2021/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e5/)
@@ -24,6 +25,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [DENOG Meetup 2021-02](https://pretalx.com/denog-meetup-2021-02/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [DjangoCon Europe](https://cfp.2021.djangocon.eu/2021/)
+- [Endpoint Security](https://pretalx.com/ep/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
@@ -37,6 +39,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [kindGERECHT](https://pretalx.com/kindgerecht/)
 - [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
+- [Next Generation OT Firewall](https://pretalx.com/otdt/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
@@ -50,6 +53,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
 - [Red Team Summit](https://cfp.redteamsummit.com/rts-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
+- [Sec 4 Safety](https://pretalx.com/s4s/)
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/)
 - [SharkFest US](https://pretalx.packet-foo.com/sharkfest-21-virtual-us-2021/)
 - [State of the Map](https://pretalx.com/sotm2021/)
@@ -57,6 +61,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
+- [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2021/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2021/)
 
 
