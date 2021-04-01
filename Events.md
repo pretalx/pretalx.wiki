@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-54 events so far:
+55 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
@@ -46,6 +46,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [OWASP Kyev Spring](https://cfp.owaspukraine.org/okspring2021/)
 - [OWASP Kyev Winter](https://cfp.owaspukraine.org/okw2021/)
+- [OWASP Lviv Spring](https://cfp.owaspukraine.org/lvivspring2021/)
 - [PADSEC](https://cfp.padsec.com/padsec-2020/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [PyOhio](https://pretalx.com/pyohio-2021/)
