@@ -7,11 +7,12 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-56 events so far:
+57 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2021/)
+- [BSides SATX](https://cfp.bsidessatx.com/2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
 - [CampGNDd](https://event.campgnd.com/campgndd2021/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e5/)
