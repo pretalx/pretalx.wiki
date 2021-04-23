@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-61 events so far:
+62 events so far:
 
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
@@ -66,6 +66,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
+- [Wireless Community Weekend](https://pretalx.freifunktag.de/ffwcw2021/)
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
 - [WriteTheDocs Prague](https://pretalx.com/write-the-docs-prague-2021/)
 - [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2021/)
