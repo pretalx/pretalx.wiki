@@ -7,7 +7,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 
 # 2021
 
-65 events so far:
+66 events so far:
 
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
@@ -42,6 +42,7 @@ Let me use the chance to point menaningfully at the hosting service at pretalx.c
 - [JuliaCon](https://pretalx.com/juliacon2021/)
 - [kindGERECHT](https://pretalx.com/kindgerecht/)
 - [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
+- [lernOScon](https://pretalx.com/loscon21/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [Next Generation OT Firewall](https://pretalx.com/otdt/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2021/)
