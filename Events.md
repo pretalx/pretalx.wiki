@@ -3,7 +3,7 @@ The lists are sorted by year first, and then alphabetically.
 
 You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
-Let me use the chance to point menaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and it's website is broken now, could you please fix it".
+Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
 # 2021
 
