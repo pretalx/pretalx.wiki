@@ -7,7 +7,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-68 events so far:
+72 events so far:
 
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
@@ -30,6 +30,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Endpoint Security](https://pretalx.com/ep/)
 - [EnviroInfo](https://pretalx.com/enviroinfo2021/)
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
+  - [Microsoft AI for Earth](https://callforpapers.2021.foss4g.org/microsoft-al-for-earth-2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
@@ -63,6 +64,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
 - [Red Team Summit](https://cfp.redteamsummit.com/rts-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
+- [Scientix](https://pretalx.ellak.gr/scientix2021/) with a Greek translation
 - [Sec 4 Safety](https://pretalx.com/s4s/)
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/)
 - [SharkFest US](https://pretalx.packet-foo.com/sharkfest-21-virtual-us-2021/)
@@ -70,6 +72,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [State of the Map Africa](https://pretalx.com/sotm-africa-2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
+- [Wikimania](https://pretalx.com/movement-groups-affiliates-session-submission-2021/) [2021](https://pretalx.com/individuals-collectives-session-submission-2021/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/ffwcw2021/)
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
