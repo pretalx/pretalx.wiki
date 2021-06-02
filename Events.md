@@ -5,6 +5,16 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
+# 2022
+
+<details>
+
+<summary>1 event so far:</summary>
+
+- [Haxogreen](https://pretalx.com/haxogreen-2022/)
+
+</details>
+
 # 2021
 
 73 events so far:
