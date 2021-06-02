@@ -7,7 +7,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-72 events so far:
+73 events so far:
 
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
@@ -70,6 +70,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [SharkFest US](https://pretalx.packet-foo.com/sharkfest-21-virtual-us-2021/)
 - [State of the Map](https://pretalx.com/sotm2021/)
 - [State of the Map Africa](https://pretalx.com/sotm-africa-2021/)
+- [Tools 4 Agile Teams](https://talks.seibert-media.net/tools4agileteams2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [Wikimania](https://pretalx.com/movement-groups-affiliates-session-submission-2021/) [2021](https://pretalx.com/individuals-collectives-session-submission-2021/)
