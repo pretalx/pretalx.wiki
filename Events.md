@@ -17,8 +17,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-73 events so far:
+74 events so far:
 
+- [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
