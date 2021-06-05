@@ -17,7 +17,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-74 events so far:
+75 events so far:
 
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
@@ -43,6 +43,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
   - [Microsoft AI for Earth](https://callforpapers.2021.foss4g.org/microsoft-al-for-earth-2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
+- [gCON](https://p.gcon.one/2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
