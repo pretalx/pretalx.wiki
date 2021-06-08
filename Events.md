@@ -17,7 +17,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-75 events so far:
+76 events so far:
 
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
@@ -55,6 +55,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
 - [JuliaCon](https://pretalx.com/juliacon2021/)
 - [kindGERECHT](https://pretalx.com/kindgerecht/)
+- [KlimaCamp Leipziger Land](https://event.klimacamp-leipzigerland.de/2021/)
 - [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
 - [lernOScon](https://pretalx.com/loscon21/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
