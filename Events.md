@@ -17,7 +17,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-80 events so far:
+82 events so far:
 
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
@@ -58,6 +58,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [kivi PyCon](https://pretalx.com/kiwipycon-2021/)
 - [KlimaCamp Leipziger Land](https://event.klimacamp-leipzigerland.de/2021/)
 - [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
+- [Kritis Security](https://pretalx.com/kritis-2/)
 - [lernOScon](https://pretalx.com/loscon21/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [Next Generation OT Firewall](https://pretalx.com/otdt/)
@@ -93,6 +94,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Wikimania](https://pretalx.com/movement-groups-affiliates-session-submission-2021/) [2021](https://pretalx.com/individuals-collectives-session-submission-2021/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/ffwcw2021/)
+- [WriteTheDocs Australia and India](https://pretalx.com/wtd-australia-and-india-2021/)
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
 - [WriteTheDocs Prague](https://pretalx.com/write-the-docs-prague-2021/)
 - [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2021/)
