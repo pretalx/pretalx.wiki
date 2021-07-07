@@ -9,8 +9,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>1 event so far:</summary>
+<summary>2 events so far:</summary>
 
+- [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 
 </details>
