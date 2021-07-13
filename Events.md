@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-85 events so far:
+87 events so far:
 
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
@@ -78,6 +78,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PIKSEL Festival](https://pretalx.com/piksel21/)
 - [PrivacyWeek](https://cfp.privacyweek.at/pw21/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
+- [PyCon LT](https://pretalx.com/pyconlt2020/)
 - [PyCon Sweden](https://pretalx.com/pycon-sweden-2021/)
 - [PyConline AU](https://pretalx.com/pycon-au-2021/)
 - [PyOhio](https://pretalx.com/pyohio-2021/)
@@ -89,6 +90,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Sec 4 Safety](https://pretalx.com/s4s/)
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/)
 - [SharkFest US](https://pretalx.packet-foo.com/sharkfest-21-virtual-us-2021/)
+- [ShellCon](https://cfp.shellcon.io/2021/)
 - [State of the Map](https://pretalx.com/sotm2021/)
 - [State of the Map Africa](https://pretalx.com/sotm-africa-2021/)
 - [Tools 4 Agile Teams](https://talks.seibert-media.net/tools4agileteams2021/)
