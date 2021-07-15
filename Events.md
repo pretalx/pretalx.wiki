@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-88 events so far:
+89 events so far:
 
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
@@ -35,6 +35,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [COSCUP](https://pretalx.com/coscup-2021/)
 - [Day of the Podcast](https://pretalx.c3voc.de/dotp21/)
+- [DENOG 13](https://pretalx.com/denog13/)
 - [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
 - [DENOG Meetup 2021-02](https://pretalx.com/denog-meetup-2021-02/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
