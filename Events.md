@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-90 events so far:
+91 events so far:
 
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
@@ -71,6 +71,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
+- [OWASP Kyev Fall](https://cfp.owaspukraine.org/okfall2021/)
 - [OWASP Kyev Spring](https://cfp.owaspukraine.org/okspring2021/)
 - [OWASP Kyev Summer](https://cfp.owaspukraine.org/oksummer2021/)
 - [OWASP Kyev Winter](https://cfp.owaspukraine.org/okw2021/)
