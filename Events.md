@@ -18,8 +18,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-91 events so far:
+93 events so far:
 
+- [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
@@ -52,6 +53,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [Haxogreen](https://pretalx.com/haxogreen-2021/)
+- [Health Challenge Thailand](https://conf.starter-app.xyz/health-challenge-thailand-2021/)
 - [INFORMATIK](https://pretalx.com/informatik2021/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
