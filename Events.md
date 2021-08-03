@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-93 events so far:
+94 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
@@ -33,6 +33,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
 - [CEPOL Conference](https://conference.cepol.europa.eu/cepol-online-conference-2021/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
+- [Cloud Native Rejekts NA](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-na-los-angeles-hybrid-2021/)
 - [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [COSCUP](https://pretalx.com/coscup-2021/)
 - [Day of the Podcast](https://pretalx.c3voc.de/dotp21/)
