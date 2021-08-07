@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-94 events so far:
+98 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
@@ -31,15 +31,18 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [CampGNDd](https://event.campgnd.com/campgndd2021/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e5/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
+- [CCOSS](https://convoca.dev/ccoss-2021-online-cfp/)
 - [CEPOL Conference](https://conference.cepol.europa.eu/cepol-online-conference-2021/)
 - [Charmed!](https://pretalx.charmedhypno.org/charmed2021/)
 - [Cloud Native Rejekts NA](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-na-los-angeles-hybrid-2021/)
 - [Config Management Camp FOSDEM](https://cfp.cfgmgmtcamp.org/fosdem2021/)
 - [COSCUP](https://pretalx.com/coscup-2021/)
+- [Data Days](https://convoca.dev/datadays-2021/)
 - [Day of the Podcast](https://pretalx.c3voc.de/dotp21/)
 - [DENOG 13](https://pretalx.com/denog13/)
 - [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
 - [DENOG Meetup 2021-02](https://pretalx.com/denog-meetup-2021-02/)
+- [DevDay 4 Women](https://convoca.dev/dev-day-4-women-marzo-2021/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [DjangoCon Europe](https://cfp.2021.djangocon.eu/2021/)
 - [Endpoint Security](https://pretalx.com/ep/)
@@ -72,6 +75,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [NoNameCon](https://cfp.nonamecon.org/nnc2021/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
+- [Open Source Firmware Conference](https://talks.osfc.io/osfc2021/)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [OWASP Kyev Fall](https://cfp.owaspukraine.org/okfall2021/)
@@ -119,7 +123,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>105 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>109 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -147,6 +151,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [CryptoRave](https://hola.cryptorave.org/2020/)
 - [DefensiveCon](https://www.defensivecon.org/dcon2020/schedule/)
 - [DENOG](https://pretalx.denog.de/denog12/)
+- [DevDay 4 Women](https://convoca.dev/dd4w2020/schedule)
 - [DevOpsDays Amsterdam](https://cfp.devopsdays.amsterdam/2020/)
 - [DiVOC](https://cfp.eh20.easterhegg.eu/eh20/)
 - [DiVOC – Push To Talk](https://talks.mrmcd.net/ptt/)
@@ -175,6 +180,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [International Symposium on Occupant Behavior](https://submissions.energyandcities.org/ob20/)
 - [Internet Freedom Festival](https://cfp.internetfreedomfestival.org/2020/)
 - [IT meets Industry](https://pretalx.com/imi2020/)
+- [JConf Mexico](https://convoca.dev/jconf-mexico-2020/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2020/cfp)
 - [Jufo Mentoring](https://talks.jufo-alumni.de/6-jufo-mentoring/schedule/)
 - [JuliaCon](https://pretalx.com/JuliaCon2020/)
@@ -200,6 +206,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OWASP Ukraine](https://cfp.owaspukraine.org/owaspukraine2020/schedule/)
 - [OW2 Online](https://pretalx.com/ow2online-20-2020/schedule/)
 - [PIKSEL](https://pretalx.com/piksel20/schedule/)
+- [PosaDev](https://convoca.dev/posadev-2020/schedule)
 - [PrivacyWeek](https://cfp.privacyweek.at/pw20/schedule/)
 - [PwnedCR](https://cfp.pwnedcr.rocks/pwnedcr/)
 - [PyCon IL](https://cfp.pycon.org.il/conference2020/cfp)
@@ -217,6 +224,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Recon Montreal](https://cfp.recon.cx/rmt2020/)
 - [Red Hat Summit 2020 Community Central Cloud Theate](https://pretalx.com/rhsumcc2020/)
 - [Remote Rhein Ruhr Stage](https://pretalx.r3s.nrw/r3s/)
+- [SG Virtual 20.11](https://convoca.dev/sgvirtual-20-11/)
 - [State of the Map](https://pretalx.com/sotm2020/)
 - [ShellCon](https://cfp.shellcon.io/2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
