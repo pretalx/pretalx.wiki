@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-98 events so far:
+99 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
@@ -70,6 +70,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
 - [Kritis Security](https://pretalx.com/kritis-2/)
 - [lernOScon](https://pretalx.com/loscon21/)
+- [MatomoCamp](https://schedule.matomocamp.org/matomocamp-2021/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [Next Generation OT Firewall](https://pretalx.com/otdt/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2021/)
