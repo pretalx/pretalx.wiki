@@ -18,9 +18,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-99 events so far:
+103 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
+- [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
@@ -52,6 +53,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
   - [Italy](https://callforpapers.2021.foss4g.org/foss4g-italy-2021/)
   - [Microsoft AI for Earth](https://callforpapers.2021.foss4g.org/microsoft-al-for-earth-2021/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
+- [FutureCamp](https://event.bonn.digital/futurecamp21/)
 - [gCON](https://p.gcon.one/2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
@@ -99,6 +101,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Red Team Summit](https://cfp.redteamsummit.com/rts-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [Scientix](https://pretalx.ellak.gr/scientix2021/) with a Greek translation
+- [SDF](https://pretalx.fdx.link/sdf2021/schedule/)
 - [Sec 4 Safety](https://pretalx.com/s4s/)
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/)
 - [SharkFest US](https://pretalx.packet-foo.com/sharkfest-21-virtual-us-2021/)
@@ -109,6 +112,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
 - [VUKA Welt Barcamp](https://pretalx.com/vuka-welt-barcamp-2021/schedule/)
+- [The Way Ahead](https://pretalx.fdx.link/thewayahead2021/schedule/)
 - [Wikimania](https://pretalx.com/movement-groups-affiliates-session-submission-2021/) [2021](https://pretalx.com/individuals-collectives-session-submission-2021/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/ffwcw2021/)
@@ -124,7 +128,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>109 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>111 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
@@ -132,6 +136,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ArkCon](https://pretalx.com/arkcon-2020/)
 - [Atlassian Summit](https://talks.seibert-media.net/summit20/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2020/)
+- [Barcamp Bonn](https://event.bonn.digital/bcbn2020/schedule/)
 - [Barcamp Soziale Arbeit](https://pretalx.com/sozialcamp2020/schedule/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn20-digital/schedule/)
 - [BIPoC Climate Justice Conference](https://event.klimacamp-leipzigerland.de/bipoc-cj-conf2020/schedule/)
@@ -229,6 +234,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [State of the Map](https://pretalx.com/sotm2020/)
 - [ShellCon](https://cfp.shellcon.io/2020/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams2020/)
+- [Weihnachtsmarkt bonn.digital](https://event.bonn.digital/weihnachtsmarkt-bonn-2020/schedule/)
 - [WIR Belegungsplan](https://wir.stadtkulturbund-wuelfrath.de/wir-2020/)
 - [WriteTheDocs Australia and India](https://pretalx.com/write-the-docs-australia-2020/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2020/)
