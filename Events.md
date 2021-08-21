@@ -18,7 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-103 events so far:
+104 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -79,6 +79,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [Open Source Firmware Conference](https://talks.osfc.io/osfc2021/)
+- [OT Network Monitoring](https://pretalx.com/nm21/cfp)
 - [OT Vulnerability Management](https://pretalx.com/vm/)
 - [OW2Con](https://pretalx.com/ow2con-2021/)
 - [OWASP Kyev Fall](https://cfp.owaspukraine.org/okfall2021/)
