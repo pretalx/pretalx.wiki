@@ -9,16 +9,17 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>2 events so far:</summary>
+<summary>3 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
+- [ICLaVE](https://pretalx.dioe.at/iclave11/)
 
 </details>
 
 # 2021
 
-107 events so far:
+106 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -61,7 +62,6 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [Haxogreen](https://pretalx.com/haxogreen-2021/)
 - [Health Challenge Thailand](https://conf.starter-app.xyz/health-challenge-thailand-2021/)
-- [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [INFORMATIK](https://pretalx.com/informatik2021/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
