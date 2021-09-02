@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-106 events so far:
+107 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -45,7 +45,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DENOG 13](https://pretalx.com/denog13/)
 - [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
 - [DENOG Meetup 2021-02](https://pretalx.com/denog-meetup-2021-02/)
-- [DevDay 4 Women](https://convoca.dev/dev-day-4-women-marzo-2021/)
+- [DevDay 4 Women March](https://convoca.dev/dev-day-4-women-marzo-2021/)
+- [DevDay 4 Women November](https://convoca.dev/dev-day-4-women-noviembre-2021/)
 - [DiVOC](https://pretalx.c3voc.de/divoc-reboot-to-respawn-2021/)
 - [DjangoCon Europe](https://cfp.2021.djangocon.eu/2021/)
 - [Endpoint Security](https://pretalx.com/ep/)
