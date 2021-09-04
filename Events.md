@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-108 events so far:
+110 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -30,6 +30,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2021/)
 - [BSides SATX](https://cfp.bsidessatx.com/2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
+- [BSides Toronto](https://pretalx.com/bsides-toronto-2021/)
 - [CampGNDd](https://event.campgnd.com/campgndd2021/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e5/)
 - [CarolinaCon](https://cfp.carolinacon.org/cc-online/)
@@ -120,6 +121,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Vvoid camp](https://pretalx.vvoid.camp/camp21/schedule/)
 - [The Way Ahead](https://pretalx.fdx.link/thewayahead2021/schedule/)
 - [Wikimania](https://pretalx.com/movement-groups-affiliates-session-submission-2021/) [2021](https://pretalx.com/individuals-collectives-session-submission-2021/)
+- [Wiki Indaba](https://pretalx.com/wiki-indaba-2021/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/ffwcw2021/)
 - [WriteTheDocs Australia and India](https://pretalx.com/wtd-australia-and-india-2021/)
@@ -256,7 +258,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 <details>
 
 <summary>
-84 events.
+77 events.
 </summary>
 
 - 36C3 decentralised stages
