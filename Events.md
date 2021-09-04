@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-107 events so far:
+108 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -90,6 +90,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OWASP Kyev Summer](https://cfp.owaspukraine.org/oksummer2021/)
 - [OWASP Kyev Winter](https://cfp.owaspukraine.org/okw2021/)
 - [OWASP Lviv Spring](https://cfp.owaspukraine.org/lvivspring2021/)
+- [OwnCloud Conference](https://cfp.owncloud.com/occon2021/)
 - [PackagingCon](https://pretalx.com/packagingcon-2021/)
 - [PADSEC](https://cfp.padsec.com/padsec-2020/)
 - [Pass the Salt](https://cfp.pass-the-salt.org/pts2021/)
