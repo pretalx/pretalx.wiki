@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-111 events so far:
+112 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -118,6 +118,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Tools 4 Agile Teams](https://talks.seibert-media.net/tools4agileteams2021/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019)
 - [ToorCon](https://talks.toorcon.net/toorcon21/)
+- [VSK](https://pretalx.com/vsk/)
 - [VUKA Welt Barcamp](https://pretalx.com/vuka-welt-barcamp-2021/schedule/)
 - [Vvoid camp](https://pretalx.vvoid.camp/camp21/schedule/)
 - [The Way Ahead](https://pretalx.fdx.link/thewayahead2021/schedule/)
