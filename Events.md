@@ -9,11 +9,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>3 events so far:</summary>
+<summary>4 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
+- [PyCon US](https://pretalx.com/pycon-2021/)
 
 </details>
 
