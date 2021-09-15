@@ -20,7 +20,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-114 events so far:
+115 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -80,6 +80,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Kritis Security](https://pretalx.com/kritis-2/)
 - [lernOScon](https://pretalx.com/loscon21/)
 - [MatomoCamp](https://schedule.matomocamp.org/matomocamp-2021/)
+- [MISP Summit 0x06](https://cfp.hack.lu/misp-2021/)
 - [MozFest](https://pretalx.com/mozfest-2021/)
 - [Next Generation OT Firewall](https://pretalx.com/otdt/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2021/)
