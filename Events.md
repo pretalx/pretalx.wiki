@@ -20,7 +20,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-115 events so far:
+116 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -100,6 +100,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PADSEC](https://cfp.padsec.com/padsec-2020/)
 - [Pass the Salt](https://cfp.pass-the-salt.org/pts2021/)
 - [PIKSEL Festival](https://pretalx.com/piksel21/)
+- [Planet:Red](https://pretalx.com/planetred/)
 - [PrivacyWeek](https://cfp.privacyweek.at/pw21/)
 - [PyCascades](https://pretalx.com/pycascades-2021/)
 - [PyCon LT](https://pretalx.com/pyconlt2020/)
