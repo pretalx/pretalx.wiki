@@ -20,7 +20,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-116 events so far:
+117 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -127,6 +127,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [VUKA Welt Barcamp](https://pretalx.com/vuka-welt-barcamp-2021/schedule/)
 - [Vvoid camp](https://pretalx.vvoid.camp/camp21/schedule/)
 - [The Way Ahead](https://pretalx.fdx.link/thewayahead2021/schedule/)
+- [WikiDataCon](https://pretalx.com/wdcon21/)
 - [Wikimania](https://pretalx.com/movement-groups-affiliates-session-submission-2021/) [2021](https://pretalx.com/individuals-collectives-session-submission-2021/)
 - [Wiki Indaba](https://pretalx.com/wiki-indaba-2021/)
 - [Wintercongress](https://cfp.digitale-gesellschaft.ch/wk04/)
