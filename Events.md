@@ -9,18 +9,19 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>4 events so far:</summary>
+<summary>5 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
+- [RoboCon](https://cfp.robocon.io/robocon-2022/)
 
 </details>
 
 # 2021
 
-117 events so far:
+118 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -136,6 +137,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [WriteTheDocs Portland](https://pretalx.com/write-the-docs-portland-2021/)
 - [WriteTheDocs Prague](https://pretalx.com/write-the-docs-prague-2021/)
 - [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2021/)
+- [Yocto Project Summit November](https://pretalx.com/yocto-project-summit-2021-11/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2021/)
 - [Zukunftswerkstatt Kultur](https://pretalx.com/ksbarcamp21/)
 
