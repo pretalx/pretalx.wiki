@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-118 events so far:
+119 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -70,6 +70,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Health Challenge Thailand](https://conf.starter-app.xyz/health-challenge-thailand-2021/)
 - [INFORMATIK](https://pretalx.com/informatik2021/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2021/)
+- [International Security Forum Bonn](https://pretalx.com/isfb2021/)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JDLL – Alternative en ligne](https://pretalx.jdll.org/jdll2021-enligne/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
