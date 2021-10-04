@@ -9,9 +9,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>6 events so far:</summary>
+<summary>7 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
+- [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
