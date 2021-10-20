@@ -27,13 +27,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-122 events so far:
+123 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Soziale Arbeit](https://pretalx.com/sozialcamp2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
+- [Barcamp Wunderplanung](https://pretalx.com/barcamp-wunderplanung/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2021/)
