@@ -9,13 +9,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>11 events so far:</summary>
+<summary>12 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
+- [Journée du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
