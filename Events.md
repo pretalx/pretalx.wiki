@@ -28,7 +28,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-123 events so far:
+124 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -55,6 +55,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [COSCUP](https://pretalx.com/coscup-2021/)
 - [Data Days](https://convoca.dev/datadays-2021/)
 - [Data Meets GxP](https://pretalx.com/dmg/)
+- [Datenspuren](https://talks.datenspuren.de/ds21/)
 - [Day of the Podcast](https://pretalx.c3voc.de/dotp21/)
 - [DENOG 13](https://pretalx.com/denog13/)
 - [DENOG Meetup 2021-01](https://pretalx.denog.de/meetup-2021-01/)
