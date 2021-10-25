@@ -28,7 +28,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-124 events so far:
+125 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -123,6 +123,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyOhio](https://pretalx.com/pyohio-2021/)
 - [QT Desktop Days](https://www.qtdesktopdays.com/qtdesktopdays21/)
 - [QT Embedded Days](https://www.qtembeddeddays.com/qtembeddeddays21/)
+- rc3
+  - [Remote Rhein-Ruhr Stage](https://pretalx.c3voc.de/rc3-2021-r3s/)
 - [Red Team Summit](https://cfp.redteamsummit.com/rts-2021/)
 - [SAS Kaspersky Security Analyst Summit](https://cfp.thesascon.com/thesascon2021/cfp)
 - [Scientix](https://pretalx.ellak.gr/scientix2021/) with a Greek translation
