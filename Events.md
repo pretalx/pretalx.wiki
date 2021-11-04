@@ -9,9 +9,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>13 events so far:</summary>
+<summary>14 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
+- [EES](https://pretalx.com/ees2022/)
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
@@ -29,10 +30,11 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-125 events so far:
+126 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
+- [Barcamp DW Akademie](https://pretalx.com/barcamp-dw-akademie/)
 - [Barcamp Kulturrucksack](https://pretalx.com/barcamp-kulturrucksack-2021/)
 - [Barcamp Soziale Arbeit](https://pretalx.com/sozialcamp2021/)
 - [Barcamp Tourismusnetzwerk Rheinland-Pfalz](https://pretalx.com/bctn21/)
