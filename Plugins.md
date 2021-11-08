@@ -4,6 +4,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 
 - [pretalx-media-ccc-de](https://github.com/pretalx/pretalx-media-ccc-de) embeds videos from media.ccc.de in talk pages. Uses the media.ccc.de API for a smooth workflow.
 - [pretalx-vimeo](https://github.com/pretalx/pretalx-vimeo) embeds videos from vimeo.
+- [pretalx-youtube](https://github.com/toshywoshy/pretalx-vimeo) embeds videos from youtube.
 
 
 ## Exporters
