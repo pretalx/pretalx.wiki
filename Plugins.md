@@ -6,6 +6,10 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-vimeo](https://github.com/pretalx/pretalx-vimeo) embeds videos from vimeo.
 - [pretalx-youtube](https://github.com/toshywoshy/pretalx-vimeo) embeds videos from youtube.
 
+## Notifications
+
+- [pretalx-slack](https://github.com/rixx/pretalx-slack) sends notification on submission changes to slack
+- [pretalx-mattermost](https://github.com/toshywoshy/pretalx-mattermost) sends notification on submission changes to mattermost
 
 ## Exporters
 
