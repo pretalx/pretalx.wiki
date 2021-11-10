@@ -31,7 +31,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-135 events so far:
+136 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -74,6 +74,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS4G](https://callforpapers.2021.foss4g.org/foss4g2021/)
   - [Italy](https://callforpapers.2021.foss4g.org/foss4g-italy-2021/)
   - [Microsoft AI for Earth](https://callforpapers.2021.foss4g.org/microsoft-al-for-earth-2021/)
+- [FOSSCOMM](https://pretalx.2021.fosscomm.gr/fosscomm-2021/schedule/)
 - [FOSSGIS](https://pretalx.com/fossgis2021/)
 - [FutureCamp](https://event.bonn.digital/futurecamp21/)
 - [gCON](https://p.gcon.one/2021/)
