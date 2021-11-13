@@ -9,7 +9,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>15 events so far:</summary>
+<summary>16 events so far:</summary>
 
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
@@ -24,6 +24,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCascades](https://pretalx.com/pycascades-2022/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [RoboCon](https://cfp.robocon.io/robocon-2022/)
+- [Samaggi](https://pretalx.com/samaggi-abstract-competition-2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 
