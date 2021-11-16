@@ -33,7 +33,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-139 events so far:
+141 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -44,6 +44,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Barcamp Wunderplanung](https://pretalx.com/barcamp-wunderplanung/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
+- [Bread & Net](https://pretalx.com/bread-net-2021/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2021/)
 - [BSides SATX](https://cfp.bsidessatx.com/2021/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2021/)
@@ -89,6 +90,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [INFORMATIK](https://pretalx.com/informatik2021/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2021/)
 - [International Security Forum Bonn](https://pretalx.com/isfb2021/)
+- [Jahrestagung der Transferagentur für Großstädte](https://event.bonn.digital/tag21/schedule/#0)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
 - [JDLL – Alternative en ligne](https://pretalx.jdll.org/jdll2021-enligne/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/7-jufo-mentoring/schedule/)
