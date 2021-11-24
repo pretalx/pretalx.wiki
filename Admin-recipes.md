@@ -8,29 +8,31 @@ This script prints a list of known files that should be present. Put it in `corr
 
 ```python
 # Collect correct_files
-Event_SettingsStore.objects.filter(key__icontains="widget").delete()
-settings_keys = {"agenda_css_file", "cfp_css_file"}
-for e in Event_SettingsStore.objects.filter(key__in=settings_keys).values_list(
-    "value", flat=True
-):
-    print(e)
-models = [
-    (DJCRMOrganiser, "dsgvo_document"),
-    (EventComInvoice, "invoice"),
-    (BlogPost, "image"),
-    (Event, "custom_css"),
-    (Event, "logo"),
-    (Event, "header_image"),
-    (SpeakerInformation, "resource"),
-    (User, "avatar"),
-    (Resource, "resource"),
-    (Answer, "answer_file"),
-    (Submission, "image"),
-]
-for model, field in models:
-    for obj in model.objects.filter(**{f"{field}__isnull": False}):
-        if getattr(obj, field):
-            print(getattr(obj, field).path)
+files = [] 
+settings_keys = {"agenda_css_file", "cfp_css_file"} 
+for e in Event_SettingsStore.objects.filter(key__in=settings_keys).values_list( 
+    "value", flat=True 
+): 
+    files.append(e) 
+models = [ 
+    (DJCRMOrganiser, "dsgvo_document"), 
+    (EventComInvoice, "invoice"), 
+    (BlogPost, "image"), 
+    (Event, "custom_css"), 
+    (Event, "logo"), 
+    (Event, "header_image"), 
+    (SpeakerInformation, "resource"), 
+    (User, "avatar"), 
+    (Resource, "resource"), 
+    (Answer, "answer_file"), 
+    (Submission, "image"), 
+] 
+for model, field in models: 
+    for obj in model.objects.filter(**{f"{field}__isnull": False}): 
+        if getattr(obj, field): 
+            files.append(getattr(obj, field).path) 
+with open("/tmp/correct_files", "w") as f: 
+    f.write("\n".join(files)) 
 ```
 
 Next, collect all existing files with fd:
