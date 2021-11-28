@@ -9,7 +9,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>20 events so far:</summary>
+<summary>21 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
@@ -26,6 +26,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
+- [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2022/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [RoboCon](https://cfp.robocon.io/robocon-2022/)
 - [Samaggi](https://pretalx.com/samaggi-abstract-competition-2022/)
