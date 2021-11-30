@@ -9,7 +9,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>21 events so far:</summary>
+<summary>22 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
@@ -23,6 +23,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Journée du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [KonRad](https://pretalx.com/konrad-22/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
+- [NorthSec](https://cfp.nsec.io/2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
