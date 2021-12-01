@@ -9,9 +9,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>22 events so far:</summary>
+<summary>23 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
+- [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
 - [Data Days](https://convoca.dev/data-days-2022/)
