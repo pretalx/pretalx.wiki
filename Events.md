@@ -9,9 +9,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>24 events so far:</summary>
+<summary>25 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
+- [BSides Munch](https://pretalx.com/bsidesmunich2022/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
@@ -26,6 +27,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [NorthSec](https://cfp.nsec.io/2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
+- [Open Education Global](https://pretalx.com/oeglobal2022/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
