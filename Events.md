@@ -9,9 +9,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>25 events so far:</summary>
+<summary>28 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
+- [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
 - [BSides Munch](https://pretalx.com/bsidesmunich2022/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
@@ -22,7 +23,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
+- [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
 - [Journée du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
+- [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
 - [KonRad](https://pretalx.com/konrad-22/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [NorthSec](https://cfp.nsec.io/2022/)
