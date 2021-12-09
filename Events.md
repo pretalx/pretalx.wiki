@@ -9,7 +9,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>28 events so far:</summary>
+<summary>29 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
@@ -19,6 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
 - [Data Days](https://convoca.dev/data-days-2022/)
 - [EES](https://pretalx.com/ees2022/)
+- [FOSDEM Virtual Infra Management DevRoom](https://cfp.cfgmgmtcamp.org/fosdem2022/)
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
