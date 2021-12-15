@@ -47,7 +47,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-142 events so far:
+143 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -99,6 +99,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [gCON](https://p.gcon.one/2021/)
 - [GeoPython](https://submit.geopython.net/gp2021/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp21/)
+- [Gib Uns](https://gibuns.freiraeumen.jetzt/gibuns/)
 - [Grazer LinuxTage](https://pretalx.linuxtage.at/glt21/)
 - [Haxogreen](https://pretalx.com/haxogreen-2021/)
 - [Health Challenge Thailand](https://conf.starter-app.xyz/health-challenge-thailand-2021/)
