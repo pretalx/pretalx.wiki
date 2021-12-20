@@ -9,7 +9,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>30 events so far:</summary>
+<summary>31 events so far:</summary>
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
@@ -40,6 +40,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [RoboCon](https://cfp.robocon.io/robocon-2022/)
 - [Samaggi](https://pretalx.com/samaggi-abstract-competition-2022/)
+- [SciMLCon](https://pretalx.com/scimlcon2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 
