@@ -48,7 +48,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2021
 
-144 events so far:
+146 events so far:
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -156,10 +156,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
   - [Chaosstudio Hamburg](https://pretalx.c3voc.de/rc3-2021-chaosstudiohamburg/)
   - [Chaos West](https://pretalx.c3voc.de/rc3-2021-cwtv/)
   - [ChaosZone](https://pretalx.c3voc.de/rc3-2021-chaoszone/)
+  - [Chill Lounge](https://pretalx.c3voc.de/rc3-2021-chill-lounge/)
   - [FeM](https://pretalx.c3voc.de/rc3-2021-fem/)
   - [Gehacktes from Hell](https://pretalx.c3voc.de/rc3-2021-gehacktes-from-hell/)
   - [Haecksen](https://pretalx.c3voc.de/rc3-2021-haecksen/)
   - [Jahresendveranstaltung](https://cfp.franconian.net/end-of-year-event-2021/)
+  - [Lounge](https://pretalx.c3voc.de/rc3-2021-lounge/)
   - [Remote Rhein-Ruhr Stage](https://pretalx.c3voc.de/rc3-2021-r3s/)
   - [Sendezentrum](https://pretalx.c3voc.de/rc3-2021-sendezentrum/)
   - [xHain](https://pretalx.c3voc.de/rc3-2021-xhain/)
