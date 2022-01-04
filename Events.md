@@ -7,9 +7,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-<details>
-
-<summary>31 events so far:</summary>
+32 events so far:
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
@@ -23,6 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSDEM Virtual Infra Management DevRoom](https://cfp.cfgmgmtcamp.org/fosdem2022/)
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
+- [GeoPython](https://submit.geopython.net/geopython-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
@@ -44,11 +43,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 
-</details>
-
 # 2021
 
-146 events so far:
+
+<details>
+
+<summary>146 events:</summary>
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -195,6 +195,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Yocto Project Summit November](https://pretalx.com/yocto-project-summit-2021-11/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2021/)
 - [Zukunftswerkstatt Kultur](https://pretalx.com/ksbarcamp21/)
+
+</details>
 
 
 # 2020
