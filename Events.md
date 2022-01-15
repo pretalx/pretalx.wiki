@@ -7,7 +7,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-34 events so far:
+35 events so far:
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
@@ -44,6 +44,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2022/)
+- [ZeroNights](https://01x.cfp.zeronights.ru/zn2022/), [Web Village](https://01x.cfp.zeronights.ru/zn2022web/)
 
 # 2021
 
