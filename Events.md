@@ -7,7 +7,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-35 events so far:
+36 events so far:
 
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
@@ -22,6 +22,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [GeoPython](https://submit.geopython.net/geopython-2022/)
+- [Grazer Linuxtage](https://pretalx.linuxtage.at/glt22/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
