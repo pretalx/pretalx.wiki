@@ -7,9 +7,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-36 events so far:
+37 events so far:
 
 - [Back to Reality](https://pretalx.com/back2reality/)
+- [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
 - [BSides Munch](https://pretalx.com/bsidesmunich2022/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
