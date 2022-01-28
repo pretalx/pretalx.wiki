@@ -7,8 +7,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-38 events so far:
+40 events so far:
 
+- [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
@@ -34,6 +35,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [NorthSec](https://cfp.nsec.io/2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
+- [Open Data Science Europe Workshop](https://pretalx.opendatascience.eu/workshop2022/)
 - [Open Education Global](https://pretalx.com/oeglobal2022/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
@@ -54,7 +56,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>146 events:</summary>
+<summary>147 events:</summary>
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -132,6 +134,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Next Generation OT Firewall](https://pretalx.com/otdt/)
 - [NoNameCon](https://cfp.nonamecon.org/nnc2021/)
 - [NorthSec](https://cfp.nsec.io/northsec-2021/)
+- [Open Data Science Europe Workshop](https://pretalx.opendatascience.eu/open-data-cube-europe-workshop-2021/)
 - [Open Science Fellow Program](https://pretalx.com/fellowsfreieswissen/)
 - [Open Source Firmware Conference](https://talks.osfc.io/osfc2021/)
 - [OT Network Monitoring](https://pretalx.com/nm21/cfp)
