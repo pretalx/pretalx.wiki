@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,147,41],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,147,43],},],},}
 )
 
 # 2022
 
-41 events so far:
+43 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
@@ -23,6 +23,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
 - [Data Days](https://convoca.dev/data-days-2022/)
 - [DENOG Meetup](https://pretalx.com/denog-meetup-2022-01/)
+- [Dev Day 4 Women](https://convoca.dev/dev-day-4-women-abril-2022/)
 - [EES](https://pretalx.com/ees2022/)
 - [FOSDEM Virtual Infra Management DevRoom](https://cfp.cfgmgmtcamp.org/fosdem2022/)
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
@@ -49,6 +50,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [RoboCon](https://cfp.robocon.io/robocon-2022/)
 - [Samaggi](https://pretalx.com/samaggi-abstract-competition-2022/)
 - [SciMLCon](https://pretalx.com/scimlcon2022/)
+- [SharkFest](https://pretalx.packet-foo.com/sharkfest-22-us-2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2022/)
