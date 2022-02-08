@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,147,43],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,147,44],},],},}
 )
 
 # 2022
 
-43 events so far:
+44 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
@@ -29,6 +29,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [GeoPython](https://submit.geopython.net/geopython-2022/)
+- [GestaltWas! Camp](https://pretalx.com/gestaltwas2022/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt22/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
