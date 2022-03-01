@@ -6,7 +6,6 @@ This page documents ideas people had for good pretalx plugins – feel free to t
 - [Integrate with pretix](https://github.com/pretalx/pretalx/issues/361)
 - GPG support
 - Blog plugin for an event blog
-- [Static pages plugin for additional event pages](https://github.com/pretalx/pretalx/issues/369)
 - [Query builder to send emails to a very specific circle of people](https://github.com/pretalx/pretalx/issues/669)
 - [Print speaker badges](https://github.com/pretalx/pretalx/issues/206)
 - [Manage speaker budgets](https://github.com/pretalx/pretalx/issues/910)
@@ -31,8 +30,7 @@ Draft of settings:
 
 ## Recording plugins
 
-- Youtube plugin in the same vein of the media-ccc-de plugin. [Learn from EMF](https://github.com/emfcamp/Website/blob/master/apps/base/tasks_videos.py) how to use the Youtube API
-- PeerTube plugin in the same vein.
+- PeerTube plugin
 
 ## Other ideas
 
