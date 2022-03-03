@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,148,57],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,148,58],},],},}
 )
 
 # 2022
 
-57 events so far:
+58 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
@@ -57,6 +57,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCascades](https://pretalx.com/pycascades-2022/)
 - [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2022/)
 - [PyCon ES](https://charlas.2022.es.pycon.org/pycones2022/)
+- [PyCon IL](https://cfp.goodes.me/conference2022/)
 - [PyCon LT](https://pretalx.com/pycon-lt-2022/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [RoboCon](https://cfp.robocon.io/robocon-2022/)
