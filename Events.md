@@ -42,7 +42,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [Infosession](https://talks.seibert-media.net/infosession-2022/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
-- [Journée du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
+- [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
 - [JuliaCon](https://pretalx.com/juliacon-2022/)
 - [KonRad](https://pretalx.com/konrad-22/)
