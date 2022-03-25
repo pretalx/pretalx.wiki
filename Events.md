@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,149,68],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,149,70],},],},}
 )
 
 # 2022
 
-68 events so far:
+70 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
@@ -40,7 +40,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [GestaltWas! Camp](https://pretalx.com/gestaltwas2022/)
 - [GPN](https://cfp.gulas.ch/gpn20/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt22/)
+- [Handsomest Prince Oak](https://pretalx.com/-handsomest-princeoak-eurasia-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
+- [Hexacon](https://cfp.hexacon.fr/hexacon-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [Infosession](https://talks.seibert-media.net/infosession-2022/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
