@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,22,77,111,149,75],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,75],},],},}
 )
 
 # 2022
@@ -374,7 +374,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 <details>
 
 <summary>
-77 events.
+78 events.
 </summary>
 
 - 36C3 decentralised stages
@@ -431,6 +431,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [NoNameCon](https://cfp.nonamecon.org/nnc2019/schedule/)
 - [NorthSec](https://cfp.nsec.io/2019/schedule/)
 - [OffensiveCon](https://pretalx.com/offensivecon/schedule/)
+- [Open Source Firmware Conference](https://pretalx.com/osfc2019/)
 - [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2019/schedule/)
 - [OWASP Ukraine](https://cfp.owaspukraine.org/) with 8 events, including meetups
 - [OwnCloud Conference](https://cfp.owncloud.com/occon2019/cfp)
@@ -464,7 +465,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 <details>
 
 <summary>
-22 events.
+23 events.
 </summary>
 
 - 35C3 decentralised stages
@@ -484,6 +485,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [GPN](https://pretalx.entropia.de/gpn18/schedule)
 - [hack.lu](https://cfp.hack.lu/hacklu18/)
 - [MRMCD](https://talks.mrmcd.net/2018/schedule)
+- [Open Source Firmware Conference](https://pretalx.com/osfc2018/)
 - [OsmoCon](https://pretalx.sysmocom.de/osmocon2018/schedule/)
 - [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2018/schedule/)
 - [OwnCloud Conference](https://cfp.owncloud.com/occon18/schedule/)
