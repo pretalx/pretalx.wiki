@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,77],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,81],},],},}
 )
 
 # 2022
 
-77 events so far:
+81 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -18,6 +18,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
+- [Bits & Bäume](https://pretalx.com/bitsundbaeume/)
 - [Bread & Net](https://pretalx.com/bread-net-22-2022/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2022/)
 - [BSides Munich](https://pretalx.com/bsidesmunich2022/)
@@ -27,6 +28,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Cloud Native Rejekts EU (Valencia)](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-valencia-2022/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz22/)
+- [COSCUP](https://pretalx.com/coscup-2022/)
 - [Data Days](https://convoca.dev/data-days-2022/)
 - [DENOG Meetup](https://pretalx.com/denog-meetup-2022-01/)
 - [Dev Day 4 Women](https://convoca.dev/dev-day-4-women-abril-2022/)
@@ -50,6 +52,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Infosession](https://talks.seibert-media.net/infosession-2022/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
 - [Installfest](https://pretalx.installfest.cz/installfest-2022/)
+- [It's too peoply](https://pretalx.freifunktag.de/its-too-peoply-2022/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
 - [JuliaCon](https://pretalx.com/juliacon-2022/)
@@ -66,6 +69,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
 - [Pass the SALT](https://cfp.pass-the-salt.org/pts2022/)
+- [PIKSEL](https://pretalx.com/piksel22/)
 - [PrototypeFund Hardware](https://apply.hardware.prototypefund.de/pfh-2022/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
 - [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2022/)
