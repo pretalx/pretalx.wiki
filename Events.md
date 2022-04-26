@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,82],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,84],},],},}
 )
 
 # 2022
 
-82 events so far:
+84 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -84,6 +84,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Samaggi](https://pretalx.com/samaggi-abstract-competition-2022/)
 - [Scientix](https://pretalx.ellak.gr/scientix2022/)
 - [SciMLCon](https://pretalx.com/scimlcon2022/)
+- [Seminarwochenende](https://pretalx.com/semwo2022/)
 - [SharkFest](https://pretalx.packet-foo.com/sharkfest-22-us-2022/)
 - [State of the Map](https://pretalx.com/sotm2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
@@ -92,6 +93,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/wireless-community-weekend-2022/)
 - [Woman in Tech Night](https://talks.seibert-media.net/woman-in-tech-night-2022/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2022/)
+- [WriteTheDocs Prague](https://pretalx.com/wtd-prague-2022/)
 - [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2022-05/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2022/), [Web Village](https://01x.cfp.zeronights.ru/zn2022web/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt2022/)
