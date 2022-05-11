@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,92],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,94],},],},}
 )
 
 # 2022
 
-92 events so far:
+94 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -36,6 +36,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Dev Day 4 Women](https://convoca.dev/dev-day-4-women-abril-2022/)
 - [Digitale Kulturen in der Lehre](https://pretalx.com/dikule2022/)
 - [DIVOC Bridging Bubbles](https://pretalx.c3voc.de/divoc-bb3/)
+- [DjangoCon US](https://pretalx.com/djangocon-2022/)
 - [EES](https://pretalx.com/ees2022/)
 - [Europeana](https://pretalx.com/europeana-2022/)
 - [EuroPython](https://program.europython.eu/europython-2022/)
@@ -60,6 +61,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JuliaCon](https://pretalx.com/juliacon-2022/)
 - [KonRad](https://pretalx.com/konrad-22/)
 - [LernOS Convention](https://pretalx.com/loscon22/)
+- [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2022/)
 - [Magnetic Stars](https://pretalx.com/mstars22/)
 - [MCH](https://conference.mch2022.org/mch2021-2020/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
