@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,94],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,96],},],},}
 )
 
 # 2022
 
-94 events so far:
+96 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -70,6 +70,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2022/)
 - [Open Data Science Europe Workshop](https://pretalx.opendatascience.eu/workshop2022/)
 - [Open Education Global](https://pretalx.com/oeglobal2022/)
+- [Open Source Firmware Conference](https://talks.osfc.io/osfc2022/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
 - [Pass the SALT](https://cfp.pass-the-salt.org/pts2022/)
@@ -85,6 +86,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [PyData London](https://london2022.pydata.org/)
 - [PyOhio](https://pretalx.com/pyohio-2022/)
+- [Python Brasil](https://pretalx.com/python-brasil-2022/)
 - [ReCon](https://cfp.recon.cx/2022/)
 - [Red Team Summit](https://cfp.redteamsummit.com/2022/)
 - [RoboCon](https://cfp.robocon.io/robocon-2022/)
