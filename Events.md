@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,97],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,100],},],},}
 )
 
 # 2022
 
-97 events so far:
+100 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -36,6 +36,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Dev Day 4 Women](https://convoca.dev/dev-day-4-women-abril-2022/)
 - [Digitale Kulturen in der Lehre](https://pretalx.com/dikule2022/)
 - [DIVOC Bridging Bubbles](https://pretalx.c3voc.de/divoc-bb3/)
+- [DjangoCon Europe](https://pretalx.evolutio.pt/djangocon-europe-2022/)
 - [DjangoCon US](https://pretalx.com/djangocon-2022/)
 - [EES](https://pretalx.com/ees2022/)
 - [Europeana](https://pretalx.com/europeana-2022/)
@@ -43,6 +44,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [EuroSciPy](https://pretalx.com/euroscipy-2022/)
 - [FOSDEM Virtual Infra Management DevRoom](https://cfp.cfgmgmtcamp.org/fosdem2022/)
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
+- [FOSS4G](https://talks.osgeo.org/foss4g-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [fwd:cloudsec](https://pretalx.com/fwd-cloudsec-2022/)
 - [GeoPython](https://submit.geopython.net/geopython-2022/)
@@ -83,6 +85,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCon IL](https://cfp.goodes.me/conference2022/)
 - [PyCon JP](https://pretalx.com/pyconjp2022/)
 - [PyCon LT](https://pretalx.com/pycon-lt-2022/)
+- [PyCon PT](https://pretalx.evolutio.pt/pyconpt2022/)
 - [PyCon UK](https://pretalx.com/pycon-uk-2022/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [PyData London](https://london2022.pydata.org/)
