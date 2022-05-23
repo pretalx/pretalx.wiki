@@ -5,15 +5,16 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,101],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,103],},],},}
 )
 
 # 2022
 
-101 events so far:
+103 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
+- [ADASS](https://pretalx.com/adass2022/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
@@ -103,6 +104,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-22-eu-2022/)
 - [State of the Map](https://pretalx.com/sotm2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
+- [The Tor Project's Hack Week](https://hackweek.onionize.space/hackweek/)
 - [Weltkongress der Hedonistischen Internationale](https://pretalx.hedonist-international.org/worldcongress-2022/)
 - [WikiCon Brasil](https://pretalx.com/wikiconbrasil2022/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
