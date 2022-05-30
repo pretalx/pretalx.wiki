@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,149,103],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,105],},],},}
 )
 
 # 2022
 
-103 events so far:
+105 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -64,6 +64,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
 - [JuliaCon](https://pretalx.com/juliacon-2022/)
+- [KlimaCamp Leipziger Land](https://event.klimacamp-leipzigerland.de/climate-camp-leipzig-2022/)
 - [KonRad](https://pretalx.com/konrad-22/)
 - [LernOS Convention](https://pretalx.com/loscon22/)
 - [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2022/)
@@ -80,6 +81,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OW2Con](https://pretalx.com/ow2con-2022/)
 - [Pass the SALT](https://cfp.pass-the-salt.org/pts2022/)
 - [PIKSEL](https://pretalx.com/piksel22/)
+- [Podstock](https://fahrplan.podstock.de/podstock-2022/)
 - [PrototypeFund Hardware](https://apply.hardware.prototypefund.de/pfh-2022/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
 - [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2022/)
@@ -121,7 +123,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>149 events:</summary>
+<summary>151 events:</summary>
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -193,6 +195,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Kritis Security](https://pretalx.com/kritis-2/)
 - [lernOScon](https://pretalx.com/loscon21/)
 - [LibreOffice Conference](https://events.documentfoundation.org/libocon2021/)
+- [Maker Faire Heilbronn](https://pretalx.hmnd.de/maker-faire-heilbronn-2021/)
 - [MatomoCamp](https://schedule.matomocamp.org/matomocamp-2021/)
 - [MISP Summit 0x06](https://cfp.hack.lu/misp-2021/)
 - [MoodleMoot Greece](https://pretalx.ellak.gr/mootgr21/)
@@ -249,6 +252,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-21-europe-virtual-2021/)
 - [SharkFest US](https://pretalx.packet-foo.com/sharkfest-21-virtual-us-2021/)
 - [ShellCon](https://cfp.shellcon.io/2021/)
+- [SIPS Conference](https://pretalx.sips.dev.propeller.de/3rd-sips-conference-2021/)
 - [State of the Map](https://pretalx.com/sotm2021/)
 - [State of the Map Africa](https://pretalx.com/sotm-africa-2021/)
 - [Tools 4 Agile Teams](https://talks.seibert-media.net/tools4agileteams2021/)
