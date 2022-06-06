@@ -5,12 +5,12 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,106],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,112],},],},}
 )
 
 # 2022
 
-106 events so far:
+112 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -22,11 +22,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Bildung, Bits & Bäume](https://pretalx.com/bildung-bits-baeume/)
 - [Bits & Bäume](https://pretalx.com/bitsundbaeume/)
 - [Bread & Net](https://pretalx.com/bread-net-22-2022/)
+- [BSides Atlanta](https://pretalx.com/bsides-atlanta-2022/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2022/)
 - [BSides Munich](https://pretalx.com/bsidesmunich2022/)
 - [BSides Tallinn](https://pretalx.com/bsides-tallinn-2022/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2022/)
 - [Building a European Cultural Backbone](https://pretalx.c3voc.de/ecb2022/)
+- [Camp++](https://pretalx.hsbp.org/camppp7e6/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Cloud Native Rejekts EU (Valencia)](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-valencia-2022/)
@@ -70,6 +72,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2022/)
 - [Magnetic Stars](https://pretalx.com/mstars22/)
 - [MCH](https://conference.mch2022.org/mch2021-2020/)
+- [Moving Target Digitalisation](https://pretalx.com/mtd2022/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [NorthSec](https://cfp.nsec.io/2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
@@ -82,6 +85,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Pass the SALT](https://cfp.pass-the-salt.org/pts2022/)
 - [PIKSEL](https://pretalx.com/piksel22/)
 - [Podstock](https://fahrplan.podstock.de/podstock-2022/)
+- [PrivacyWeek](https://cfp.privacyweek.at/pw22/)
 - [PrototypeFund Hardware](https://apply.hardware.prototypefund.de/pfh-2022/)
 - [PyCascades](https://pretalx.com/pycascades-2022/)
 - [PyCon DE](https://pretalx.com/pyconde-pydata-berlin-2022/)
@@ -93,6 +97,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCon UK](https://pretalx.com/pycon-uk-2022/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
 - [PyData London](https://london2022.pydata.org/)
+- [PyGotham Film Festival](https://pretalx.com/the-pygotham-film-festival-2022/)
 - [PyOhio](https://pretalx.com/pyohio-2022/)
 - [Python Brasil](https://pretalx.com/python-brasil-2022/)
 - [ReCon](https://cfp.recon.cx/2022/)
@@ -106,6 +111,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [SharkFest](https://pretalx.packet-foo.com/sharkfest-22-us-2022/)
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-22-eu-2022/)
 - [State of the Map](https://pretalx.com/sotm2022/)
+- [Tools for Agile Teams](https://talks.seibert-media.net/tools4agileteams2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [The Tor Project's Hack Week](https://hackweek.onionize.space/hackweek/)
 - [Weltkongress der Hedonistischen Internationale](https://pretalx.hedonist-international.org/worldcongress-2022/)
