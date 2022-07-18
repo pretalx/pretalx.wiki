@@ -5,16 +5,17 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,122],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,124],},],},}
 )
 
 # 2022
 
-122 events so far:
+124 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
 - [ADASS](https://pretalx.com/adass2022/)
+- [Auerworld Festival](https://workshops.acrolotl.de/aw22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
@@ -72,6 +73,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
 - [Jugend Hackt Frankfurt](https://pretalx.c3voc.de/jugend-hackt-frankfurt-am-main-2022/)
+- [Jugend Hackt Rhein-Neckar](https://pretalx.c3voc.de/jugend-hackt-rhein-neckar-2022/)
 - [JuliaCon](https://pretalx.com/juliacon-2022/)
 - [KlimaCamp Leipziger Land](https://event.klimacamp-leipzigerland.de/climate-camp-leipzig-2022/)
 - [KonRad](https://pretalx.com/konrad-22/)
