@@ -15,7 +15,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
 
-</details
+</details>
 
 # 2022
 
