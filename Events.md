@@ -5,12 +5,21 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,124],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,128,1],},],},}
 )
+
+# 2023
+
+<details>
+<summary>1 event so far:</summary>
+
+- [Charmed!](https://pretalx.charmedhypno.org/2023/)
+
+</details
 
 # 2022
 
-124 events so far:
+128 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -18,11 +27,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Auerworld Festival](https://workshops.acrolotl.de/aw22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
 - [Back to Reality](https://pretalx.com/back2reality/)
+- [BalkCon](https://cfp.balccon.org/balccon2k22/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
 - [Bildung, Bits & Bäume](https://pretalx.com/bildung-bits-baeume/)
 - [Bits & Bäume](https://pretalx.com/bitsundbaeume/)
 - [Bread & Net](https://pretalx.com/bread-net-22-2022/)
+- [Bridging the Gaps](https://btg.onlineteachingjapan.com/btg2022/)
 - [BSides Atlanta](https://pretalx.com/bsides-atlanta-2022/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2022/)
 - [BSides Munich](https://pretalx.com/bsidesmunich2022/)
@@ -63,6 +74,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Handsomest Prince Oak](https://pretalx.com/-handsomest-princeoak-eurasia-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [Hexacon](https://cfp.hexacon.fr/hexacon-2022/)
+- [HOPE](https://scheduler.hope.net/new-hope/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
 - [Infosession](https://talks.seibert-media.net/infosession-2022/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
@@ -84,6 +96,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [MCH](https://conference.mch2022.org/mch2021-2020/)
 - [Moving Target Digitalisation](https://pretalx.com/mtd2022/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
+- [NLNOG](https://pretalx.com/nlnog-day-2022/)
 - [NorthSec](https://cfp.nsec.io/2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
 - [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2022/)
