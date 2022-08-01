@@ -5,21 +5,23 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,128,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,132,3],},],},}
 )
 
 # 2023
 
 <details>
-<summary>1 event so far:</summary>
+<summary>3 event so far:</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
+- [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
+- [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 
 </details>
 
 # 2022
 
-128 events so far:
+132 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -35,10 +37,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Bread & Net](https://pretalx.com/bread-net-22-2022/)
 - [Bridging the Gaps](https://btg.onlineteachingjapan.com/btg2022/)
 - [BSides Atlanta](https://pretalx.com/bsides-atlanta-2022/)
+- [BSides London](https://cfp.securitybsides.org.uk/bsides-london-2022/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2022/)
 - [BSides Munich](https://pretalx.com/bsidesmunich2022/)
 - [BSides Tallinn](https://pretalx.com/bsides-tallinn-2022/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2022/)
+- [BSides Toronto](https://pretalx.com/bsides-toronto-2022/)
 - [Building a European Cultural Backbone](https://pretalx.c3voc.de/ecb2022/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e6/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
@@ -97,6 +101,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Moving Target Digitalisation](https://pretalx.com/mtd2022/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [NLNOG](https://pretalx.com/nlnog-day-2022/)
+- [NixCon](https://talks.nixcon.org/nixcon-2022/)
 - [NorthSec](https://cfp.nsec.io/2022/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon22/)
 - [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2022/)
@@ -105,6 +110,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Source Firmware Conference](https://talks.osfc.io/osfc2022/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
+- [Pacific Geospatial Conference](http://talks.osgeo.org/pacific-geospatial-conference-2022/)
 - [Pass the SALT](https://cfp.pass-the-salt.org/pts2022/)
 - [PIKSEL](https://pretalx.com/piksel22/)
 - [Podstock](https://fahrplan.podstock.de/podstock-2022/)
