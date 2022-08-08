@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,132,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,135,3],},],},}
 )
 
 # 2023
@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-132 events so far:
+135 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -31,6 +31,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Back to Reality](https://pretalx.com/back2reality/)
 - [BalkCon](https://cfp.balccon.org/balccon2k22/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
+- [Barcamp Nachhaltige Zukunft Bonn](https://event.bonn.digital/bznb2022/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
 - [Bildung, Bits & Bäume](https://pretalx.com/bildung-bits-baeume/)
 - [Bits & Bäume](https://pretalx.com/bitsundbaeume/)
@@ -43,6 +44,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides Tallinn](https://pretalx.com/bsides-tallinn-2022/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2022/)
 - [BSides Toronto](https://pretalx.com/bsides-toronto-2022/)
+- [BSides Vienna](https://cfp.bsidesvienna.at/bsidesvienna-2022/)
 - [Building a European Cultural Backbone](https://pretalx.c3voc.de/ecb2022/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e6/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
@@ -108,6 +110,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Data Science Europe Workshop](https://pretalx.opendatascience.eu/workshop2022/)
 - [Open Education Global](https://pretalx.com/oeglobal2022/)
 - [Open Source Firmware Conference](https://talks.osfc.io/osfc2022/)
+- [Open Space at Seibert Media](https://talks.seibert-media.net/open-space-at-seibert-media--2022/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
 - [Pacific Geospatial Conference](http://talks.osgeo.org/pacific-geospatial-conference-2022/)
