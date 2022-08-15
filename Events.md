@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,135,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,137,3],},],},}
 )
 
 # 2023
@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-135 events so far:
+137 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -71,6 +71,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS Backstage](https://pretalx.com/foss-backstage-2022/)
 - [FOSS4G](https://talks.osgeo.org/foss4g-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
+- [Fri3d Camp](https://pretalx.fri3d.be/fri3dcamp2022/)
 - [Fusion ConTent](https://pretalx.c3voc.de/fusion22/)
 - [fwd:cloudsec](https://pretalx.com/fwd-cloudsec-2022/)
 - [GeoPython](https://submit.geopython.net/geopython-2022/)
@@ -82,6 +83,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Hexacon](https://cfp.hexacon.fr/hexacon-2022/)
 - [HOPE](https://scheduler.hope.net/new-hope/)
 - [ICLaVE](https://pretalx.dioe.at/iclave11/)
+- [INFORMATIK](https://pretalx.com/informatik-2022/)
 - [Infosession](https://talks.seibert-media.net/infosession-2022/)
 - [InsomniHack](https://cfp.insomnihack.ch/insomnihack2022/cfp)
 - [Installfest](https://pretalx.installfest.cz/installfest-2022/)
