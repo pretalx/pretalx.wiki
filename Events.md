@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,138,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,140,3],},],},}
 )
 
 # 2023
@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-138 events so far:
+140 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -47,10 +47,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides Vienna](https://cfp.bsidesvienna.at/bsidesvienna-2022/)
 - [Building a European Cultural Backbone](https://pretalx.c3voc.de/ecb2022/)
 - [Camp++](https://pretalx.hsbp.org/camppp7e6/)
+- [Capitole du Libre](https://cfp.capitoledulibre.org/cdl-2022/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon/)
 - [CCOS](https://convoca.dev/ccoss-2022/)
 - [Charmed](https://pretalx.charmedhypno.org/charmed-2022/)
 - [Cloud Native Rejekts EU (Valencia)](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-valencia-2022/)
+- [Cloud Native Rejekts NA (Detroit)](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-na-detroit-2022/)
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz22/)
 - [COSCUP](https://pretalx.com/coscup-2022/)
