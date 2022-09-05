@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,140,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,142,3],},],},}
 )
 
 # 2023
@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-140 events so far:
+142 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -56,12 +56,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp](https://cfp.cfgmgmtcamp.org/2022/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz22/)
 - [COSCUP](https://pretalx.com/coscup-2022/)
+- [Data Day Monterrey](https://convoca.dev/dataday-mty-2022/)
 - [Data Days](https://convoca.dev/data-days-2022/)
 - [Datenspuren](https://talks.datenspuren.de/ds22/)
 - [DENOG 14](https://pretalx.com/denog14/)
 - [DENOG Meetup](https://pretalx.com/denog-meetup-2022-01/)
 - [Dev Day 4 Women April](https://convoca.dev/dev-day-4-women-abril-2022/)
 - [Dev Day 4 Women September](https://convoca.dev/dev-day-4-women-septiembre-2022/)
+- [DevCon](https://speak.devcon.org/devcon-vi-2022/)
 - [Digitale Kulturen in der Lehre](https://pretalx.com/dikule2022/)
 - [DIVOC Bridging Bubbles](https://pretalx.c3voc.de/divoc-bb3/)
 - [DjangoCon Europe](https://pretalx.evolutio.pt/djangocon-europe-2022/)
