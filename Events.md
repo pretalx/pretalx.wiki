@@ -41,6 +41,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides London](https://cfp.securitybsides.org.uk/bsides-london-2022/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2022/)
 - [BSides Munich](https://pretalx.com/bsidesmunich2022/)
+- [BSides SATX](https://cfp.bsidessatx.com/2022/)
 - [BSides Tallinn](https://pretalx.com/bsides-tallinn-2022/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2022/)
 - [BSides Toronto](https://pretalx.com/bsides-toronto-2022/)
