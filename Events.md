@@ -5,15 +5,16 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,111,151,142,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[4,23,78,112,151,144,3],},],},}
 )
 
 # 2023
 
 <details>
-<summary>3 event so far:</summary>
+<summary>4 event so far:</summary>
 
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
+- [LabMan](https://present.labman.io/labman-2023/)
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 
@@ -21,10 +22,11 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-142 events so far:
+144 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
+- [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2022/)
 - [ADASS](https://pretalx.com/adass2022/)
 - [Auerworld Festival](https://workshops.acrolotl.de/aw22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
@@ -157,6 +159,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [VVoid Camp](https://pretalx.vvoid.camp/vvoid-camp-2022/)
 - [Weltkongress der Hedonistischen Internationale](https://pretalx.hedonist-international.org/worldcongress-2022/)
 - [WikiCon Brasil](https://pretalx.com/wikiconbrasil2022/)
+- [Wiki Indaba](https://pretalx.com/wiki-indaba-conference-2022/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/wireless-community-weekend-2022/)
 - [Woman in Tech Night](https://talks.seibert-media.net/woman-in-tech-night-2022/)
@@ -334,6 +337,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <summary>111 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
+- [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2020/)
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
 - [Apache Airflow Summit Bay Area](https://pretalx.com/apache-airflow-summit-bay-area-2020)
 - [ArchConf](https://pretalx.com/arch-conf-online-2020/)
