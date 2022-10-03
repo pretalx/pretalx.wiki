@@ -5,13 +5,13 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[4,23,78,112,151,145,6],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[4,23,78,112,151,147,7],},],},}
 )
 
 # 2023
 
 <details>
-<summary>6 event so far:</summary>
+<summary>7 event so far:</summary>
 
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
@@ -19,12 +19,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
+- [World Usability Congress](https://pretalx.com/world-usability-congress-2023/)
 
 </details>
 
 # 2022
 
-145 events so far:
+147 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -165,10 +166,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/wireless-community-weekend-2022/)
 - [Woman in Tech Night](https://talks.seibert-media.net/woman-in-tech-night-2022/)
+- [World Usability Congress](https://pretalx.com/wuc/)
 - [WriteTheDocs Australia](https://pretalx.com/wtd-australia-2022/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2022/)
 - [WriteTheDocs Prague](https://pretalx.com/wtd-prague-2022/)
 - [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2022-05/)
+- [Yocto Project Summit November](https://summit.yoctoproject.org/yocto-project-summit-2022-11/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2022/), [Web Village](https://01x.cfp.zeronights.ru/zn2022web/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt2022/)
 
