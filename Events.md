@@ -5,17 +5,20 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[4,23,78,112,151,147,7],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[4,23,78,112,151,148,10],},],},}
 )
 
 # 2023
 
 <details>
-<summary>7 event so far:</summary>
+<summary>10 event so far:</summary>
 
+- [BOB](https://pretalx.com/bob-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
+- [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
+- [PyCon US](https://pretalx.com/pyconus2023/)
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
@@ -25,7 +28,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-147 events so far:
+148 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -103,6 +106,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JCConf](https://pretalx.com/jcconf-2022/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
+- [Jugend Hackt Berlin](https://pretalx.c3voc.de/jh22-berlin/)
 - [Jugend Hackt Frankfurt](https://pretalx.c3voc.de/jugend-hackt-frankfurt-am-main-2022/)
 - [Jugend Hackt Rhein-Neckar](https://pretalx.c3voc.de/jugend-hackt-rhein-neckar-2022/)
 - [JuliaCon](https://pretalx.com/juliacon-2022/)
