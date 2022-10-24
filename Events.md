@@ -5,13 +5,13 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,151,149,14],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,151,151,17],},],},}
 )
 
 # 2023
 
 <details>
-<summary>14 event so far:</summary>
+<summary>17 event so far:</summary>
 
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
@@ -19,8 +19,11 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
+- [FSFE Legal & Licensing Workshop](https://pretalx.com/llw2023/)
+- [Insomni'hack](https://cfp.insomnihack.ch/insomnihack2023/)
 - [International Conference of the Society for Interdisciplinary Placebo Studies](https://pretalx.sips.dev.propeller.de/4th-sips-conference/)
 - [LabMan](https://present.labman.io/labman-2023/)
+- [PyCascades](https://pretalx.com/pycascades-2023/)
 - [PyCon US](https://pretalx.com/pyconus2023/)
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
@@ -32,12 +35,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-149 events so far:
+151 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2022/)
 - [ADASS](https://pretalx.com/adass2022/)
+- [Adopting Bitcoin](https://pretalx.com/adopting-bitcoin-2022/)
 - [Auerworld Festival](https://workshops.acrolotl.de/aw22/)
 - [Audio Barcamp](https://pretalx.com/audiobc22/)
 - [Back to Reality](https://pretalx.com/back2reality/)
@@ -122,6 +126,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Magnetic Stars](https://pretalx.com/mstars22/)
 - [Matomo Camp](https://schedule.matomocamp.org/matomocamp-2022/)
 - [MCH](https://conference.mch2022.org/mch2021-2020/)
+- [MoodleMoot](https://pretalx.ellak.gr/mootgr22/)
 - [Moving Target Digitalisation](https://pretalx.com/mtd2022/)
 - [MozFest](https://pretalx.com/mozfest-2022/)
 - [NLNOG](https://pretalx.com/nlnog-day-2022/)
