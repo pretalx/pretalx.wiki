@@ -5,31 +5,35 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,151,153,19],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,159,23],},],},}
 )
 
 # 2023
 
 <details>
-<summary>19 event so far:</summary>
+<summary>23 event so far:</summary>
 
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
+- [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
 - [FSFE Legal & Licensing Workshop](https://pretalx.com/llw2023/)
+- [HCS](https://pretalx.com/hcs-conference-2022/)
 - [Insomni'hack](https://cfp.insomnihack.ch/insomnihack2023/)
 - [International Conference of the Society for Interdisciplinary Placebo Studies](https://pretalx.sips.dev.propeller.de/4th-sips-conference/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2023/)
+- [JupyterCon](https://cfp.jupytercon.com/2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
 - [PyCascades](https://pretalx.com/pycascades-2023/)
 - [PyCon US](https://pretalx.com/pyconus2023/)
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 - [the quest for trance](https://pretalx.com/the-quest-for-trance-2023/)
+- [Winterkongress](https://cfp.winterkongress.ch/wk23/)
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
 - [World Usability Congress](https://pretalx.com/world-usability-congress-2023/)
 
@@ -37,7 +41,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-153 events so far:
+158 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -53,6 +57,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
 - [Bildung, Bits & Bäume](https://pretalx.com/bildung-bits-baeume/)
 - [Bits & Bäume](https://pretalx.com/bitsundbaeume/)
+- [Blue Team Village](https://cfc.blueteamvillage.org/call-for-content-2022/)
 - [Bread & Net](https://pretalx.com/bread-net-22-2022/)
 - [Bridging the Gaps](https://btg.onlineteachingjapan.com/btg2022/)
 - [BSides Atlanta](https://pretalx.com/bsides-atlanta-2022/)
@@ -98,12 +103,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS4G](https://talks.osgeo.org/foss4g-2022/)
 - [FOSSGIS](https://pretalx.com/fossgis2022/)
 - [Fri3d Camp](https://pretalx.fri3d.be/fri3dcamp2022/)
+- [Furcation](https://events.furcation.org.uk/furcation-2022/)
 - [Fusion ConTent](https://pretalx.c3voc.de/fusion22/)
 - [fwd:cloudsec](https://pretalx.com/fwd-cloudsec-2022/)
 - [GeoPython](https://submit.geopython.net/geopython-2022/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwas2022/)
 - [GPN](https://cfp.gulas.ch/gpn20/) and [GPN Lounge](https://cfp.gulas.ch/gpn20-lounge/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt22/)
+- [Hacking in Parallel](https://pretalx.c3voc.de/hip-berlin-2022/)
 - [Handsomest Prince Oak](https://pretalx.com/-handsomest-princeoak-eurasia-2022/)
 - [Haxogreen](https://pretalx.com/haxogreen-2022/)
 - [Hexacon](https://cfp.hexacon.fr/hexacon-2022/)
@@ -146,6 +153,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Pacific Geospatial Conference](http://talks.osgeo.org/pacific-geospatial-conference-2022/)
 - [Pass the SALT](https://cfp.pass-the-salt.org/pts2022/)
 - [PIKSEL](https://pretalx.com/piksel22/)
+- [PNOC](https://prednasky.pnoc.cz/2022/)
 - [Podstock](https://fahrplan.podstock.de/podstock-2022/)
 - [PrivacyWeek](https://cfp.privacyweek.at/pw22/)
 - [PrototypeFund Hardware](https://apply.hardware.prototypefund.de/pfh-2022/)
@@ -158,6 +166,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCon PT](https://pretalx.evolutio.pt/pyconpt2022/)
 - [PyCon UK](https://pretalx.com/pycon-uk-2022/)
 - [PyCon US](https://pretalx.com/pycon-2021/)
+- [PyData Global](https://global2022.pydata.org/cfp/)
 - [PyData London](https://london2022.pydata.org/)
 - [PyGotham Film Festival](https://pretalx.com/the-pygotham-film-festival-2022/)
 - [PyOhio](https://pretalx.com/pyohio-2022/)
@@ -177,6 +186,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Tools for Agile Teams](https://talks.seibert-media.net/tools4agileteams2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [The Tor Project's Hack Week](https://hackweek.onionize.space/hackweek/)
+- [TROOPERS](https://cfp.troopers.de/tr22/cfp)
 - [VVoid Camp](https://pretalx.vvoid.camp/vvoid-camp-2022/)
 - [Weltkongress der Hedonistischen Internationale](https://pretalx.hedonist-international.org/worldcongress-2022/)
 - [WikiCon Brasil](https://pretalx.com/wikiconbrasil2022/)
@@ -198,7 +208,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>151 events:</summary>
+<summary>152 events:</summary>
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -209,6 +219,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Barcamp Wunderplanung](https://pretalx.com/barcamp-wunderplanung/)
 - [Beguiled: Double Virtual](https://pretalx.com/doublevirtual-2021/)
 - [Behinderung – Sexualität – Partnerschaft](https://pretalx.com/bsp-2021/)
+- [Blue Team Village](https://cfc.blueteamvillage.org/call-for-content-2021/)
 - [Bread & Net](https://pretalx.com/bread-net-2021/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2021/)
 - [BSides SATX](https://cfp.bsidessatx.com/2021/)
