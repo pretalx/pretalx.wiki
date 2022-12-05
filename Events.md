@@ -5,14 +5,15 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,167,35],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,168,39],},],},}
 )
 
 # 2023
 
 <details>
-<summary>35 event so far:</summary>
+<summary>39 event so far:</summary>
 
+- [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
@@ -34,7 +35,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JupyterCon](https://cfp.jupytercon.com/2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
+- [NorthSec](https://cfp.nsec.io/2023/)
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
+- [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PyCascades](https://pretalx.com/pycascades-2023/)
 - [PyCon NA](https://pretalx.com/pycon-namibia-2022/)
 - [PyCon US](https://pretalx.com/pyconus2023/)
@@ -48,12 +51,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Winterkongress](https://cfp.winterkongress.ch/wk23/)
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
 - [World Usability Congress](https://pretalx.com/world-usability-congress-2023/)
+- [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2023/)
 
 </details>
 
 # 2022
 
-167 events so far:
+168 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -210,6 +214,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Weltkongress der Hedonistischen Internationale](https://pretalx.hedonist-international.org/worldcongress-2022/)
 - [WikiCon Brasil](https://pretalx.com/wikiconbrasil2022/)
 - [Wiki Indaba](https://pretalx.com/wiki-indaba-conference-2022/)
+- [Wintergalaktische Club Mate Party](https://talks.w.icmp.camp/wicmp1/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk22/)
 - [Wireless Community Weekend](https://pretalx.freifunktag.de/wireless-community-weekend-2022/)
 - [Woman in Tech Night](https://talks.seibert-media.net/woman-in-tech-night-2022/)
