@@ -15,7 +15,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2024/)
 
-</summary>
+</details>
 
 # 2023
 
