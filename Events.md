@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,170,45,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,171,51,1],},],},}
 )
 
 # 2024
@@ -20,7 +20,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 # 2023
 
 <details>
-<summary>45 events so far:</summary>
+<summary>51 events so far:</summary>
 
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
@@ -48,6 +48,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [LabMan](https://present.labman.io/labman-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
 - [NorthSec](https://cfp.nsec.io/2023/)
+- [NR-Jahreskonferenz](https://nr23.netzwerkrecherche.org/nr23/)
+- [OffensiveCon](https://cfp.offensivecon.org/offensivecon23/)
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
@@ -59,7 +61,11 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyTexas](https://pretalx.com/pytexas-2023/)
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
+- [SciCAR](https://23.scicar.de/scicar23/)
 - [ScotiaCon](https://events.scotiacon.org.uk/2023/)
+- [SharkFest Asia](https://pretalx.packet-foo.com/sf23/)
+- [SharkFest US](https://pretalx.packet-foo.com/sf23us/)
+- [Small Changes Big Impact](https://scbi.onlineteachingjapan.com/scbi2022/)
 - [SRE Conf Mx](https://convoca.dev/sreconfmx-2023/)
 - [Swift Heroes](http://localhost/swift-heroes-2023-2022/)
 - [the quest for trance](https://pretalx.com/the-quest-for-trance-2023/)
@@ -72,7 +78,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-170 events so far:
+171 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -158,6 +164,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Installfest](https://pretalx.installfest.cz/installfest-2022/)
 - [Intergalaktische Erfahrungsreise](https://cfp.fairydust.reisen/iger-2022/)
 - [It's too peoply](https://pretalx.freifunktag.de/its-too-peoply-2022/)
+- [Jahresendveranstaltung](https://pretalx.c3voc.de/jev22/)
 - [JCConf](https://pretalx.com/jcconf-2022/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2022/)
 - [JuFo Mentoring](https://talks.jufo-alumni.de/9-jufo-mentoring/)
