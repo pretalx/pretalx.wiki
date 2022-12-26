@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,171,51,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,55,1],},],},}
 )
 
 # 2024
@@ -20,18 +20,22 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 # 2023
 
 <details>
-<summary>51 events so far:</summary>
+<summary>55 events so far:</summary>
 
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
+- [BSides SF](https://pretalx.com/bsidessf2023/)
+- [CarolinaCon](https://cfp.carolinacon.org/carolinacon2023/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
+- [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [devopsdays Amsterdam](https://talx.devops.foundation/devopsdays-amsterdam-2023/)
 - [devopsdays Prague](https://talx.devops.foundation/devopsdays-prague-2023/)
-- [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethzuri-ch-2022/)
+- [EnzymeCon](https://pretalx.enzyme.csail.mit.edu/enzymecon-2023/)
+- [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethereumzurich2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
@@ -78,7 +82,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-171 events so far:
+173 events so far:
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -132,8 +136,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DIVOC Bridging Bubbles](https://pretalx.c3voc.de/divoc-bb3/)
 - [DjangoCon Europe](https://pretalx.evolutio.pt/djangocon-europe-2022/)
 - [DjangoCon US](https://pretalx.com/djangocon-2022/)
+- [DLC3](https://pretalx.cfhn.it/dlc3-2022/)
 - [EES](https://pretalx.com/ees2022/)
 - [ETHPrague](https://cfp.paralelnipolis.cz/ethprague-2022/)
+- [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethzuri-ch-2022/)
 - [Europeana](https://pretalx.com/europeana-2022/)
 - [EuroPython](https://program.europython.eu/europython-2022/)
 - [EuroSciPy](https://pretalx.com/euroscipy-2022/)
