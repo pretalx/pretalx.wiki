@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,55,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,56,1],},],},}
 )
 
 # 2024
@@ -19,8 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-<details>
-<summary>55 events so far:</summary>
+56 events so far:
 
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
@@ -51,6 +50,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JupyterCon](https://cfp.jupytercon.com/2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
+- [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
 - [NorthSec](https://cfp.nsec.io/2023/)
 - [NR-Jahreskonferenz](https://nr23.netzwerkrecherche.org/nr23/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon23/)
@@ -82,7 +82,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2022
 
-173 events so far:
+<details>
+<summary>173 events:</summary>
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -257,6 +258,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Yocto Project Summit November](https://summit.yoctoproject.org/yocto-project-summit-2022-11/)
 - [ZeroNights](https://01x.cfp.zeronights.ru/zn2022/), [Web Village](https://01x.cfp.zeronights.ru/zn2022web/)
 - [Zürich tanzt](https://pretalx.com/zhtanzt2022/)
+
+</details>
 
 # 2021
 
