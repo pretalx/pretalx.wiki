@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,56,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,60,1],},],},}
 )
 
 # 2024
@@ -19,8 +19,9 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-56 events so far:
+60 events so far:
 
+- [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
@@ -32,6 +33,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [devopsdays Amsterdam](https://talx.devops.foundation/devopsdays-amsterdam-2023/)
+- [devopsdays Chicago](https://chicago-proposals.devopsdays.org/devopsdays-chicago-2023/)
 - [devopsdays Prague](https://talx.devops.foundation/devopsdays-prague-2023/)
 - [EnzymeCon](https://pretalx.enzyme.csail.mit.edu/enzymecon-2023/)
 - [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethereumzurich2023/)
@@ -67,12 +69,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 - [SciCAR](https://23.scicar.de/scicar23/)
 - [ScotiaCon](https://events.scotiacon.org.uk/2023/)
+- [SG Virtual](https://convoca.dev/sgvirtual2023/)
 - [SharkFest Asia](https://pretalx.packet-foo.com/sf23/)
 - [SharkFest US](https://pretalx.packet-foo.com/sf23us/)
 - [Small Changes Big Impact](https://scbi.onlineteachingjapan.com/scbi2022/)
 - [SRE Conf Mx](https://convoca.dev/sreconfmx-2023/)
 - [Swift Heroes](http://localhost/swift-heroes-2023-2022/)
 - [the quest for trance](https://pretalx.com/the-quest-for-trance-2023/)
+- [Ungleichheit](https://pretalx.com/ungleichheit/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk23/)
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
 - [World Usability Congress](https://pretalx.com/world-usability-congress-2023/)
