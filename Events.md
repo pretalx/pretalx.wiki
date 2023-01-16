@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,60,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,64,1],},],},}
 )
 
 # 2024
@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-60 events so far:
+64 events so far:
 
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
@@ -51,17 +51,21 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JuliaCon](https://pretalx.com/juliacon2023/)
 - [JupyterCon](https://cfp.jupytercon.com/2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
+- [MakerFaire Heilbronn](https://pretalx.cfhn.it/maker-faire-heilbronn-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
 - [NorthSec](https://cfp.nsec.io/2023/)
 - [NR-Jahreskonferenz](https://nr23.netzwerkrecherche.org/nr23/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon23/)
+- [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2023/)
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
+- [Pass the Salt](https://cfp.pass-the-salt.org/pts2023/)
 - [PizzaDay Prague](https://cfp.paralelnipolis.cz/pd-23/)
 - [PyCascades](https://pretalx.com/pycascades-2023/)
 - [PyCon DE & PyData](https://pretalx.com/pyconde-pydata-berlin-2023/)
+- [PyCon LT](https://pretalx.com/pycon-lt-2023/)
 - [PyCon NA](https://pretalx.com/pycon-namibia-2022/)
 - [PyCon US](https://pretalx.com/pyconus2023/)
 - [PyTexas](https://pretalx.com/pytexas-2023/)
