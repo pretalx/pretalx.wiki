@@ -366,7 +366,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Jugend Hackt Rhein-Neckar](https://pretalx.c3voc.de/jugend-hackt-rhein-neckar-2021/)
 - [JuliaCon](https://pretalx.com/juliacon2021/)
 - [kindGERECHT](https://pretalx.com/kindgerecht/)
-- [kivi PyCon](https://pretalx.com/kiwipycon-2021/)
+- [kiwi PyCon](https://pretalx.com/kiwipycon-2021/)
 - [KlimaCamp Leipziger Land](https://event.klimacamp-leipzigerland.de/2021/)
 - [KonRad](https://pretalx.com/bundesrad-konferenz-2021/)
 - [Kritis Security](https://pretalx.com/kritis-2/)
