@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,100,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,105,1],},],},}
 )
 
 # 2024
@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-100 events so far:
+105 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
@@ -38,6 +38,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Data Day Mexico](https://convoca.dev/datadaymx-2023/)
 - [DENOG MeetUp 2023-01](https://pretalx.com/denog-meetup-2023-01/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
+- [Dev Day 4 Women - Mayo 2023](https://convoca.dev/dev-day-4-women-mayo-2023/)
 - [devopsdays Amsterdam](https://talx.devops.foundation/devopsdays-amsterdam-2023/)
 - [devopsdays Chicago](https://chicago-proposals.devopsdays.org/devopsdays-chicago-2023/)
 - [devopsdays Global Organizers Summit](https://talx.devops.foundation/organizers-summit-2023/)
@@ -48,11 +49,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ETH Prague 2023 / 9th - 11th June 2023](https://cfp.paralelnipolis.cz/ethprague-2023/)
 - [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethereumzurich2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
+- [FOSS Security Campus](https://program.foss-security-campus.de/fossec23/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
 - [FSFE Legal & Licensing Workshop](https://pretalx.com/llw2023/)
 - [FW1 Konferenz](https://pretalx.fw1.fuhaw.net/fw1conf23/)
+- [fwd:cloudsec 2023](https://pretalx.com/fwd-cloudsec-2023/)
 - [GeoPython](https://submit.geopython.net/geopython-2023/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp23/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt23/)
@@ -83,6 +86,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
+- [Partner Infosession](https://talks.seibert-media.net/infosession-2023/)
 - [Pass the Salt](https://cfp.pass-the-salt.org/pts2023/)
 - [PizzaDay Prague](https://cfp.paralelnipolis.cz/pd-23/)
 - [Prague DeFi Summit](https://cfp.paralelnipolis.cz/defi-prague-2022/)
@@ -115,6 +119,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Trans Tech Tent](https://pretalx.c3voc.de/trans-tech-tent-2023/)
 - [Ungleichheit](https://pretalx.com/ungleichheit/)
 - [Unix Friends and Users Campus Kamp](https://pretalx.unfuck.eu/unfuck23/)
+- [Verkehrswendecamp Wolfsburg](https://event.verkehrswendestadt.de/vwcamp2023/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk23/)
 - [Winter university of Interhack](https://pretalx.lebib.org/universit-d-hiver-2022/)
 - [Wissenschaft für den Frieden](https://pretalx.com/wissenschaft-fuer-den-frieden-2023/)
