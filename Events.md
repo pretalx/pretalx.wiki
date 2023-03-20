@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,173,117,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,123,1],},],},}
 )
 
 # 2024
@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-117 events so far:
+123 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
@@ -72,6 +72,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Intergalaktische Erfahrungsreise](https://cfp.fairydust.reisen/iger-2023/)
 - [International Conference of the Society for Interdisciplinary Placebo Studies](https://pretalx.sips.dev.propeller.de/4th-sips-conference/)
 - [International Symposium on Advances in Technology Education](https://conference2023.isate.org/2023/)
+- [IP Awards](https://pretalx.evolutio.pt/iberian-property-awards-2023/)
 - [Jahrestagung der GfM](https://pretalx.com/jahrestagung-der-gfm-2023/)
 - [JALTCALL](https://cfp.jaltcall.org/jaltcall-2023/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2023/)
@@ -81,12 +82,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [LabMan](https://present.labman.io/labman-2023/)
 - [LED](https://pretalx.com/led-23/)
 - [lernOS Convention](https://loscon23.cogneon.de/loscon23/)
+- [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2023/)
 - [MakerFaire Heilbronn](https://pretalx.cfhn.it/maker-faire-heilbronn-2023/)
 - [Modern Work Day](https://talks.seibert-media.net/modern-work-day-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
 - [NordicFuzzCon](https://events.nordicfuzzcon.org/nfc-2022/)
 - [NorthSec](https://cfp.nsec.io/2023/)
+- [Notfunk-Ausbildungswochenende](https://talks.darc.de/notfunk-ausbildungswochenende-2023/)
 - [NR-Jahreskonferenz](https://nr23.netzwerkrecherche.org/nr23/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon23/)
 - [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2023/)
@@ -118,9 +121,11 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Security Fest](https://cfp.securityfest.com/2023/)
 - [SG Virtual](https://convoca.dev/sgvirtual2023/)
 - [SharkFest Asia](https://pretalx.packet-foo.com/sf23/)
+- [SharkFest Europe](https://pretalx.packet-foo.com/sharkfest-23-europe-2023/)
 - [SharkFest US](https://pretalx.packet-foo.com/sf23us/)
 - [Small Changes Big Impact](https://scbi.onlineteachingjapan.com/scbi2022/)
 - [Software-QS-Tag](https://pretalx.com/software-qs-tag-2023/)
+- [Spring Collaboration Week](https://pretalx.com/spring-offisite-2023/)
 - [SRE Conf Mx](https://convoca.dev/sreconfmx-2023/)
 - [Swift Heroes](http://localhost/swift-heroes-2023-2022/)
 - [The Diana Initiative](https://pretalx.com/the-diana-initiative-2023/)
@@ -145,7 +150,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 # 2022
 
 <details>
-<summary>173 events:</summary>
+<summary>174 events:</summary>
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -159,6 +164,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2022/)
 - [Barcamp Nachhaltige Zukunft Bonn](https://event.bonn.digital/bznb2022/)
 - [Berlin Buzzwords](https://pretalx.com/bbuzz22/)
+- [Bigre! Meeting](https://programme.bigre.coop/bigre-rencontre-2022/)
 - [Bildung, Bits & Bäume](https://pretalx.com/bildung-bits-baeume/)
 - [Bits & Bäume](https://pretalx.com/bitsundbaeume/)
 - [Blue Team Village](https://cfc.blueteamvillage.org/call-for-content-2022/)
