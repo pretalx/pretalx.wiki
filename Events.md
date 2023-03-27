@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,123,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,128,1],},],},}
 )
 
 # 2024
@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-123 events so far:
+128 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
@@ -41,6 +41,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [DENOG MeetUp 2023-01](https://pretalx.com/denog-meetup-2023-01/)
 - [DENOG Meetup 2023-02](https://pretalx.com/denog-meetup-2023-02/)
+- [DENOG MeetUp 2023-03](https://pretalx.com/denog-meetup-2023-03/)
 - [Dev Day 4 Women - Mayo 2023](https://convoca.dev/dev-day-4-women-mayo-2023/)
 - [devopsdays Amsterdam](https://talx.devops.foundation/devopsdays-amsterdam-2023/)
 - [devopsdays Chicago](https://chicago-proposals.devopsdays.org/devopsdays-chicago-2023/)
@@ -50,10 +51,11 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DjangoCon Europe](https://pretalx.com/djangocon-europe-2023/)
 - [DjangoCon US](https://pretalx.com/djangocon-us-2023/)
 - [EnzymeCon](https://pretalx.enzyme.csail.mit.edu/enzymecon-2023/)
-- [ETH Prague 2023 / 9th - 11th June 2023](https://cfp.paralelnipolis.cz/ethprague-2023/)
+- [ETH Prague](https://cfp.paralelnipolis.cz/ethprague-2023/)
 - [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethereumzurich2023/)
 - [EuroGEO Bolzano](https://pretalx.earthmonitor.org/eurogeo-2023-bolzano/)
-- [EuroPython 2023](https://program.europython.eu/europython-2023/)
+- [EuroPython](https://program.europython.eu/europython-2023/)
+- [EuroSciPy](https://pretalx.com/euroscipy-2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSS Security Campus](https://program.foss-security-campus.de/fossec23/)
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
@@ -73,6 +75,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [International Conference of the Society for Interdisciplinary Placebo Studies](https://pretalx.sips.dev.propeller.de/4th-sips-conference/)
 - [International Symposium on Advances in Technology Education](https://conference2023.isate.org/2023/)
 - [IP Awards](https://pretalx.evolutio.pt/iberian-property-awards-2023/)
+- [IWD Raipur](https://cfp.gdgraipur.in/iwd-raipur-2023/)
 - [Jahrestagung der GfM](https://pretalx.com/jahrestagung-der-gfm-2023/)
 - [JALTCALL](https://cfp.jaltcall.org/jaltcall-2023/)
 - [Journées du Logiciel Libre](https://pretalx.jdll.org/jdll2023/)
@@ -136,11 +139,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Unix Friends and Users Campus Kamp](https://pretalx.unfuck.eu/unfuck23/)
 - [Verkehrswendecamp Wolfsburg](https://event.verkehrswendestadt.de/vwcamp2023/)
 - [Wikimania](https://pretalx.com/wm2023/)
+- [Winter Podstock](https://fahrplan.podstock.de/winter-podstock-2023/)
 - [Winter university of Interhack](https://pretalx.lebib.org/universit-d-hiver-2022/)
 - [Winterkongress](https://cfp.winterkongress.ch/wk23/)
 - [Wissenschaft für den Frieden](https://pretalx.com/wissenschaft-fuer-den-frieden-2023/)
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
 - [World Usability Congress](https://pretalx.com/world-usability-congress-2023/)
+- [Write the Docs Atlantic](https://pretalx.com/wtd-atlantic-2023/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2023/)
 - [10x – ScaleUp Your Business](https://talks.seibert-media.net/10x/)
 
