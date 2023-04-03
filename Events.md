@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,128,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,133,1],},],},}
 )
 
 # 2024
@@ -19,7 +19,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-128 events so far:
+133 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
@@ -29,8 +29,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [BSides SATX](https://cfp.bsidessatx.com/2023/)
+- [BSides Singapore](https://pretalx.com/bsides-singapore-2023/)
 - [BSides SF](https://pretalx.com/bsidessf2023/)
-- [BSidesTLV 2023](https://cfp.bsidestlv.com/bsidestlv-2023/)
+- [BSidesTLV](https://cfp.bsidestlv.com/bsidestlv-2023/)
+- [BSides-ZH](https://pretalx.com/bsides-zh-2023/)
 - [Camp++ 0x7e7](https://pretalx.hsbp.org/camppp7e7/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon2023/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
@@ -58,6 +60,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [EuroSciPy](https://pretalx.com/euroscipy-2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSS Security Campus](https://program.foss-security-campus.de/fossec23/)
+- [FOSS4G NA](http://talks.osgeo.org/foss4g-na-2023/)
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
@@ -82,6 +85,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JuliaCon](https://pretalx.com/juliacon2023/)
 - [JupyterCon](https://cfp.jupytercon.com/2023/)
 - [Kiwi PyCon XII](https://pretalx.com/kiwi-pycon-xii-2023/)
+- [La Bigre Rencontre](https://programme.bigre.coop/bigre-2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
 - [LED](https://pretalx.com/led-23/)
 - [lernOS Convention](https://loscon23.cogneon.de/loscon23/)
@@ -107,6 +111,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Prémio Jovens Arquitectos](https://pretalx.evolutio.pt/premio-jovens-arquitectos-2023/)
 - [PyCascades](https://pretalx.com/pycascades-2023/)
 - [PyCon DE & PyData](https://pretalx.com/pyconde-pydata-berlin-2023/)
+- [PyCon ES](https://charlas.2023.es.pycon.org/pycones-2023/)
 - [PyCon Israel](https://cfp.pycon.org.il/conference2023/)
 - [PyCon LT](https://pretalx.com/pycon-lt-2023/)
 - [PyCon NA](https://pretalx.com/pycon-namibia-2022/)
