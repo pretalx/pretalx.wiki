@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,133,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,139,1],},],},}
 )
 
 # 2024
@@ -19,19 +19,23 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-133 events so far:
+139 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
+- [All Systems Go!](https://cfp.all-systems-go.io/all-systems-go-2023/)
+- [AtlanticaConf](https://pretalx.com/atlanticaconf-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Canberra](https://cfp.bsidescbr.com.au/bsides-canberra-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
+- [BSides Montreal](https://pretalx.com/bsides-montreal-2023/)
 - [BSides SATX](https://cfp.bsidessatx.com/2023/)
 - [BSides Singapore](https://pretalx.com/bsides-singapore-2023/)
 - [BSides SF](https://pretalx.com/bsidessf2023/)
 - [BSidesTLV](https://cfp.bsidestlv.com/bsidestlv-2023/)
+- [BsidesTLV Villages](https://cfp.bsidestlv.com/bsidestlv-2023-villages/)
 - [BSides-ZH](https://pretalx.com/bsides-zh-2023/)
 - [Camp++ 0x7e7](https://pretalx.hsbp.org/camppp7e7/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon2023/)
@@ -40,6 +44,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
 - [Data Day Mexico](https://convoca.dev/datadaymx-2023/)
+- [Datenspuren](https://talks.datenspuren.de/ds23/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [DENOG MeetUp 2023-01](https://pretalx.com/denog-meetup-2023-01/)
 - [DENOG Meetup 2023-02](https://pretalx.com/denog-meetup-2023-02/)
@@ -73,6 +78,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt23/)
 - [Hackerhotel](https://pretalx.hackerhotel.nl/hackerhotel-2023/)
 - [HCS](https://pretalx.com/hcs-conference-2022/)
+- [Hexacon](https://cfp.hexacon.fr/hexacon-2023/)
 - [Insomni'hack](https://cfp.insomnihack.ch/insomnihack2023/)
 - [Intergalaktische Erfahrungsreise](https://cfp.fairydust.reisen/iger-2023/)
 - [International Conference of the Society for Interdisciplinary Placebo Studies](https://pretalx.sips.dev.propeller.de/4th-sips-conference/)
