@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,139,1],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,150,1],},],},}
 )
 
 # 2024
@@ -19,13 +19,16 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-139 events so far:
+150 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [All Systems Go!](https://cfp.all-systems-go.io/all-systems-go-2023/)
+- [ASEM Workshop](https://workshop.pnm.univie.ac.at/aw23/)
 - [AtlanticaConf](https://pretalx.com/atlanticaconf-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
+- [BalCCon](https://cfp.balccon.org/balccon2k23/)
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
+- [BlackAlps](https://pretalx.com/blackalps-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
 - [BSides Canberra](https://cfp.bsidescbr.com.au/bsides-canberra-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
@@ -54,6 +57,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [devopsdays Chicago](https://chicago-proposals.devopsdays.org/devopsdays-chicago-2023/)
 - [devopsdays Global Organizers Summit](https://talx.devops.foundation/organizers-summit-2023/)
 - [devopsdays Prague](https://talx.devops.foundation/devopsdays-prague-2023/)
+- [Digitale Lehre und Lehrkräftebildung in M-V](https://pretalx.com/digil2mv/)
 - [Diversity braucht Digitalisierung](https://pretalx.com/diversity-und-digitalisierung/)
 - [DjangoCon Europe](https://pretalx.com/djangocon-europe-2023/)
 - [DjangoCon US](https://pretalx.com/djangocon-us-2023/)
@@ -69,6 +73,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
+- [FSCK](https://cfp.events.hacknang.de/fsck-2023/)
 - [FSFE Legal & Licensing Workshop](https://pretalx.com/llw2023/)
 - [FW1 Konferenz](https://pretalx.fw1.fuhaw.net/fw1conf23/)
 - [fwd:cloudsec 2023](https://pretalx.com/fwd-cloudsec-2023/)
@@ -76,7 +81,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [GeoPython](https://submit.geopython.net/geopython-2023/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp23/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt23/)
+- [Gulaschprogrammiernacht](https://cfp.gulas.ch/gpn21/)
 - [Hackerhotel](https://pretalx.hackerhotel.nl/hackerhotel-2023/)
+- [hack.lu(http://hack.lu/)](https://pretalx.com/hack-lu-2023/)
+- [Hacks on the Harbour](https://pretalx.chaostreff-flensburg.de/hoth2023/)
 - [HCS](https://pretalx.com/hcs-conference-2022/)
 - [Hexacon](https://cfp.hexacon.fr/hexacon-2023/)
 - [Insomni'hack](https://cfp.insomnihack.ch/insomnihack2023/)
@@ -113,14 +121,17 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Partner Infosession](https://talks.seibert-media.net/infosession-2023/)
 - [Pass the Salt](https://cfp.pass-the-salt.org/pts2023/)
 - [PizzaDay Prague](https://cfp.paralelnipolis.cz/pd-23/)
+- [PNOC](https://prednasky.pnoc.cz/2023/)
 - [Prague DeFi Summit](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [Prémio Jovens Arquitectos](https://pretalx.evolutio.pt/premio-jovens-arquitectos-2023/)
 - [PyCascades](https://pretalx.com/pycascades-2023/)
+- [PyCon AU](https://pretalx.com/pyconau-2023/)
 - [PyCon DE & PyData](https://pretalx.com/pyconde-pydata-berlin-2023/)
 - [PyCon ES](https://charlas.2023.es.pycon.org/pycones-2023/)
 - [PyCon Israel](https://cfp.pycon.org.il/conference2023/)
 - [PyCon LT](https://pretalx.com/pycon-lt-2023/)
 - [PyCon NA](https://pretalx.com/pycon-namibia-2022/)
+- [PyCon Portugal](https://pretalx.evolutio.pt/pycon-pt-2023/)
 - [PyCon US](https://pretalx.com/pyconus2023/)
 - [PyTexas](https://pretalx.com/pytexas-2023/)
 - [Qt Desktop Days](https://pretalx.com/qt-desktop-days-2023/)
