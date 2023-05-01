@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,174,154,2],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,175,163,2],},],},}
 )
 
 # 2024
@@ -20,9 +20,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-154 events so far:
+163 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
+- [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
 - [All Systems Go!](https://cfp.all-systems-go.io/all-systems-go-2023/)
 - [ASEM Workshop](https://workshop.pnm.univie.ac.at/aw23/)
 - [AtlanticaConf](https://pretalx.com/atlanticaconf-2023/)
@@ -48,6 +49,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-amsterdam-2023/)
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
+- [COSCUP](https://pretalx.coscup.org/coscup-2023/)
 - [Data Day Mexico](https://convoca.dev/datadaymx-2023/)
 - [Datenspuren](https://talks.datenspuren.de/ds23/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
@@ -55,6 +57,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DENOG Meetup 2023-02](https://pretalx.com/denog-meetup-2023-02/)
 - [DENOG MeetUp 2023-03](https://pretalx.com/denog-meetup-2023-03/)
 - [Dev Day 4 Women - Mayo 2023](https://convoca.dev/dev-day-4-women-mayo-2023/)
+- [DevDay at EOSS](https://summit.yoctoproject.org/devday-at-eoss-2023/)
 - [devopsdays Amsterdam](https://talx.devops.foundation/devopsdays-amsterdam-2023/)
 - [devopsdays Chicago](https://chicago-proposals.devopsdays.org/devopsdays-chicago-2023/)
 - [devopsdays Global Organizers Summit](https://talx.devops.foundation/organizers-summit-2023/)
@@ -67,6 +70,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [ETH Prague](https://cfp.paralelnipolis.cz/ethprague-2023/)
 - [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethereumzurich2023/)
 - [EuroGEO Bolzano](https://pretalx.earthmonitor.org/eurogeo-2023-bolzano/)
+- [EuropeanaTech](https://pretalx.com/europeanatech-2023/)
 - [EuroPython](https://program.europython.eu/europython-2023/)
 - [EuroSciPy](https://pretalx.com/euroscipy-2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
@@ -119,13 +123,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2023/)
 - [Open Earth Monitor](https://pretalx.earthmonitor.org/gw2023/)
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
+- [OpenGeoHub Summer School](https://pretalx.earthmonitor.org/opengeohub-summer-school-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
 - [Partner Infosession](https://talks.seibert-media.net/infosession-2023/)
 - [Pass the Salt](https://cfp.pass-the-salt.org/pts2023/)
 - [PizzaDay Prague](https://cfp.paralelnipolis.cz/pd-23/)
 - [PNOC](https://prednasky.pnoc.cz/2023/)
-- [Prague DeFi Summit](https://cfp.paralelnipolis.cz/defi-prague-2022/)
+- [Prague DeFi Summit](https://cfp.paralelnipolis.cz/defi-prague-2023/)
 - [Prémio Jovens Arquitectos](https://pretalx.evolutio.pt/premio-jovens-arquitectos-2023/)
 - [Protocol Berg](https://speak.protocol.berlin/protocol-berg/)
 - [PyCascades](https://pretalx.com/pycascades-2023/)
@@ -157,14 +162,18 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Software-QS-Tag](https://pretalx.com/software-qs-tag-2023/)
 - [Spring Collaboration Week](https://pretalx.com/spring-offisite-2023/)
 - [SRE Conf Mx](https://convoca.dev/sreconfmx-2023/)
+- [State of the Map Africa](https://pretalx.com/sotm-africa-2023/)
 - [Swift Heroes](http://localhost/swift-heroes-2023-2022/)
 - [The Diana Initiative](https://pretalx.com/the-diana-initiative-2023/)
 - [The Future of Europe](https://pretalx.com/erasmusbarcamp/)
 - [the quest for trance](https://pretalx.com/the-quest-for-trance-2023/)
+- [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams-2023/)
 - [Trans Tech Tent](https://pretalx.c3voc.de/trans-tech-tent-2023/)
 - [Ungleichheit](https://pretalx.com/ungleichheit/)
 - [Unix Friends and Users Campus Kamp](https://pretalx.unfuck.eu/unfuck23/)
+- [Unlock Your Brain, Harden Your System](https://pretalx.com/uybhys23/)
 - [Verkehrswendecamp Wolfsburg](https://event.verkehrswendestadt.de/vwcamp2023/)
+- [VSK](https://event.bonn.digital/vsk23/)
 - [Wikimania](https://pretalx.com/wm2023/)
 - [Winter Podstock](https://fahrplan.podstock.de/winter-podstock-2023/)
 - [Winter university of Interhack](https://pretalx.lebib.org/universit-d-hiver-2022/)
@@ -182,7 +191,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 # 2022
 
 <details>
-<summary>174 events:</summary>
+<summary>175 events:</summary>
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -306,6 +315,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PIKSEL](https://pretalx.com/piksel22/)
 - [PNOC](https://prednasky.pnoc.cz/2022/)
 - [Podstock](https://fahrplan.podstock.de/podstock-2022/)
+- [Prague DeFi Summit](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [Prémio Nacional de Reabilitação Urbana](https://pretalx.evolutio.pt/premio-nacional-reabilitacao-urbana-2023/)
 - [PrivacyWeek](https://cfp.privacyweek.at/pw22/)
 - [PrototypeFund Hardware](https://apply.hardware.prototypefund.de/pfh-2022/)
