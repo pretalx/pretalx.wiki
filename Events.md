@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,175,163,2],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,175,167,2],},],},}
 )
 
 # 2024
@@ -20,7 +20,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-163 events so far:
+167 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
@@ -32,16 +32,18 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BlackAlps](https://pretalx.com/blackalps-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
+- [BSides Augusta](https://pretalx.com/bsidesaugusta2023/)
 - [BSides Canberra](https://cfp.bsidescbr.com.au/bsides-canberra-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2023/)
+- [BSides Munich 2023](https://pretalx.com/bsidesmunich2023/)
 - [BSides SATX](https://cfp.bsidessatx.com/2023/)
 - [BSides Singapore](https://pretalx.com/bsides-singapore-2023/)
 - [BSides SF](https://pretalx.com/bsidessf2023/)
-- [BSidesTLV](https://cfp.bsidestlv.com/bsidestlv-2023/)
-- [BsidesTLV Villages](https://cfp.bsidestlv.com/bsidestlv-2023-villages/)
-- [BSides-ZH](https://pretalx.com/bsides-zh-2023/)
+- [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2023/)
+- [Bsides TLV Villages](https://cfp.bsidestlv.com/bsidestlv-2023-villages/)
+- [BSides ZH](https://pretalx.com/bsides-zh-2023/)
 - [Camp++ 0x7e7](https://pretalx.hsbp.org/camppp7e7/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon2023/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
@@ -76,6 +78,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSS Security Campus](https://program.foss-security-campus.de/fossec23/)
 - [FOSS4G NA](http://talks.osgeo.org/foss4g-na-2023/)
+- [FOSS4G Asia/Seoul](http://talks.osgeo.org/foss4g-asia-2023/)
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
@@ -124,6 +127,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Earth Monitor](https://pretalx.earthmonitor.org/gw2023/)
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
 - [OpenGeoHub Summer School](https://pretalx.earthmonitor.org/opengeohub-summer-school-2023/)
+- [OSM Science](https://pretalx.com/sotm-eu-academic-track-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
 - [Partner Infosession](https://talks.seibert-media.net/infosession-2023/)
