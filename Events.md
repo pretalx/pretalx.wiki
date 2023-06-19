@@ -5,22 +5,23 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,175,188,2],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,175,191,3],},],},}
 )
 
 # 2024
 
 <details>
-<summary>2 event so far:</summary>
+<summary>3 event so far:</summary>
 
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2024/)
 - [ICLaVE](https://pretalx.dioe.at/iclave12/)
+- [RoboCon](https://pretalx.com/robocon-2024/)
 
 </details>
 
 # 2023
 
-188 events so far:
+191 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
@@ -53,6 +54,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
 - [Chaos Communication Camp](https://pretalx.c3voc.de/chaos-communication-camp-2023/), main CfP
 - [Chaos Communication Camp](https://fahrplan.alpaka.space/camp-2023/), extra CfP
+- [Climate Arena](https://pretalx.com/climate-arena-2023/)
 - [Cloud, Compute & Container Conference](https://ts-road-user.services/cx4/)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-amsterdam-2023/)
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
@@ -199,6 +201,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Unlock Your Brain, Harden Your System](https://pretalx.com/uybhys23/)
 - [Verkehrswendecamp Wolfsburg](https://event.verkehrswendestadt.de/vwcamp2023/)
 - [VSK](https://event.bonn.digital/vsk23/)
+- [WalletUnCon](https://cfp.walletuncon.org/walletuncon-2023/)
+- [WikidataCon](https://pretalx.com/wikidatacon2023/)
 - [Wikimania](https://pretalx.com/wm2023/)
 - [Winter Podstock](https://fahrplan.podstock.de/winter-podstock-2023/)
 - [Winter university of Interhack](https://pretalx.lebib.org/universit-d-hiver-2022/)
