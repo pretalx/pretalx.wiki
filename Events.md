@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,152,175,191,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,204,3],},],},}
 )
 
 # 2024
@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-191 events so far:
+204 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
@@ -122,10 +122,12 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [JuliaCon](https://pretalx.com/juliacon2023/)
 - [JupyterCon](https://cfp.jupytercon.com/2023/)
 - [Kiwi PyCon XII](https://pretalx.com/kiwi-pycon-xii-2023/)
+- [KVM Forum](https://kvm-forum.qemu.org/2023/)
 - [La Bigre Rencontre](https://programme.bigre.coop/bigre-2023/)
 - [LabMan](https://present.labman.io/labman-2023/)
 - [LED](https://pretalx.com/led-23/)
 - [lernOS Convention](https://loscon23.cogneon.de/loscon23/)
+- [Libertäre Tage](https://talks.datenspuren.de/lita23/)
 - [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2023/)
 - [LinuxDays](https://pretalx.linuxdays.cz/linuxdays-2023/)
 - [MakerFaire Heilbronn](https://pretalx.cfhn.it/maker-faire-heilbronn-2023/)
@@ -133,6 +135,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Modern Work Day](https://talks.seibert-media.net/modern-work-day-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
+- [NLUUG najaarsconferentie](https://cfp.nluug.nl/nluug-najaarsconferentie-2023/)
 - [NordicFuzzCon](https://events.nordicfuzzcon.org/nfc-2022/)
 - [North Bay Python](https://pretalx.northbaypython.org/nbpy-2023/)
 - [NorthSec](https://cfp.nsec.io/2023/)
@@ -144,12 +147,17 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OpenEmbedded Workshop](https://pretalx.com/openembedded-workshop-2023/)
 - [OpenGeoHub Summer School](https://pretalx.earthmonitor.org/opengeohub-summer-school-2023/)
 - [Open Source Firmware Conference](https://talks.osfc.io/open-source-firmware-conference-2023/)
+- [O-Phase SoSe](https://schedule.ophase.oh14.de/sose-2023/)
+- [O-Phase WiSe](https://schedule.ophase.oh14.de/wise-2324/)
+- [OSCAL (Open Source Conference Albania)](https://cfp.openlabs.cc/oscal2023/)
+- [OSCAL - Volunteers](https://cfp.openlabs.cc/oscal2023-volunteers/)
 - [OSM Science](https://pretalx.com/sotm-eu-academic-track-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
 - [Paralelní Polis](https://cfp.paralelnipolis.cz/hcpp23/)
 - [Partner Infosession](https://talks.seibert-media.net/infosession-2023/)
 - [Pass the Salt](https://cfp.pass-the-salt.org/pts2023/)
+- [PC#2023](https://programm.pfingst.camp/pc2023/)
 - [PizzaDay Prague](https://cfp.paralelnipolis.cz/pd-23/)
 - [PNOC](https://prednasky.pnoc.cz/2023/)
 - [Podstock](https://fahrplan.podstock.de/podstock-2023/)
@@ -178,6 +186,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
 - [SciCAR](https://23.scicar.de/scicar23/)
+- [SciPy](https://cfp.scipy.org/2023/)
+- [SciPy Financial Aid](https://cfp.scipy.org/2023-finaid/)
 - [ScotiaCon](https://events.scotiacon.org.uk/2023/)
 - [Security BSides Last Vegas](https://pretalx.com/bsideslv23/)
 - [Security Fest](https://cfp.securityfest.com/2023/)
@@ -190,12 +200,15 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Spring Collaboration Week](https://pretalx.com/spring-offisite-2023/)
 - [SRE Conf Mx](https://convoca.dev/sreconfmx-2023/)
 - [State of the Map Africa](https://pretalx.com/sotm-africa-2023/)
+- [Swarm Summit](https://summit.ethswarm.org/swarm-summit-2023/)
 - [Swift Heroes](http://localhost/swift-heroes-2023-2022/)
+- [Tag der digitalen Freiheit](https://cfp.tuebix.org/tdf/)
 - [The Diana Initiative](https://pretalx.com/the-diana-initiative-2023/)
 - [The Future of Europe](https://pretalx.com/erasmusbarcamp/)
 - [the quest for trance](https://pretalx.com/the-quest-for-trance-2023/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams-2023/)
 - [Trans Tech Tent](https://pretalx.c3voc.de/trans-tech-tent-2023/)
+- [Tübix](https://cfp.tuebix.org/tuebix-2023/)
 - [Ungleichheit](https://pretalx.com/ungleichheit/)
 - [Unix Friends and Users Campus Kamp](https://pretalx.unfuck.eu/unfuck23/)
 - [Unlock Your Brain, Harden Your System](https://pretalx.com/uybhys23/)
@@ -220,7 +233,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 # 2022
 
 <details>
-<summary>175 events:</summary>
+<summary>180 events:</summary>
 
 - [Acrolotl Out Of Space](https://workshops.acrolotl.de/al22/)
 - [Acronia](https://workshops.acrolotl.de/acronia-2022/)
@@ -282,6 +295,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Europeana](https://pretalx.com/europeana-2022/)
 - [EuroPython](https://program.europython.eu/europython-2022/)
 - [EuroSciPy](https://pretalx.com/euroscipy-2022/)
+- [FIfFKon22](https://fahrplan.2022.fiffkon.de/fiffkon22/)
 - [Fire Shonks](https://pretalx.c3voc.de/fire-shonks-2022/)
 - [Forum für Freiraum: Gib uns mehr](https://forum.freiraeumen.jetzt/freiraumforum/)
 - [FOSDEM Virtual Infra Management DevRoom](https://cfp.cfgmgmtcamp.org/fosdem2022/)
@@ -323,6 +337,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2022/)
 - [Magnetic Stars](https://pretalx.com/mstars22/)
 - [Matomo Camp](https://schedule.matomocamp.org/matomocamp-2022/)
+- [Matrix Community Summit Conference](https://cfp.summit2022.matrixmeetup.de/matrix-summit-conference-2022/)
 - [MCH](https://conference.mch2022.org/mch2021-2020/)
 - [MoodleMoot](https://pretalx.ellak.gr/mootgr22/)
 - [Moving Target Digitalisation](https://pretalx.com/mtd2022/)
@@ -336,6 +351,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Open Education Global](https://pretalx.com/oeglobal2022/)
 - [Open Source Firmware Conference](https://talks.osfc.io/osfc2022/)
 - [Open Space at Seibert Media](https://talks.seibert-media.net/open-space-at-seibert-media--2022/)
+- [OSCAL (Open Source Conference Albania)](https://cfp.openlabs.cc/oscal2022/)
+- [OSCAL - Infobooths](https://cfp.openlabs.cc/o2i22/)
 - [OWASP Kyiv Winter](https://cfp.owaspukraine.org/okwinter2022/)
 - [OW2Con](https://pretalx.com/ow2con-2022/)
 - [Pacific Geospatial Conference](http://talks.osgeo.org/pacific-geospatial-conference-2022/)
@@ -376,6 +393,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [SharkFest](https://pretalx.packet-foo.com/sharkfest-22-us-2022/)
 - [SharkFest EU](https://pretalx.packet-foo.com/sharkfest-22-eu-2022/)
 - [State of the Map](https://pretalx.com/sotm2022/)
+- [Super Computing OpenPOWER ADG Workshop](https://cfp.openpower.foundation/sc22openpoweradgworkshop/)
 - [Tools for Agile Teams](https://talks.seibert-media.net/tools4agileteams2022/)
 - [ToorCamp](https://talks.toorcon.net/toorcamp-2020-2019/)
 - [The Tor Project's Hack Week](https://hackweek.onionize.space/hackweek/)
@@ -405,7 +423,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>152 events:</summary>
+<summary>153 events:</summary>
 
 - [Astronomical Data Analysis and Software Systems](https://pretalx.adass2021.ac.za/adass-xxxi-2021/)
 - [Barcamp Bonn](https://event.bonn.digital/barcamp-bonn-2021/schedule/)
@@ -464,6 +482,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Health Challenge Thailand](https://conf.starter-app.xyz/health-challenge-thailand-2021/)
 - [INFORMATIK](https://pretalx.com/informatik2021/)
 - [Installfest](https://pretalx.installfest.cz/installfest-2021/)
+- [3rd International Conference of the Society for Interdisciplinary Placebo Studies](https://abstracts.sips-conference.com/3rd-sips-conference-2021/)
 - [International Security Forum Bonn](https://pretalx.com/isfb2021/)
 - [Jahrestagung der Transferagentur für Großstädte](https://event.bonn.digital/tag21/schedule/#0)
 - [JDLL](https://pretalx.jdll.org/jdll2021/)
@@ -566,7 +585,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 <details>
 
-<summary>111 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
+<summary>112 events. Note that some of these events did not take place (global pandemics will do that), but did use pretalx for their CfP regardless.</summary>
 
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2020/)
 - [ADASS](https://pretalx.adass2020.es/adass2020/)
@@ -646,6 +665,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OpenEmbedded](https://pretalx.com/oe-workshop-2020/cfp)
 - [Open Science Fellows Program](https://pretalx.com/fellowsfreieswissen/)
 - [Open Source Firmware Conference](https://cfp.osfc.io/osfc2020/)
+- [OSCAL](https://cfp.openlabs.cc/oscal-2020/)
 - [OsmoDevCon](https://pretalx.sysmocom.de/osmodevcon2020/)
 - [OWASP Kyiv](https://cfp.owaspukraine.org/owaspkyivwinter2020/)
 - [OWASP Ukraine](https://cfp.owaspukraine.org/owaspukraine2020/schedule/)
