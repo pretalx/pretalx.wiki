@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,204,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,208,3],},],},}
 )
 
 # 2024
@@ -21,7 +21,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-204 events so far:
+208 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
@@ -50,6 +50,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Bsides TLV Villages](https://cfp.bsidestlv.com/bsidestlv-2023-villages/)
 - [BSides ZH](https://pretalx.com/bsides-zh-2023/)
 - [Camp++ 0x7e7](https://pretalx.hsbp.org/camppp7e7/)
+- [Capitole du Libre](https://cfp.capitoledulibre.org/cdl-2023/)
 - [CarolinaCon](https://cfp.carolinacon.org/carolinacon2023/)
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
 - [Chaos Communication Camp](https://pretalx.c3voc.de/chaos-communication-camp-2023/), main CfP
@@ -135,12 +136,14 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Modern Work Day](https://talks.seibert-media.net/modern-work-day-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
+- [NixCon](https://talks.nixcon.org/nixcon-2023/)
 - [NLUUG najaarsconferentie](https://cfp.nluug.nl/nluug-najaarsconferentie-2023/)
 - [NordicFuzzCon](https://events.nordicfuzzcon.org/nfc-2022/)
 - [North Bay Python](https://pretalx.northbaypython.org/nbpy-2023/)
 - [NorthSec](https://cfp.nsec.io/2023/)
 - [Notfunk-Ausbildungswochenende](https://talks.darc.de/notfunk-ausbildungswochenende-2023/)
 - [NR-Jahreskonferenz](https://nr23.netzwerkrecherche.org/nr23/)
+- [OpenAlt](https://talks.openalt.cz/openalt-2023/)
 - [OffensiveCon](https://cfp.offensivecon.org/offensivecon23/)
 - [Open Data Hub Day](https://pretalx.com/open-data-hub-day-2023/)
 - [Open Earth Monitor](https://pretalx.earthmonitor.org/gw2023/)
@@ -153,6 +156,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [OSCAL - Volunteers](https://cfp.openlabs.cc/oscal2023-volunteers/)
 - [OSM Science](https://pretalx.com/sotm-eu-academic-track-2023/)
 - [OW2Con](https://pretalx.com/ow2con-2023/)
+- [PackagingCon](https://cfp.packaging-con.org/2023/)
 - [PanSIG](https://cfp.pansig.org/pansig2023/)
 - [Paralelní Polis](https://cfp.paralelnipolis.cz/hcpp23/)
 - [Partner Infosession](https://talks.seibert-media.net/infosession-2023/)
