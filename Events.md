@@ -5,15 +5,17 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,208,3],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,212,5],},],},}
 )
 
 # 2024
 
 <details>
-<summary>3 event so far:</summary>
+<summary>5 event so far:</summary>
 
+- [AAA104](https://aaa104.swu.bg/aaa104-2023/)
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2024/)
+- [Charmed!](https://pretalx.com/charmed2024/)
 - [ICLaVE](https://pretalx.dioe.at/iclave12/)
 - [RoboCon](https://pretalx.com/robocon-2024/)
 
@@ -21,7 +23,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-208 events so far:
+212 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
@@ -68,6 +70,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DENOG Meetup 2023-02](https://pretalx.com/denog-meetup-2023-02/)
 - [DENOG MeetUp 2023-03](https://pretalx.com/denog-meetup-2023-03/)
 - [DENOG MeetUp 2023-04](https://pretalx.com/denog-meetup-2023-04/)
+- [DENOG MeetUp 2023-05](https://pretalx.com/denog-meetup-2023-05/)
 - [Dev Day 4 Women - Mayo 2023](https://convoca.dev/dev-day-4-women-mayo-2023/)
 - [DevDay at EOSS](https://summit.yoctoproject.org/devday-at-eoss-2023/)
 - [devopsdays Amsterdam](https://talx.devops.foundation/devopsdays-amsterdam-2023/)
@@ -95,6 +98,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
 - [FSCK](https://cfp.events.hacknang.de/fsck-2023/)
 - [FSFE Legal & Licensing Workshop](https://pretalx.com/llw2023/)
+- [Fusion ConTent](https://pretalx.c3voc.de/fusion23/)
 - [FW1 Konferenz](https://pretalx.fw1.fuhaw.net/fw1conf23/)
 - [fwd:cloudsec 2023](https://pretalx.com/fwd-cloudsec-2023/)
 - [Geodaysit](http://talks.osgeo.org/foss4g-it-2023/)
@@ -132,9 +136,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [LibreOffice Conference](https://events.documentfoundation.org/libreoffice-conference-2023/)
 - [LinuxDays](https://pretalx.linuxdays.cz/linuxdays-2023/)
 - [MakerFaire Heilbronn](https://pretalx.cfhn.it/maker-faire-heilbronn-2023/)
-- [MRMCD](https://talks.mrmcd.net/2023/)
+- [MatomoCamp](https://schedule.matomocamp.org/matomocamp-2023/)
 - [Modern Work Day](https://talks.seibert-media.net/modern-work-day-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
+- [MRMCD](https://talks.mrmcd.net/2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
 - [NixCon](https://talks.nixcon.org/nixcon-2023/)
 - [NLUUG najaarsconferentie](https://cfp.nluug.nl/nluug-najaarsconferentie-2023/)
@@ -189,6 +194,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Red Team Summit](https://cfp.redteamsummit.com/redteamsummit2023/)
 - [RoboCon Helsinki](https://cfp.robocon.io/robocon-2023/)
 - [RoboCon Online](https://cfp.robocon.io/robocon-2023-online/)
+- [Robot Framework Ecosystem Projects](https://pretalx.com/ecosystem-projects-2023/)
 - [SciCAR](https://23.scicar.de/scicar23/)
 - [SciPy](https://cfp.scipy.org/2023/)
 - [SciPy Financial Aid](https://cfp.scipy.org/2023-finaid/)
