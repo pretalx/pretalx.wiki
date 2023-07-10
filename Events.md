@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,212,5],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,218,5],},],},}
 )
 
 # 2024
@@ -23,15 +23,17 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-212 events so far:
+218 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
+- [ADASS](https://pretalx.com/adass2023/)
 - [Adopting Bitcoin](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/)
 - [All Systems Go!](https://cfp.all-systems-go.io/all-systems-go-2023/)
 - [ASEM Workshop](https://workshop.pnm.univie.ac.at/aw23/)
 - [AtlanticaConf](https://pretalx.com/atlanticaconf-2023/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
 - [BalCCon](https://cfp.balccon.org/balccon2k23/)
+- [Barcamp ökologische Nachhaltigkeit in der Kultur](https://pretalx.com/barcamp-kultur-koeln2023/)
 - [Berlin Buzzwords](https://program.berlinbuzzwords.de/berlin-buzzwords-2023/)
 - [BlackAlps](https://pretalx.com/blackalps-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
@@ -119,6 +121,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [International Conference of the Society for Interdisciplinary Placebo Studies](https://pretalx.sips.dev.propeller.de/4th-sips-conference/)
 - [International Symposium on Advances in Technology Education](https://conference2023.isate.org/2023/)
 - [IP Awards](https://pretalx.evolutio.pt/iberian-property-awards-2023/)
+- [ITSM Openspace](https://talks.seibert-media.net/itsm-openspace-2023/)
 - [IWD Raipur](https://cfp.gdgraipur.in/iwd-raipur-2023/)
 - [Jahrestagung der GfM](https://pretalx.com/jahrestagung-der-gfm-2023/)
 - [JALTCALL](https://cfp.jaltcall.org/jaltcall-2023/)
@@ -142,6 +145,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [MRMCD](https://talks.mrmcd.net/2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
 - [NixCon](https://talks.nixcon.org/nixcon-2023/)
+- [NLNOG Day](https://pretalx.com/nlnog-day-2023/)
 - [NLUUG najaarsconferentie](https://cfp.nluug.nl/nluug-najaarsconferentie-2023/)
 - [NordicFuzzCon](https://events.nordicfuzzcon.org/nfc-2022/)
 - [North Bay Python](https://pretalx.northbaypython.org/nbpy-2023/)
@@ -170,6 +174,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PizzaDay Prague](https://cfp.paralelnipolis.cz/pd-23/)
 - [PNOC](https://prednasky.pnoc.cz/2023/)
 - [Podstock](https://fahrplan.podstock.de/podstock-2023/)
+- [Power of Lightning Summit](https://pretalx.com/power-of-lightning-summit-2023/)
 - [Prague DeFi Summit](https://cfp.paralelnipolis.cz/defi-prague-2023/)
 - [Prémio Jovens Arquitectos](https://pretalx.evolutio.pt/premio-jovens-arquitectos-2023/)
 - [Protocol Berg](https://speak.protocol.berlin/protocol-berg/)
@@ -234,6 +239,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Women in Tech Night](https://talks.seibert-media.net/women-in-tech-night-23/)
 - [World Usability Congress](https://pretalx.com/world-usability-congress-2023/)
 - [Write the Docs Atlantic](https://pretalx.com/wtd-atlantic-2023/)
+- [Write the Docs Australia](https://pretalx.com/wtd-australia-2023/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2023/)
 - [10x – ScaleUp Your Business](https://talks.seibert-media.net/10x/)
 
