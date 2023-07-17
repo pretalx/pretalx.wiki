@@ -5,17 +5,18 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,218,5],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,220,6],},],},}
 )
 
 # 2024
 
 <details>
-<summary>5 event so far:</summary>
+<summary>6 event so far:</summary>
 
 - [AAA104](https://aaa104.swu.bg/aaa104-2023/)
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2024/)
 - [Charmed!](https://pretalx.com/charmed2024/)
+- [HCS Conference](https://pretalx.com/hcs-conference-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave12/)
 - [RoboCon](https://pretalx.com/robocon-2024/)
 
@@ -23,7 +24,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-218 events so far:
+220 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -38,8 +39,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BlackAlps](https://pretalx.com/blackalps-2023/)
 - [BOB](https://pretalx.com/bob-2023/)
 - [Bread and Net](https://pretalx.com/bread-net-2023/)
+- [Brückenschlag](https://pretalx.com/brueckenschlag/)
 - [BSides Augusta](https://pretalx.com/bsidesaugusta2023/)
 - [BSides Canberra](https://cfp.bsidescbr.com.au/bsides-canberra-2023/)
+- [BSides Cape Town](https://pretalx.com/bsides-cape-town-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [BSides KC](https://pretalx.com/bsideskc2023/)
