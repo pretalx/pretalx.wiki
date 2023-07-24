@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,220,6],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,225,6],},],},}
 )
 
 # 2024
@@ -24,7 +24,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-220 events so far:
+225 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -62,6 +62,8 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Charmed!](https://pretalx.charmedhypno.org/2023/)
 - [Chaos Communication Camp](https://pretalx.c3voc.de/chaos-communication-camp-2023/), main CfP
 - [Chaos Communication Camp](https://fahrplan.alpaka.space/camp-2023/), extra CfP
+- [Chaos Communication Camp Haecksen-Workshops](https://pretalx.c3voc.de/camp2023-haecksen/)
+- [China in the World](https://summit.citw.io/2023/)
 - [Climate Arena](https://pretalx.com/climate-arena-2023/)
 - [Cloud, Compute & Container Conference](https://ts-road-user.services/cx4/)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-amsterdam-2023/)
@@ -71,6 +73,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Data Day Mexico](https://convoca.dev/datadaymx-2023/)
 - [Datenspuren](https://talks.datenspuren.de/ds23/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
+- [DENOG15](https://pretalx.com/denog15/)
 - [DENOG MeetUp 2023-01](https://pretalx.com/denog-meetup-2023-01/)
 - [DENOG Meetup 2023-02](https://pretalx.com/denog-meetup-2023-02/)
 - [DENOG MeetUp 2023-03](https://pretalx.com/denog-meetup-2023-03/)
@@ -94,6 +97,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [EuropeanaTech](https://pretalx.com/europeanatech-2023/)
 - [EuroPython](https://program.europython.eu/europython-2023/)
 - [EuroSciPy](https://pretalx.com/euroscipy-2023/)
+- [Festival La Tenaille](https://pretalx.lebib.org/latenaille2023/)
 - [FOSS Backstage](https://program.foss-backstage.de/fossback23/)
 - [FOSS Security Campus](https://program.foss-security-campus.de/fossec23/)
 - [FOSS4G NA](http://talks.osgeo.org/foss4g-na-2023/)
@@ -145,6 +149,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [MatomoCamp](https://schedule.matomocamp.org/matomocamp-2023/)
 - [Modern Work Day](https://talks.seibert-media.net/modern-work-day-2023/)
 - [MozFest](https://pretalx.com/mozilla-festival-2023/)
+- [MozFest House: Kenya](https://pretalx.com/mozfest-house-kenya-2023/)
 - [MRMCD](https://talks.mrmcd.net/2023/)
 - [Nashville Energy & Mining Summit](https://pretalx.com/mining23/)
 - [NixCon](https://talks.nixcon.org/nixcon-2023/)
