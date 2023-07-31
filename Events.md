@@ -5,16 +5,17 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,225,6],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,228,7],},],},}
 )
 
 # 2024
 
 <details>
-<summary>6 event so far:</summary>
+<summary>7 event so far:</summary>
 
 - [AAA104](https://aaa104.swu.bg/aaa104-2023/)
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2024/)
+- [Adopting Bitcoin Cape Town](https://pretalx.com/adopting-bitcoin-cape-town-2024/)
 - [Charmed!](https://pretalx.com/charmed2024/)
 - [HCS Conference](https://pretalx.com/hcs-conference-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave12/)
@@ -24,7 +25,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-225 events so far:
+228 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -32,6 +33,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [All Systems Go!](https://cfp.all-systems-go.io/all-systems-go-2023/)
 - [ASEM Workshop](https://workshop.pnm.univie.ac.at/aw23/)
 - [AtlanticaConf](https://pretalx.com/atlanticaconf-2023/)
+- [Audio-only Barcamp](https://pretalx.com/audiobc23/)
 - [Augsburger Linux-Infotag](https://pretalx.luga.de/lit-2023/)
 - [BalCCon](https://cfp.balccon.org/balccon2k23/)
 - [Barcamp ökologische Nachhaltigkeit in der Kultur](https://pretalx.com/barcamp-kultur-koeln2023/)
@@ -215,6 +217,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Security BSides Last Vegas](https://pretalx.com/bsideslv23/)
 - [Security Fest](https://cfp.securityfest.com/2023/)
 - [SG Virtual](https://convoca.dev/sgvirtual2023/)
+- [SG Virtual 2023H2 (observability, ci/cd & finops/greenops)](https://convoca.dev/sgvirtual-2023h2/)
 - [SharkFest Asia](https://pretalx.packet-foo.com/sf23/)
 - [SharkFest Europe](https://pretalx.packet-foo.com/sharkfest-23-europe-2023/)
 - [SharkFest US](https://pretalx.packet-foo.com/sf23us/)
@@ -223,6 +226,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Spring Collaboration Week](https://pretalx.com/spring-offisite-2023/)
 - [SRE Conf Mx](https://convoca.dev/sreconfmx-2023/)
 - [State of the Map Africa](https://pretalx.com/sotm-africa-2023/)
+- [State of the Map Europe](https://pretalx.com/state-of-the-map-europe-2023/)
 - [Swarm Summit](https://summit.ethswarm.org/swarm-summit-2023/)
 - [Swift Heroes](http://localhost/swift-heroes-2023-2022/)
 - [Tag der digitalen Freiheit](https://cfp.tuebix.org/tdf/)
