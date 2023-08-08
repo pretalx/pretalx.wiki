@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,228,7],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,235,7],},],},}
 )
 
 # 2024
@@ -25,7 +25,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-228 events so far:
+235 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -42,6 +42,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BOB](https://pretalx.com/bob-2023/)
 - [Bread and Net](https://pretalx.com/bread-net-2023/)
 - [Brückenschlag](https://pretalx.com/brueckenschlag/)
+- [BSides Atlanta](https://pretalx.com/bsidesatl-2023/)
 - [BSides Augusta](https://pretalx.com/bsidesaugusta2023/)
 - [BSides Canberra](https://cfp.bsidescbr.com.au/bsides-canberra-2023/)
 - [BSides Cape Town](https://pretalx.com/bsides-cape-town-2023/)
@@ -72,6 +73,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
 - [COSCUP](https://pretalx.coscup.org/coscup-2023/)
+- [CrystalConf](https://pretalx.com/crystalconf-2023/)
 - [Data Day Mexico](https://convoca.dev/datadaymx-2023/)
 - [Datenspuren](https://talks.datenspuren.de/ds23/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
@@ -93,6 +95,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [DjangoCon Europe](https://pretalx.com/djangocon-europe-2023/)
 - [DjangoCon US](https://pretalx.com/djangocon-us-2023/)
 - [EnzymeCon](https://pretalx.enzyme.csail.mit.edu/enzymecon-2023/)
+- [ETH Chicago](https://pretalx.com/ethchi-2023/)
 - [ETH Prague](https://cfp.paralelnipolis.cz/ethprague-2023/)
 - [ETH Zuri.ch](https://cfp.paralelnipolis.cz/ethereumzurich2023/)
 - [EuroGEO Bolzano](https://pretalx.earthmonitor.org/eurogeo-2023-bolzano/)
@@ -106,6 +109,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS4G Asia/Seoul](http://talks.osgeo.org/foss4g-asia-2023/)
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
+- [FOSForums](https://cfp.fosforums.org/fosforums2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
 - [FSCK](https://cfp.events.hacknang.de/fsck-2023/)
 - [FSFE Legal & Licensing Workshop](https://pretalx.com/llw2023/)
@@ -200,6 +204,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyCon Portugal](https://pretalx.evolutio.pt/pycon-pt-2023/)
 - [PyCon UK](https://pretalx.com/pyconuk-2023/)
 - [PyCon US](https://pretalx.com/pyconus2023/)
+- [PyLadiesCon](https://pretalx.com/pyladiescon-2023/)
 - [PyTexas](https://pretalx.com/pytexas-2023/)
 - [Python Brasil](https://pretalx.com/python-brasil-2023/)
 - [Python Nordeste](https://pretalx.com/python-nordeste-2023/)
@@ -234,6 +239,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [The Future of Europe](https://pretalx.com/erasmusbarcamp/)
 - [the quest for trance](https://pretalx.com/the-quest-for-trance-2023/)
 - [Tools4AgileTeams](https://talks.seibert-media.net/tools4agileteams-2023/)
+- [Tracing Summit](https://cfp.tracingsummit.org/ts2023/)
 - [Trans Tech Tent](https://pretalx.c3voc.de/trans-tech-tent-2023/)
 - [Tübix](https://cfp.tuebix.org/tuebix-2023/)
 - [Ungleichheit](https://pretalx.com/ungleichheit/)
