@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,235,7],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,242,7],},],},}
 )
 
 # 2024
@@ -25,7 +25,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-235 events so far:
+242 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -44,11 +44,13 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Brückenschlag](https://pretalx.com/brueckenschlag/)
 - [BSides Atlanta](https://pretalx.com/bsidesatl-2023/)
 - [BSides Augusta](https://pretalx.com/bsidesaugusta2023/)
+- [BSides Birmingham](https://pretalx.com/bsides-birmingham-2023/)
 - [BSides Canberra](https://cfp.bsidescbr.com.au/bsides-canberra-2023/)
 - [BSides Cape Town](https://pretalx.com/bsides-cape-town-2023/)
 - [BSides Charm](https://pretalx.com/bsidescharm-2023/)
 - [BSides Cymru](https://pretalx.com/bsides-cymru-2023-2022/)
 - [BSides KC](https://pretalx.com/bsideskc2023/)
+- [Bsides London](https://pretalx.com/bsides-london-2023/)
 - [BSides Montreal](https://pretalx.com/bsides-montreal-2023/)
 - [BSides Munich 2023](https://pretalx.com/bsidesmunich2023/)
 - [BSides PGH](https://pretalx.com/bsidespgh-2023/)
@@ -58,6 +60,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides Tallinn](https://pretalx.com/bsides-tallinn-2023/)
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2023/)
 - [Bsides TLV Villages](https://cfp.bsidestlv.com/bsidestlv-2023-villages/)
+- [BSides Toronto](https://pretalx.com/bsides-toronto-2023/)
 - [BSides ZH](https://pretalx.com/bsides-zh-2023/)
 - [Camp++ 0x7e7](https://pretalx.hsbp.org/camppp7e7/)
 - [Capitole du Libre](https://cfp.capitoledulibre.org/cdl-2023/)
@@ -73,8 +76,10 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
 - [COSCUP](https://pretalx.coscup.org/coscup-2023/)
+- [COSCUP x CHINA COSCon](https://pretalx.coscup.org/coscup-2023-china-coscon/)
 - [CrystalConf](https://pretalx.com/crystalconf-2023/)
 - [Data Day Mexico](https://convoca.dev/datadaymx-2023/)
+- [Data Day Monterrey](https://convoca.dev/data-day-monterrey-2023/)
 - [Datenspuren](https://talks.datenspuren.de/ds23/)
 - [DeFi Summit Prague](https://cfp.paralelnipolis.cz/defi-prague-2022/)
 - [DENOG15](https://pretalx.com/denog15/)
@@ -91,6 +96,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [devopsdays Global Organizers Summit](https://talx.devops.foundation/organizers-summit-2023/)
 - [devopsdays Prague](https://talx.devops.foundation/devopsdays-prague-2023/)
 - [Digitale Lehre und Lehrkräftebildung in M-V](https://pretalx.com/digil2mv/)
+- [DINAcon](https://pretalx.com/dinacon-2023/)
 - [Diversity braucht Digitalisierung](https://pretalx.com/diversity-und-digitalisierung/)
 - [DjangoCon Europe](https://pretalx.com/djangocon-europe-2023/)
 - [DjangoCon US](https://pretalx.com/djangocon-us-2023/)
@@ -243,6 +249,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Trans Tech Tent](https://pretalx.c3voc.de/trans-tech-tent-2023/)
 - [Tübix](https://cfp.tuebix.org/tuebix-2023/)
 - [Ungleichheit](https://pretalx.com/ungleichheit/)
+- [Universités d'automne interhack @lalabomedia](https://pretalx.lebib.org/universit-s-d-automne-interhack-lalabomedia-2023/)
 - [Unix Friends and Users Campus Kamp](https://pretalx.unfuck.eu/unfuck23/)
 - [Unlock Your Brain, Harden Your System](https://pretalx.com/uybhys23/)
 - [Verkehrswendecamp Wolfsburg](https://event.verkehrswendestadt.de/vwcamp2023/)
