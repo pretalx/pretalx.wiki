@@ -5,7 +5,7 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,242,7],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,245,7],},],},}
 )
 
 # 2024
@@ -25,7 +25,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 
 # 2023
 
-242 events so far:
+245 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -125,6 +125,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Geodaysit](http://talks.osgeo.org/foss4g-it-2023/)
 - [GeoPython](https://submit.geopython.net/geopython-2023/)
 - [GestaltWas! Camp](https://pretalx.com/gestaltwascamp23/)
+- [Global Bitcoin Summit](https://pretalx.com/gbs/)
 - [Grazer Linuxtage](https://pretalx.linuxtage.at/glt23/)
 - [GPN Lounge](https://cfp.gulas.ch/gpn21-lounge/)
 - [Gulaschprogrammiernacht](https://cfp.gulas.ch/gpn21/)
@@ -214,6 +215,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [PyTexas](https://pretalx.com/pytexas-2023/)
 - [Python Brasil](https://pretalx.com/python-brasil-2023/)
 - [Python Nordeste](https://pretalx.com/python-nordeste-2023/)
+- [Qubes OS summit](https://cfp.3mdeb.com/qubes-os-summit-2023/)
 - [Qt Desktop Days](https://pretalx.com/qt-desktop-days-2023/)
 - [React Native Heroes](https://cfp.synesthesia.it/react-native-heroes/)
 - [ReCon](https://cfp.recon.cx/2023/)
@@ -266,6 +268,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Write the Docs Atlantic](https://pretalx.com/wtd-atlantic-2023/)
 - [Write the Docs Australia](https://pretalx.com/wtd-australia-2023/)
 - [WriteTheDocs Portland](https://pretalx.com/wtd-portland-2023/)
+- [Yocto Project Summit](https://pretalx.com/yocto-project-summit-2023-11/)
 - [10x – ScaleUp Your Business](https://talks.seibert-media.net/10x/)
 
 
