@@ -5,27 +5,30 @@ You'll notice that some of the older events aren't available online anymore.
 Those are usually self-hosted pretalx instances.
 Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,245,7],},],},}
+![](https://quickchart.io/chart?c={type:%27bar%27,options:{plugins:{datalabels:{},},legend:{display:false}},data:{labels:[%272017%27,%272018%27,%272019%27,%272020%27,%272021%27,%272022%27,%272023%27,%272024%27],datasets:[{label:%27%27,backgroundColor:%27rgba(58,165,124,0.5)%27,borderColor:%27rgba(58,165,124,1)%27,borderWidth:1,data:[2,23,78,112,153,180,247,10],},],},}
 )
 
 # 2024
 
 <details>
-<summary>7 event so far:</summary>
+<summary>10 event so far:</summary>
 
 - [AAA104](https://aaa104.swu.bg/aaa104-2023/)
 - [ACSPRI Social Science Methodology Conference](https://conferences.acspri.org.au/2024/)
 - [Adopting Bitcoin Cape Town](https://pretalx.com/adopting-bitcoin-cape-town-2024/)
 - [Charmed!](https://pretalx.com/charmed2024/)
+- [dikule24](https://pretalx.com/dikule24/)
+- [Fri3d Camp](https://pretalx.fri3d.be/fri3dcamp2024/)
 - [HCS Conference](https://pretalx.com/hcs-conference-2022/)
 - [ICLaVE](https://pretalx.dioe.at/iclave12/)
+- [kontakt – Das Kulturfestival](https://cfp.kntkt.de/kontakt-2024/)
 - [RoboCon](https://pretalx.com/robocon-2024/)
 
 </details>
 
 # 2023
 
-245 events so far:
+247 events so far:
 
 - [ACRONIA](https://workshops.acronia.de/acronia-2023/)
 - [ADASS](https://pretalx.com/adass2023/)
@@ -61,6 +64,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [BSides TLV](https://cfp.bsidestlv.com/bsidestlv-2023/)
 - [Bsides TLV Villages](https://cfp.bsidestlv.com/bsidestlv-2023-villages/)
 - [BSides Toronto](https://pretalx.com/bsides-toronto-2023/)
+- [BSides Vienna](https://cfp.bsidesvienna.at/bsidesvienna-0x7e7/)
 - [BSides ZH](https://pretalx.com/bsides-zh-2023/)
 - [Camp++ 0x7e7](https://pretalx.hsbp.org/camppp7e7/)
 - [Capitole du Libre](https://cfp.capitoledulibre.org/cdl-2023/)
@@ -73,6 +77,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [Climate Arena](https://pretalx.com/climate-arena-2023/)
 - [Cloud, Compute & Container Conference](https://ts-road-user.services/cx4/)
 - [Cloud Native Rejekts EU](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-eu-amsterdam-2023/)
+- [Cloud Native Rejekts NA (Chicago)](https://cfp.cloud-native.rejekts.io/cloud-native-rejekts-na-chicago-2023/)
 - [Config Management Camp Ghent](https://cfp.cfgmgmtcamp.org/2023/)
 - [ConFuzzled](https://events.confuzzled.org.uk/cfz23/)
 - [COSCUP](https://pretalx.coscup.org/coscup-2023/)
