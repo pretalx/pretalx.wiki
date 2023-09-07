@@ -120,6 +120,7 @@ Let me use the chance to point meaningfully at the hosting service at pretalx.co
 - [FOSS4G Asia/Seoul](http://talks.osgeo.org/foss4g-asia-2023/)
 - [FOSS4G SOTM Oceania](http://talks.osgeo.org/foss4g-sotm-oceania-2023/)
 - [FOSS4G](http://talks.osgeo.org/foss4g-2023/)
+- [FOSSCOMM 2023](https://pretalx.fosscomm.gr/fosscomm-2023/)
 - [FOSForums](https://cfp.fosforums.org/fosforums2023/)
 - [FOSSGIS](https://pretalx.com/fossgis2023/)
 - [FSCK](https://cfp.events.hacknang.de/fsck-2023/)
