@@ -2,7 +2,7 @@ While the majority of pretalx events uses our hosted instance at pretalx.com, th
 
 You'll notice that many of these instances aren't available anymore. Let me use the chance to point meaningfully at the hosting service at pretalx.com which takes care of annoying things like "You ran an event five years ago and its website is broken now, could you please fix it".
 
-Counting all current and past servers, we know of **184** self-hosted pretalx instances:
+Counting all current and past servers, we know of **185** self-hosted pretalx instances:
 
 - 01x.cfp.zeronights.ru
 - 2018.djangocontent.eu
@@ -16,6 +16,7 @@ Counting all current and past servers, we know of **184** self-hosted pretalx in
 - cfp.all-systems-go.io
 - cfp.balccon.org
 - cfp.blueteamvillage.org
+- cfp.bsideslisbon.org
 - cfp.bsidessatx.com
 - cfp.bsidestlv.com
 - cfp.capitoledulibre.org
