@@ -162,6 +162,7 @@ Counting all current and past servers, we know of **185** self-hosted pretalx in
 - scheduler.hope.net
 - speak.devcon.org
 - speak.ticketh.xyz
+- speakers.southeastlinuxfest.org
 - stage.artesmobiles.art
 - steelix.vm.cesnet.cz
 - submissions.energyandcities.org
