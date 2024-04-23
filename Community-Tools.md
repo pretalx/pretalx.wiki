@@ -1,0 +1,59 @@
+The pretalx community has been developing a lot of tools and scripts to go with pretalx that aren't exactly [Plugins](github.com/pretalx/pretalx/wiki/plugins) – this page is a place to collect ALL the cool and useful things. Feel invited to add your tools, scripts, hacks, etc!
+
+## Schedule
+
+- [devcon-pretalx](https://github.com/patzal/devcon-pretalx) is a custom schedule renderer for pretalx (running [here](https://patzal.github.io/devcon-pretalx/)) 
+- [durchsage](https://github.com/chaoswest-tv/durchsage) pushes MQTT events when a talk starts, based on the pretalx API.
+- [fossgis-pretalx-pc-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pc_renderer) renders LaTeX templates for proposals, with a mode for A6 sized cards (including review comments), and full-on A4 abstracts.
+- [fossgis-schedule-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/schedule_renderer) is a good example for a custom schedule renderer.
+- [pretalx-api-import](https://github.com/djangocon/pretalx-api-import) converts pretalx sessions to Jekyll frontmatter.
+- [pretalx-wikimania-bridge](https://github.com/robertsky/pretalx-wikimania-bridge) pushes schedule updates to a wiki.
+- [pretalx-workshop-printer](https://acronia.de/workshop-printer/) provides a printing interface for pretalx sessions – you can filter by day and track, and then also manually exclude proposals (for easier re-prints). Proposals will be printed in even-sized cards including proposal images.
+- [pretalx2HaecksenEvent](https://github.com/Kaisa-Marysia/pretalx2HaecksenEvent) uses `jq` to transform pretalx schedule data to a new format.
+- [rigs](https://github.com/FlawCon/rigs) converts pretalx schedules to [Cooper/Ministraitor](https://twitter.com/Ministraitor)'s recording rigs compatible data.
+- [scheduled-plugin-pretalx-broadcast-tools](https://github.com/Kunsi/scheduled-plugin-pretalx-broadcast-tools) provides a display of pretalx sessions for [InfoBeamer](https://info-beamer.com).
+- [voctosched](https://github.com/voc/voctosched) converts various other schedule formats to pretalx-compatible XML; useful for imports.
+
+
+## Speakers
+- [fossgis-pretalx-json-to-csv](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_json_to_csv) converts pretalx schedule JSON exports to a CSV suitable for mass-emails to speakers (from when pretalx didn't have a CSV export)
+- [fossgis-pretalx-pretix-comparison](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pretix_comparison) compares tickets sold with speakers, to figure out if all speakers have a ticket.
+
+## Proposals and reviews
+
+- [fossgis-review-analysis](https://github.com/fossgis/pretalx-scripts/tree/master/review_analysis) analysis reviews and plots lots of diagrams.
+- [pretalx-notifier](https://github.com/alexrashed/pretalx-notifier) sends notifications to PushOver when it finds new proposals.
+- [toldwords](https://github.com/toomore/toldwords) uses ChatGPT to add keywords/tags to pretalx proposals.
+
+## API clients
+
+- [pytanis](https://github.com/FlorianWilhelm/pytanis) is a Python API client for the pretalx REST API, including Google Sheets integration (we all know how conferences are run …), HelpDesk integration, reviewer assignments, and talk selection and scheduling helpers.
+- [Pretalx.jl](https://github.com/oxinabox/Pretalx.jl) is a Julia API client for the pretalx REST API.
+- [pypretalx](https://github.com/CIRCL/pypretalx) is another Python API client.
+- [pyPretalxAPI](https://github.com/Mezgrman/pyPretalxAPI) is another Python API client.
+- [pretalx-wrapper-api](https://github.com/MridulS/pretalx-wrapper-api) is another Python API client.
+
+
+## Videos
+
+- [down-frab-videos](https://github.com/mfherbst/down-frab-videos) is a pretalx-compatible script to download session recordings.
+
+## Apps
+
+These apps are compatible with pretalx's schedule export format, so they can display any schedule that pretalx builds:
+
+- [EventFahrplan](https://eventfahrplan.eu/), an open source Android app for event schedules. Offline first, landscape grid support, favourites and alarms, automatic updates, voting/commenting, and integrations with other sites like media.ccc.de. The developer [offers](https://eventfahrplan.eu/contact/) customized event apps, in case you want a separate PlayStore app with your event design or special features!
+- [Giggity](https://play.google.com/store/apps/details?id=net.gaast.giggity&hl=en), an open source Android app for event schedules, supporting lots of formats (not just pretalx's frab compatible export). Add your event to the sidebar via a simple PR (though users can always import a schedule URL regardless). Offline first, different display modes, reminders (including overlap warnings), powerful filter modes, and share your selected talks with friends.
+
+## Deployment
+
+- [ansible-pretalx](https://github.com/pretalx/ansible-pretalx) is an ansible playbook for Arch Linux and Debian.
+- [nixcon-vps](https://github.com/nixcon/nixcon-vps) is the Nix configuration for pretalx for NixCon.
+- [pretalx-docker](https://github.com/pretalx/pretalx-docker) is a community-maintained Docker (and docker-compose) setup. You can find other Docker setups [here](https://github.com/td00/pretalx-docker), [here](https://github.com/dockhippie/pretalx) and [here](https://github.com/owncloud-ops/pretalx).
+- [pretalx-openshift](https://github.com/mscherer/pretalx-openshift) provides pretalx configuration for deployment with OpenShift.
+- [pretalx-ynh](https://github.com/Azzaare/pretalx_ynh) is a pretalx template for YunoHost.
+
+## Other
+
+- These [Python scripts by FOSDEM](https://github.com/FOSDEM/pretalx-integration/tree/master/scripts) are a good entry-point if you want to learn how to use pretalx's Python shell.
+- [Here](https://github.com/s-light/pretalx_hacks/tree/master) is a collection of Greasemonkey scripts to make adjustments (mostly stylesheet changes) to the pretalx schedule editor.
