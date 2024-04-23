@@ -5,20 +5,34 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-media-ccc-de](https://github.com/pretalx/pretalx-media-ccc-de) embeds videos from media.ccc.de in talk pages. Uses the media.ccc.de API for a smooth workflow.
 - [pretalx-vimeo](https://github.com/pretalx/pretalx-vimeo) embeds videos from vimeo.
 - [pretalx-youtube](https://github.com/pretalx/pretalx-youtube) embeds videos from youtube.
+- [pretalx-matomotocamp](https://github.com/MatomoCamp/pretalx-matomocamp/) adds custom videos for MatoMotoCamp, and also tracking.
 
 ## Notifications
 
 - [pretalx-slack](https://github.com/rixx/pretalx-slack) sends notification on submission changes to slack
 - [pretalx-mattermost](https://github.com/toshywoshy/pretalx-mattermost) sends notification on submission changes to mattermost
+- [pretalx-webhook-plugin](https://github.com/efdevcon/pretalx-webhook-plugin) doesn't quite add notifications – instead it sends webhooks.
+
+## Schedule and proposals
+
+- [pretalx-broadcast-tools](https://github.com/Kunsi/pretalx-plugin-broadcast-tools): adds a configurable widget that shows the currently running talks
+- [pretalx-downstream](https://github.com/pretalx/pretalx-downstream) allows you to periodically re-import another event's `schedule.xml` to see what the event (and its history/changelog) would look like in pretalx.
+- [pretalx-halfnarp](https://github.com/seibert-media/pretalx-halfnarp) adds attendee voting to pretalx, in order to let you schedule talks by popularity.
+- [pretalx-public-voting](https://github.com/pretalx/pretalx-public-voting) adds open voting on submitted sessions.
+- [pretalx-view-as-raw-table](https://github.com/s-light/pretalx-view_as_raw_table) adds a very plain proposal table to pretalx, for easier exporting/copy-and-paste.
 
 ## Exporters
 
+- [pretalx-badge](https://github.com/SqyD/pretalx-badge) exports the schedule in a specific JSON format targeted at display on electronic badges.
+- [pretalx-swarm](https://github.com/cmdctrlesc/swarm-pretalx-plugin) exports and pushes schedule data to a custom GitHub repository.
 
 ## Others
 
-- [pretalx-downstream](https://github.com/pretalx/pretalx-downstream) allows you to periodically re-import another event's `schedule.xml` to see what the event (and its history/changelog) would look like in pretalx.
+- [devroom-settings](https://github.com/FOSDEM/pretalx-integration/tree/master/devroom-settings) are a custom plugin for FOSDEM that adds extra per-track and per-room settings, as well as a custom feedback module.
+- [pretalx-auditlog](https://github.com/FOSDEM/pretalx-integration/tree/master/pretalx_auditlog) logs changes to the database (PostgreSQL only) using triggers.
 - [prtx-faq](https://github.com/pretalx/prtx-faq) allows you to write and publish searchable and categorised FAQ for your event. Also usable with pretix.
-- [pretalx-broadcast-tools](https://github.com/Kunsi/pretalx-plugin-broadcast-tools): adds a configurable widget that shows the currently running talks
+- [pretalx-hitlax](https://github.com/l0rn/pretalx-hitlax/) adds speaker travel and expense management to pretalx.
+- [pretalx-iff-dif](https://github.com/orlando/pretalx-iff-dif) adds custom support for funding data from the Diversity and Inclusion Fund.
+- [pretalx-oicd-auth](https://github.com/snakedev24/pretalx-oidc-plugin) adds OICD authentication to pretalx.
 - [pretalx-pages](https://github.com/pretalx/pretalx-pages) adds static pages to your pretalx event.
 - [pretalx-proposal-redirects](https://github.com/rixx/pretalx-proposal-redirects) adds redirects from `/shortcode` to the matching proposal page.
-- [pretalx-public-voting](https://github.com/pretalx/pretalx-public-voting) adds open voting on submitted sessions.
