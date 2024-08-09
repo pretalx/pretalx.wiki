@@ -50,6 +50,7 @@ These apps are compatible with pretalx's schedule export format, so they can dis
 - [ansible-pretalx](https://github.com/pretalx/ansible-pretalx) is an ansible playbook for Arch Linux and Debian.
 - [nixcon-vps](https://github.com/nixcon/nixcon-vps) is the Nix configuration for pretalx for NixCon.
 - [pretalx-docker](https://github.com/pretalx/pretalx-docker) is a community-maintained Docker (and docker-compose) setup. You can find other Docker setups [here](https://github.com/td00/pretalx-docker), [here](https://github.com/dockhippie/pretalx) and [here](https://github.com/owncloud-ops/pretalx).
+- [pretalx NixOS module](https://search.nixos.org/options?query=services.pretalx)
 - [pretalx-openshift](https://github.com/mscherer/pretalx-openshift) provides pretalx configuration for deployment with OpenShift.
 - [pretalx-ynh](https://github.com/Azzaare/pretalx_ynh) is a pretalx template for YunoHost.
 
