@@ -36,6 +36,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 
 ## Videos
 
+- [PyTube](https://pioneershub.github.io/pytube/) is a tool to manage an event's recordings using pretalx data. It releases the recordings on YouTube, creates descriptions and social media posts using pretalx data and NLP, and can also integrate with Google Sheets for exports and Helpdesk for emails. 
 - [down-frab-videos](https://github.com/mfherbst/down-frab-videos) is a pretalx-compatible script to download session recordings.
 
 ## Apps
