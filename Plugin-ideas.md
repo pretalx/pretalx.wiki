@@ -9,6 +9,7 @@ This page documents ideas people had for good pretalx plugins – feel free to t
 - [Query builder to send emails to a very specific circle of people](https://github.com/pretalx/pretalx/issues/669)
 - [Print speaker badges](https://github.com/pretalx/pretalx/issues/206)
 - [Manage speaker budgets](https://github.com/pretalx/pretalx/issues/910)
+- Add an `about:config` style interface for event settings
 
 ## Social media
 
