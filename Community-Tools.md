@@ -2,6 +2,8 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 
 ## Schedule
 
+- [ConfClerk](https://github.com/edulix/confclerk) is a Qt-based schedule viewer with support for the frab compatible xml export, targeting any system using Qt, but particularly mobile devices like Nokia N810 and N900
+- [Confy](https://confy.kirgroup.net/) is a modern Linux desktop schedule viewer with support for the frab compatible xml export
 - [devcon-pretalx](https://github.com/patzal/devcon-pretalx) is a custom schedule renderer for pretalx (running [here](https://patzal.github.io/devcon-pretalx/)) 
 - [durchsage](https://github.com/chaoswest-tv/durchsage) pushes MQTT events when a talk starts, based on the pretalx API.
 - [fossgis-pretalx-pc-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pc_renderer) renders LaTeX templates for proposals, with a mode for A6 sized cards (including review comments), and full-on A4 abstracts.
