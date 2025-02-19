@@ -24,6 +24,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 ## Exporters
 
 - [pretalx-badge](https://github.com/SqyD/pretalx-badge) exports the schedule in a specific JSON format targeted at display on electronic badges.
+- [pretalx-salesforce](https://github.com/pretalx/pretalx-salesforce) offers SalesForce integration of speaker and session data.
 - [pretalx-swarm](https://github.com/cmdctrlesc/swarm-pretalx-plugin) exports and pushes schedule data to a custom GitHub repository.
 
 ## Others
@@ -31,6 +32,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [devroom-settings](https://github.com/FOSDEM/pretalx-integration/tree/master/devroom-settings) are a custom plugin for FOSDEM that adds extra per-track and per-room settings, as well as a custom feedback module.
 - [pretalx-auditlog](https://github.com/FOSDEM/pretalx-integration/tree/master/pretalx_auditlog) logs changes to the database (PostgreSQL only) using triggers.
 - [prtx-faq](https://github.com/pretalx/prtx-faq) allows you to write and publish searchable and categorised FAQ for your event. Also usable with pretix.
+- [pretalx-friendly-captcha](https://github.com/pretalx/pretalx-friendly-captcha) integrates with FriendlyCaptcha (a privacy-friendly, subscription based captcha solution) to prevent spam submissions to your CfP.
 - [pretalx-hitlax](https://github.com/l0rn/pretalx-hitlax/) adds speaker travel and expense management to pretalx.
 - [pretalx-iff-dif](https://github.com/orlando/pretalx-iff-dif) adds custom support for funding data from the Diversity and Inclusion Fund.
 - [pretalx-oicd-auth](https://github.com/snakedev24/pretalx-oidc-plugin) adds OICD authentication to pretalx.
