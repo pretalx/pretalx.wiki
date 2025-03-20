@@ -2,18 +2,30 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 
 ## Schedule
 
+### Viewers
+
 - [ConfClerk](https://github.com/edulix/confclerk) is a Qt-based schedule viewer with support for the frab compatible xml export, targeting any system using Qt, but particularly mobile devices like Nokia N810 and N900
 - [Confy](https://confy.kirgroup.net/) is a modern Linux desktop schedule viewer with support for the frab compatible xml export
-- [devcon-pretalx](https://github.com/patzal/devcon-pretalx) is a custom schedule renderer for pretalx (running [here](https://patzal.github.io/devcon-pretalx/)) 
+- [devcon-pretalx](https://github.com/patzal/devcon-pretalx) is a custom schedule renderer for pretalx (running [here](https://patzal.github.io/devcon-pretalx/))
+- [fossgis-schedule-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/schedule_renderer) is a good example for a custom schedule renderer.
+- [pretalx-workshop-printer](https://acronia.de/workshop-printer/) provides a printing interface for pretalx sessions – you can filter by day and track, and then also manually exclude proposals (for easier re-prints). Proposals will be printed in even-sized cards including proposal images.
+- [pyconau](https://github.com/pyconau/2024-website/) uses the pretalx API to render their schedule.
+
+
+### Plugins
+
+- [scheduled-plugin-pretalx-broadcast-tools](https://github.com/Kunsi/scheduled-plugin-pretalx-broadcast-tools) provides a display of pretalx sessions for [InfoBeamer](https://info-beamer.com).
+
+
+### Scripts
+
 - [durchsage](https://github.com/chaoswest-tv/durchsage) pushes MQTT events when a talk starts, based on the pretalx API.
 - [fossgis-pretalx-pc-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pc_renderer) renders LaTeX templates for proposals, with a mode for A6 sized cards (including review comments), and full-on A4 abstracts.
-- [fossgis-schedule-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/schedule_renderer) is a good example for a custom schedule renderer.
 - [pretalx-api-import](https://github.com/djangocon/pretalx-api-import) converts pretalx sessions to Jekyll frontmatter.
 - [pretalx-wikimania-bridge](https://github.com/robertsky/pretalx-wikimania-bridge) pushes schedule updates to a wiki.
-- [pretalx-workshop-printer](https://acronia.de/workshop-printer/) provides a printing interface for pretalx sessions – you can filter by day and track, and then also manually exclude proposals (for easier re-prints). Proposals will be printed in even-sized cards including proposal images.
 - [pretalx2HaecksenEvent](https://github.com/Kaisa-Marysia/pretalx2HaecksenEvent) uses `jq` to transform pretalx schedule data to a new format.
+- [programapi](https://github.com/EuroPython/programapi) is the EuroPython script for retrieving speaker and submissions data from pretalx and saving them as local JSON.
 - [rigs](https://github.com/FlawCon/rigs) converts pretalx schedules to [Cooper/Ministraitor](https://twitter.com/Ministraitor)'s recording rigs compatible data.
-- [scheduled-plugin-pretalx-broadcast-tools](https://github.com/Kunsi/scheduled-plugin-pretalx-broadcast-tools) provides a display of pretalx sessions for [InfoBeamer](https://info-beamer.com).
 - [voctosched](https://github.com/voc/voctosched) converts various other schedule formats to pretalx-compatible XML; useful for imports.
 
 
