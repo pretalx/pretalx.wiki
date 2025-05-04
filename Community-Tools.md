@@ -27,6 +27,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 - [programapi](https://github.com/EuroPython/programapi) is the EuroPython script for retrieving speaker and submissions data from pretalx and saving them as local JSON.
 - [rigs](https://github.com/FlawCon/rigs) converts pretalx schedules to [Cooper/Ministraitor](https://twitter.com/Ministraitor)'s recording rigs compatible data.
 - [voctosched](https://github.com/voc/voctosched) converts various other schedule formats to pretalx-compatible XML; useful for imports.
+- [Visualise](https://gist.github.com/arongergely/e039e854cd81678b9167200b0f129b70) the tracks your favourite talks belong to. Looks like [this](https://mastodon.social/@arongergely/114415312038220228)
 
 
 ## Speakers
