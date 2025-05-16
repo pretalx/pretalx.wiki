@@ -38,3 +38,4 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-oicd-auth](https://github.com/snakedev24/pretalx-oidc-plugin) adds OICD authentication to pretalx.
 - [pretalx-pages](https://github.com/pretalx/pretalx-pages) adds static pages to your pretalx event.
 - [pretalx-proposal-redirects](https://github.com/rixx/pretalx-proposal-redirects) adds redirects from `/shortcode` to the matching proposal page.
+- [pretalx-social-auth](https://github.com/adamskrz/pretalx-social-auth) allows administrators to add third-party authentication providers (OAuth)
