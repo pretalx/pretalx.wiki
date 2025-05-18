@@ -36,6 +36,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-hitlax](https://github.com/l0rn/pretalx-hitlax/) adds speaker travel and expense management to pretalx.
 - [pretalx-iff-dif](https://github.com/orlando/pretalx-iff-dif) adds custom support for funding data from the Diversity and Inclusion Fund.
 - [pretalx-oicd-auth](https://github.com/snakedev24/pretalx-oidc-plugin) adds OICD authentication to pretalx.
+- [pretalx-openmetrics](https://github.com/why2025-datenzone/pretalx-openmetrics) provides a Prometheus-compatible metrics exporter, both per-instance and per-event.
 - [pretalx-pages](https://github.com/pretalx/pretalx-pages) adds static pages to your pretalx event.
 - [pretalx-proposal-redirects](https://github.com/rixx/pretalx-proposal-redirects) adds redirects from `/shortcode` to the matching proposal page.
 - [pretalx-social-auth](https://github.com/adamskrz/pretalx-social-auth) allows administrators to add third-party authentication providers (OAuth)
