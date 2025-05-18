@@ -10,6 +10,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 ## Notifications
 
 - [pretalx-slack](https://github.com/rixx/pretalx-slack) sends notification on submission changes to slack
+- [pretalx-rocket](https://github.com/badbadc0ffee/pretalx-rocket) sends notifications on submission changes to RocketChat.
 - [pretalx-mattermost](https://github.com/toshywoshy/pretalx-mattermost) sends notification on submission changes to mattermost
 - [pretalx-webhook-plugin](https://github.com/efdevcon/pretalx-webhook-plugin) doesn't quite add notifications – instead it sends webhooks.
 
@@ -21,11 +22,13 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-public-voting](https://github.com/pretalx/pretalx-public-voting) adds open voting on submitted sessions.
 - [pretalx-view-as-raw-table](https://github.com/s-light/pretalx-view_as_raw_table) adds a very plain proposal table to pretalx, for easier exporting/copy-and-paste.
 
-## Exporters
+## Exporters and integrations
 
 - [pretalx-badge](https://github.com/SqyD/pretalx-badge) exports the schedule in a specific JSON format targeted at display on electronic badges.
+- [pretalx-rt](https://github.com/badbadc0ffee/pretalx-rt) uses the RT issue tracker for speaker communications, by replacing standard email sending for speaker emails and notifications via RT, reusing existing tickets to keep context intact.
 - [pretalx-salesforce](https://github.com/pretalx/pretalx-salesforce) offers SalesForce integration of speaker and session data.
 - [pretalx-swarm](https://github.com/cmdctrlesc/swarm-pretalx-plugin) exports and pushes schedule data to a custom GitHub repository.
+- [pretalx-zammad](https://github.com/badbadc0ffee/pretalx-zammad) links pretalx and the Zammad ticket system. You can add links to sessions or speakers manually, but the plugin will also match speaker email addresses to requestors and the speaker/session codes to subject lines.
 
 ## Others
 
