@@ -29,6 +29,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-salesforce](https://github.com/pretalx/pretalx-salesforce) offers SalesForce integration of speaker and session data.
 - [pretalx-swarm](https://github.com/cmdctrlesc/swarm-pretalx-plugin) exports and pushes schedule data to a custom GitHub repository.
 - [pretalx-zammad](https://github.com/badbadc0ffee/pretalx-zammad) links pretalx and the Zammad ticket system. You can add links to sessions or speakers manually, but the plugin will also match speaker email addresses to requestors and the speaker/session codes to subject lines.
+- [programme-sync](https://codeberg.org/plainschwarz/programmme-sync) is a **WordPress** (not: pretalx) plugin to integrate pretalx data with a WordPress site, syncing data and providing highly customisable templates and shortcodes.
 
 ## Others
 
