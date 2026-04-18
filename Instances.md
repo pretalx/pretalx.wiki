@@ -53,6 +53,7 @@ Counting all current and past servers, we know of **185** self-hosted pretalx in
 - cfp.pycon.org.il
 - cfp.recon.cx
 - cfp.redteamsummit.com
+- cfp.romhack.io
 - cfp.scipy.org
 - cfp.securityfest.com
 - cfp.shellcon.io
