@@ -16,6 +16,7 @@ Counting all current and past servers, we know of **187** self-hosted pretalx in
 - cfp.all-systems-go.io
 - cfp.balccon.org
 - cfp.blueteamvillage.org
+- cfp.botconf.org
 - cfp.bsideslisbon.org
 - cfp.bsidessatx.com
 - cfp.bsidestlv.com
