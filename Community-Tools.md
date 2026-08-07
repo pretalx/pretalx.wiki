@@ -10,6 +10,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 - [fossgis-schedule-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/schedule_renderer) is a good example for a custom schedule renderer.
 - [pretalx-workshop-printer](https://acronia.de/workshop-printer/) provides a printing interface for pretalx sessions – you can filter by day and track, and then also manually exclude proposals (for easier re-prints). Proposals will be printed in even-sized cards including proposal images.
 - [pyconau](https://github.com/pyconau/2024-website/) uses the pretalx API to render their schedule.
+- [skedz](https://github.com/ysorge/skedz) is an offline-first web app for displaying pretalx schedules, including auto-updates.
 
 
 ### Plugins
@@ -19,13 +20,17 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 
 ### Scripts
 
+- [autoschedule](https://github.com/cgiuffr/autoschedule) creates a conference schedule from pretalx data.
 - [durchsage](https://github.com/chaoswest-tv/durchsage) pushes MQTT events when a talk starts, based on the pretalx API.
 - [fossgis-pretalx-pc-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pc_renderer) renders LaTeX templates for proposals, with a mode for A6 sized cards (including review comments), and full-on A4 abstracts.
 - [pretalx-api-import](https://github.com/djangocon/pretalx-api-import) converts pretalx sessions to Jekyll frontmatter.
 - [pretalx-wikimania-bridge](https://github.com/robertsky/pretalx-wikimania-bridge) pushes schedule updates to a wiki.
 - [pretalx2HaecksenEvent](https://github.com/Kaisa-Marysia/pretalx2HaecksenEvent) uses `jq` to transform pretalx schedule data to a new format.
+- [pretalxCalendarExporter](https://github.com/bot2904/pretalxCalendarExporter) pulls the favourited sessions of a logged in user into a calendar, including marking out cancelled sessions.
 - [programapi](https://github.com/EuroPython/programapi) is the EuroPython script for retrieving speaker and submissions data from pretalx and saving them as local JSON.
+- [PyTube](https://github.com/PioneersHub/pytube) uses pretalx data to manage your talk uploads to YouTube.
 - [rigs](https://github.com/FlawCon/rigs) converts pretalx schedules to [Cooper/Ministraitor](https://twitter.com/Ministraitor)'s recording rigs compatible data.
+- [seagl-sns-generator](https://github.com/SeaGL/seagl-sns-generator) builds social media posts from a pretalx schedule.
 - [voctosched](https://github.com/voc/voctosched) converts various other schedule formats to pretalx-compatible XML; useful for imports.
 - [Visualise](https://gist.github.com/arongergely/e039e854cd81678b9167200b0f129b70) the tracks your favourite talks belong to. Looks like [this](https://mastodon.social/@arongergely/114415312038220228)
 
@@ -43,6 +48,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 ## API clients
 
 - [pytanis](https://github.com/FlorianWilhelm/pytanis) is a Python API client for the pretalx REST API, including Google Sheets integration (we all know how conferences are run …), HelpDesk integration, reviewer assignments, and talk selection and scheduling helpers.
+- [pretalx-helper](https://github.com/Akulatraxas/pretalx-helper) is another Python API client.
 - [Pretalx.jl](https://github.com/oxinabox/Pretalx.jl) is a Julia API client for the pretalx REST API.
 - [pypretalx](https://github.com/CIRCL/pypretalx) is another Python API client.
 - [pyPretalxAPI](https://github.com/Mezgrman/pyPretalxAPI) is another Python API client.
@@ -64,7 +70,10 @@ These apps are compatible with pretalx's schedule export format, so they can dis
 ## Deployment
 
 - [ansible-pretalx](https://github.com/pretalx/ansible-pretalx) is an ansible playbook for Arch Linux and Debian.
+- [events-pretalx-build](https://github.com/eurofurence/events-pretalx-build) is a fork of the main Docker repository focused on podman and quadlet instead of docker-compose.
 - [nixcon-vps](https://github.com/nixcon/nixcon-vps) is the Nix configuration for pretalx for NixCon.
+- [pretalx-chart](https://github.com/hanthor/pretalx-chart) is a Helm chart for the pretalx Docker image.
+- [pretalx-deploy-kcd-sfbayarea](https://github.com/reylejano/pretalx-deploy-kcd-sfbayarea) contains a K8s manifest and a Helm chart for deploying and managing pretalx.
 - [pretalx-docker](https://github.com/pretalx/pretalx-docker) is a community-maintained Docker (and docker-compose) setup. You can find other Docker setups [here](https://github.com/td00/pretalx-docker), [here](https://github.com/dockhippie/pretalx) and [here](https://github.com/owncloud-ops/pretalx).
 - [pretalx NixOS module](https://search.nixos.org/options?query=services.pretalx)
 - [pretalx-openshift](https://github.com/mscherer/pretalx-openshift) provides pretalx configuration for deployment with OpenShift.
