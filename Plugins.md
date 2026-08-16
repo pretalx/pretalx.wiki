@@ -6,6 +6,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-vimeo](https://github.com/pretalx/pretalx-vimeo) embeds videos from vimeo.
 - [pretalx-youtube](https://github.com/pretalx/pretalx-youtube) embeds videos from youtube.
 - [pretalx-matomotocamp](https://github.com/MatomoCamp/pretalx-matomocamp/) adds custom videos for MatoMotoCamp, and also tracking.
+- [pretalx-peertube](https://github.com/jmlich/pretalx-peertube) embeds videos from peertube.
 
 ## Notifications
 
