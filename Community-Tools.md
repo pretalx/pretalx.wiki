@@ -8,6 +8,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 - [Confy](https://confy.kirgroup.net/) is a modern Linux desktop schedule viewer with support for the frab compatible xml export
 - [devcon-pretalx](https://github.com/patzal/devcon-pretalx) is a custom schedule renderer for pretalx (running [here](https://patzal.github.io/devcon-pretalx/))
 - [fossgis-schedule-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/schedule_renderer) is a good example for a custom schedule renderer.
+- [hugo-pretalx](https://github.com/GodotFest/hugo-pretalx) integrates pretalx data in your Hugo site, providing talk and speaker data, layouts, shortcodes and partials to render your schedule and talk pages.
 - [pretalx-workshop-printer](https://acronia.de/workshop-printer/) provides a printing interface for pretalx sessions – you can filter by day and track, and then also manually exclude proposals (for easier re-prints). Proposals will be printed in even-sized cards including proposal images.
 - [pyconau](https://github.com/pyconau/2024-website/) uses the pretalx API to render their schedule.
 - [skedz](https://github.com/ysorge/skedz) is an offline-first web app for displaying pretalx schedules, including auto-updates.
