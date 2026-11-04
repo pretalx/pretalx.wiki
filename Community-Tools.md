@@ -39,6 +39,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 ## Speakers
 - [fossgis-pretalx-json-to-csv](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_json_to_csv) converts pretalx schedule JSON exports to a CSV suitable for mass-emails to speakers (from when pretalx didn't have a CSV export)
 - [fossgis-pretalx-pretix-comparison](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pretix_comparison) compares tickets sold with speakers, to figure out if all speakers have a ticket.
+- [pretalx-checklister](https://github.com/jaschaurbach/pretalx-checklister) introduces a feature similar to pretalx's Speaker Information notes, only with an option for speakers to acknowledge they have seen the information.
 
 ## Proposals and reviews
 
