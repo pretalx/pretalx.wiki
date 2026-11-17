@@ -57,3 +57,4 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-plausible](https://github.com/JRingelstein/pretalx-plausible/) adds Plausible analytics to your event.
 - [pretalx-proposal-redirects](https://github.com/rixx/pretalx-proposal-redirects) adds redirects from `/shortcode` to the matching proposal page.
 - [pretalx-social-auth](https://github.com/adamskrz/pretalx-social-auth) allows administrators to add third-party authentication providers (OAuth)
+- [pretalx-extratags](https://github.com/badbadc0ffee/pretalx-extratags)
