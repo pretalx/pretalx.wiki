@@ -12,6 +12,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 - [hugo-pretalx](https://github.com/GodotFest/hugo-pretalx) integrates pretalx data in your Hugo site, providing talk and speaker data, layouts, shortcodes and partials to render your schedule and talk pages.
 - [pretalx-workshop-printer](https://acronia.de/workshop-printer/) provides a printing interface for pretalx sessions – you can filter by day and track, and then also manually exclude proposals (for easier re-prints). Proposals will be printed in even-sized cards including proposal images.
 - [pyconau](https://github.com/pyconau/2024-website/) uses the pretalx API to render their schedule.
+- [roomhop](https://github.com/bnelford/roomhop) provides a live conference timeline, compatible with pretalx and sessionize.
 - [skedz](https://github.com/ysorge/skedz) is an offline-first web app for displaying pretalx schedules, including auto-updates.
 - [mobilizon](https://mobilizon.org/) import tool can convert the pretalx ical feed into events in the fediverse (see [demo video](https://framapiaf.org/@mobilizon/117240581491204524))
 
