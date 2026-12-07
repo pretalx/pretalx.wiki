@@ -27,6 +27,7 @@ This page collects available pretalx plugins. If you've written one, please add 
 
 ## Speakers and speaker management
 
+- [pretalx-checklister](https://github.com/jaschaurbach/pretalx-checklister) introduces a feature similar to pretalx's Speaker Information notes, only with an option for speakers to acknowledge they have seen the information.
 - [pretalx-hitlax](https://github.com/l0rn/pretalx-hitlax/) adds speaker travel and expense management to pretalx.
 - [pretalx-iff-dif](https://github.com/orlando/pretalx-iff-dif) adds custom support for funding data from the Diversity and Inclusion Fund.
 - [pretalx-speaker-checklist](https://github.com/badbadc0ffee/pretalx-speaker-checklist) provides checklists to speakers.
@@ -37,8 +38,11 @@ This page collects available pretalx plugins. If you've written one, please add 
 ## Exporters and integrations
 
 - [pretalx-badge](https://github.com/SqyD/pretalx-badge) exports the schedule in a specific JSON format targeted at display on electronic badges.
+- [pretalx-frab-migration](https://github.com/badbadc0ffee/pretalx-frab-migration) migrates data from frab to pretalx.
+- [pretalx-gitlab-trigger](https://github.com/jmlich/pretalx-gitlab-trigger) triggers a GitLab pipeline when a schedule is released or changed, e.g. to build a new static website.
 - [pretalx-rt](https://github.com/badbadc0ffee/pretalx-rt) uses the RT issue tracker for speaker communications, by replacing standard email sending for speaker emails and notifications via RT, reusing existing tickets to keep context intact.
 - [pretalx-salesforce](https://github.com/pretalx/pretalx-salesforce) offers SalesForce integration of speaker and session data.
+- [pretalx-static-schedule](https://github.com/badbadc0ffee/pretalx-static-schedule) allows you to export your schedule as static HTML with much more granular themeing control.
 - [pretalx-swarm](https://github.com/cmdctrlesc/swarm-pretalx-plugin) exports and pushes schedule data to a custom GitHub repository.
 - [pretalx-webdav-sync](https://github.com/badbadc0ffee/pretalx-webdav-sync) mirrors file uploads to pretalx to any WebDAV service, like for example NextCloud.
 - [pretalx-zammad](https://github.com/badbadc0ffee/pretalx-zammad) links pretalx and the Zammad ticket system. You can add links to sessions or speakers manually, but the plugin will also match speaker email addresses to requestors and the speaker/session codes to subject lines.
@@ -48,7 +52,9 @@ This page collects available pretalx plugins. If you've written one, please add 
 ## Others
 
 - [devroom-settings](https://github.com/FOSDEM/pretalx-integration/tree/master/devroom-settings) are a custom plugin for FOSDEM that adds extra per-track and per-room settings, as well as a custom feedback module.
+- [pretalx-acl](https://github.com/badbadc0ffee/pretalx-acl) improves pretalx access control and permissions.
 - [pretalx-auditlog](https://github.com/FOSDEM/pretalx-integration/tree/master/pretalx_auditlog) logs changes to the database (PostgreSQL only) using triggers.
+- [pretalx-extratags](https://github.com/badbadc0ffee/pretalx-extratags)
 - [prtx-faq](https://github.com/pretalx/prtx-faq) allows you to write and publish searchable and categorised FAQ for your event. Also usable with pretix.
 - [pretalx-friendly-captcha](https://github.com/pretalx/pretalx-friendly-captcha) integrates with FriendlyCaptcha (a privacy-friendly, subscription based captcha solution) to prevent spam submissions to your CfP.
 - [pretalx-oicd-auth](https://github.com/snakedev24/pretalx-oidc-plugin) adds OICD authentication to pretalx.
@@ -58,4 +64,3 @@ This page collects available pretalx plugins. If you've written one, please add 
 - [pretalx-plausible](https://github.com/JRingelstein/pretalx-plausible/) adds Plausible analytics to your event.
 - [pretalx-proposal-redirects](https://github.com/rixx/pretalx-proposal-redirects) adds redirects from `/shortcode` to the matching proposal page.
 - [pretalx-social-auth](https://github.com/adamskrz/pretalx-social-auth) allows administrators to add third-party authentication providers (OAuth)
-- [pretalx-extratags](https://github.com/badbadc0ffee/pretalx-extratags)
