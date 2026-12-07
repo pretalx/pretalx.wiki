@@ -5,6 +5,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 ### Viewers
 
 - [ConfClerk](https://github.com/edulix/confclerk) is a Qt-based schedule viewer with support for the frab compatible xml export, targeting any system using Qt, but particularly mobile devices like Nokia N810 and N900
+- [conference-portal](https://github.com/PioneersHub/conference-portal) is the Django app powering PyCon DE, a multi-event capable platform that uses pretalx data to provide many features to conference attendees.
 - [Confy](https://confy.kirgroup.net/) is a modern Linux desktop schedule viewer with support for the frab compatible xml export
 - [devcon-pretalx](https://github.com/patzal/devcon-pretalx) is a custom schedule renderer for pretalx (running [here](https://patzal.github.io/devcon-pretalx/))
 - [fossgis-schedule-renderer](https://github.com/fossgis/pretalx-scripts/tree/master/schedule_renderer) is a good example for a custom schedule renderer.
@@ -39,7 +40,7 @@ The pretalx community has been developing a lot of tools and scripts to go with 
 ## Speakers
 - [fossgis-pretalx-json-to-csv](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_json_to_csv) converts pretalx schedule JSON exports to a CSV suitable for mass-emails to speakers (from when pretalx didn't have a CSV export)
 - [fossgis-pretalx-pretix-comparison](https://github.com/fossgis/pretalx-scripts/tree/master/pretalx_pretix_comparison) compares tickets sold with speakers, to figure out if all speakers have a ticket.
-- [pretalx-checklister](https://github.com/jaschaurbach/pretalx-checklister) introduces a feature similar to pretalx's Speaker Information notes, only with an option for speakers to acknowledge they have seen the information.
+
 
 ## Proposals and reviews
 
